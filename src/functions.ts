@@ -43,6 +43,19 @@ function findLGA(lgas: TLGA[], idOrName: string): TLGA | undefined {
   });
 }
 
+function copyRecords<T extends object>(records: T[]): T[] {
+  return records.map((record) => ({ ...record }));
+}
+
+function copyState(state: TStateInfo): TStateInfo {
+  return {
+    ...state,
+    lgas: copyRecords(state.lgas),
+    universities: copyRecords(state.universities),
+    airports: copyRecords(state.airports),
+  };
+}
+
 // ─── All-state queries ────────────────────────────────────────────────────────
 
 /**
@@ -52,7 +65,7 @@ function findLGA(lgas: TLGA[], idOrName: string): TLGA | undefined {
  * @returns {TStateInfo[]}
  */
 export function getAllStatesInfo(): TStateInfo[] {
-  return NigeriaLocations.map((location) => ({ ...location.state }));
+  return NigeriaLocations.map((location) => copyState(location.state));
 }
 
 /**
@@ -78,7 +91,8 @@ export function getAllStates(): TState[] {
  * @returns {TStateInfo | string} State data, or an error message if not found.
  */
 export function getStateInfo(idOrName: string): TStateInfo | string {
-  return findState(idOrName) ?? "State not found. Check the ID or name passed.";
+  const state = findState(idOrName);
+  return state ? copyState(state) : "State not found. Check the ID or name passed.";
 }
 
 /**
@@ -137,7 +151,8 @@ export function getStateGeoPoliticalZone(idOrName: string): string {
  * @returns {TLGA[] | string}
  */
 export function getStateLGAs(idOrName: string): TLGA[] | string {
-  return findState(idOrName)?.lgas ?? "State not found. Check the ID or name passed.";
+  const state = findState(idOrName);
+  return state ? copyRecords(state.lgas) : "State not found. Check the ID or name passed.";
 }
 
 /**
@@ -152,7 +167,8 @@ export function getLGA(stateIdOrName: string, lgaIdOrName: string): TLGA | strin
   const state = findState(stateIdOrName);
   if (!state) return "State not found. Check the ID or name passed.";
 
-  return findLGA(state.lgas, lgaIdOrName) ?? "LGA not found. Check the ID or name passed.";
+  const lga = findLGA(state.lgas, lgaIdOrName);
+  return lga ? { ...lga } : "LGA not found. Check the ID or name passed.";
 }
 
 // ─── University queries ───────────────────────────────────────────────────────
@@ -165,7 +181,8 @@ export function getLGA(stateIdOrName: string, lgaIdOrName: string): TLGA | strin
  * @returns {TUniversity[] | string}
  */
 export function getStateUniversities(idOrName: string): TUniversity[] | string {
-  return findState(idOrName)?.universities ?? "State not found. Check the ID or name passed.";
+  const state = findState(idOrName);
+  return state ? copyRecords(state.universities) : "State not found. Check the ID or name passed.";
 }
 
 // ─── Airport queries ──────────────────────────────────────────────────────────
@@ -178,5 +195,6 @@ export function getStateUniversities(idOrName: string): TUniversity[] | string {
  * @returns {TAirport[] | string}
  */
 export function getStateAirports(idOrName: string): TAirport[] | string {
-  return findState(idOrName)?.airports ?? "State not found. Check the ID or name passed.";
+  const state = findState(idOrName);
+  return state ? copyRecords(state.airports) : "State not found. Check the ID or name passed.";
 }
