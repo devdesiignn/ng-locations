@@ -58,9 +58,25 @@ function findState(idOrName: string): State | undefined {
   })?.state;
 }
 
+/** Earlier spellings of LGA names, keyed by normalized form, so lookups written against them keep working. */
+const LGA_ALIASES: Record<string, string> = {
+  chafe: "tsafe",
+  emuoha: "emohua",
+  fufure: "fufore",
+  gayuk: "guyuk",
+  grie: "girei",
+  kumi: "kurmi",
+  moya: "muya",
+  "municipal area council": "abuja municipal area council",
+  "nasarawa egon": "nasarawa eggon",
+  osisioma: "osisioma ngwa",
+  oyo: "oyo west",
+  yakuur: "yakurr",
+};
+
 /**
  * @function findLGA
- * Internal helper. Matches an LGA within a state by either its UUID or its name.
+ * Internal helper. Matches an LGA within a state by either its UUID, name or earlier spelling.
  *
  * @param {LGA[]} lgas - Array of LGAs to search within.
  * @param {string} idOrName - A LGA UUID or LGA name.
@@ -68,7 +84,8 @@ function findState(idOrName: string): State | undefined {
  */
 function findLGA(lgas: LGA[], idOrName: string): LGA | undefined {
   const id = normalizeId(idOrName);
-  const key = normalize(idOrName);
+  const name = normalize(idOrName);
+  const key = LGA_ALIASES[name] ?? name;
   if (!key) return undefined;
   return lgas.find((lga) => {
     return lga.id === id || normalize(lga.name) === key;

@@ -1,5 +1,13 @@
 import { describe, it, expect } from "vitest";
-import { getStateCapital, getLGA, getZones, getStatesByZone, getStatesByLGA, getAllStates } from "@/functions";
+import {
+  getStateCapital,
+  getLGA,
+  getZones,
+  getStatesByZone,
+  getStatesByLGA,
+  getAllStates,
+  getState,
+} from "@/functions";
 
 describe("lenient state matching", () => {
   it.each(["FCT", "fct", "Abuja", "FCT Abuja", "Federal Capital Territory"])("resolves %s to the FCT", (input) => {
@@ -28,6 +36,27 @@ describe("lenient LGA matching", () => {
   it("treats hyphens, slashes and spaces alike", () => {
     expect(getLGA("Lagos", "ibeju lekki")?.name).toBe("Ibeju-Lekki");
     expect(getLGA("Rivers", "Obio Akpor")?.name).toBe("Obio/Akpor");
+  });
+});
+
+describe("earlier LGA spellings", () => {
+  it.each([
+    ["Abia", "Osisioma", "Osisioma Ngwa"],
+    ["Adamawa", "Fufure", "Fufore"],
+    ["Adamawa", "Gayuk", "Guyuk"],
+    ["Adamawa", "Grie", "Girei"],
+    ["Cross River", "Yakuur", "Yakurr"],
+    ["FCT", "Municipal Area Council", "Abuja Municipal Area Council"],
+    ["Nasarawa", "Nasarawa Egon", "Nasarawa Eggon"],
+    ["Niger", "Moya", "Muya"],
+    ["Oyo", "Oyo", "Oyo West"],
+    ["Rivers", "Emuoha", "Emohua"],
+    ["Taraba", "Kumi", "Kurmi"],
+    ["Zamfara", "Chafe", "Tsafe"],
+  ])("%s: %s still resolves, to %s", (state, before, after) => {
+    expect(getLGA(state, before)?.name).toBe(after);
+    expect(getLGA(state, after)?.name).toBe(after);
+    expect(getStatesByLGA(before)).toEqual([getState(state)]);
   });
 });
 
