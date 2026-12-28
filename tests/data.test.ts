@@ -99,4 +99,38 @@ describe("dataset integrity", () => {
     const names = states.flatMap((state) => state.airports.map((airport) => airport.name));
     expect(new Set(names).size).toBe(names.length);
   });
+
+  it("matches the national land area total published by the NBS", () => {
+    const total = states.reduce((sum, state) => sum + state.landMass, 0);
+    expect(total).toBe(909_890);
+  });
+
+  it("marks only officially designated airports as International", () => {
+    const codes = states
+      .flatMap((state) => state.airports)
+      .filter((airport) => airport.type === "International")
+      .map((airport) => airport.iataCode)
+      .sort();
+    expect(codes).toEqual(["ABV", "ENU", "KAN", "LOS", "PHC", "QUO"]);
+  });
+
+  it("has no IATA code only for airports missing from IATA's directory", () => {
+    const names = states
+      .flatMap((state) => state.airports)
+      .filter((airport) => airport.iataCode === null)
+      .map((airport) => airport.name)
+      .sort();
+    expect(names).toEqual([
+      "Bayelsa International Airport",
+      "Dutse International Airport",
+      "Ebonyi International Airport",
+      "Jalingo Airport",
+      "Sir Ahmadu Bello International Airport",
+    ]);
+  });
+
+  it("gives every airport a different IATA code", () => {
+    const codes = states.flatMap((state) => state.airports.flatMap((airport) => airport.iataCode ?? []));
+    expect(new Set(codes).size).toBe(codes.length);
+  });
 });

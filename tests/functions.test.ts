@@ -81,8 +81,8 @@ describe("getStateCapital", () => {
 
 describe("getStateLandMass", () => {
   it("returns land mass in km² as a number", () => {
-    expect(getStateLandMass("Abia")).toBe(6320);
-    expect(getStateLandMass("Lagos")).toBe(3577);
+    expect(getStateLandMass("Abia")).toBe(4900);
+    expect(getStateLandMass("Lagos")).toBe(3671);
   });
 
   it("returns undefined if not found", () => {

@@ -23,7 +23,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Isuikwuato", id: "e754ae36-a11e-4ec0-bef1-476779efb33b" },
         { name: "Obi Ngwa", id: "d11f97e0-2b8f-4e11-80d4-1adb6d1a6b8d" },
         { name: "Ohafia", id: "695ec34e-73a4-45d6-9240-3e7bafd62876" },
-        { name: "Osisioma", id: "166fe647-67cb-4a4b-ac03-e0e376d40b51" },
+        { name: "Osisioma Ngwa", id: "166fe647-67cb-4a4b-ac03-e0e376d40b51" },
         { name: "Ugwunagbo", id: "0d14c35c-09e5-4c43-ae6b-06cf4ed30699" },
         { name: "Ukwa East", id: "0d3f633c-aa1f-4678-952e-4d7fbbc9810a" },
         { name: "Ukwa West", id: "b19151b0-34cd-4e4c-9ccd-a07e7bfafb9a" },
@@ -37,7 +37,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
         { name: "Umu Nneochi", id: "4df16429-2f21-4fb5-84ea-c7c153447989" },
       ],
-      landMass: 6320,
+      landMass: 4900,
       universities: [
         {
           name: "Abia State University",
@@ -61,11 +61,11 @@ export const NigeriaLocations: LocationRecord[] = [
       id: "3ac495b8-4196-4126-bf9e-bb8d43a0355d",
       lgas: [
         { name: "Demsa", id: "6536bf12-260c-4d1a-9a8d-9b1a88a21c6f" },
-        { name: "Fufure", id: "72ec4817-b0dc-409a-8e10-104a5af5b878" },
+        { name: "Fufore", id: "72ec4817-b0dc-409a-8e10-104a5af5b878" },
         { name: "Ganye", id: "6e6b08f5-cbbe-44d4-ad31-5c9d50281bab" },
-        { name: "Gayuk", id: "bbc1118d-0878-4926-b064-d45b91dc755a" },
+        { name: "Guyuk", id: "bbc1118d-0878-4926-b064-d45b91dc755a" },
         { name: "Gombi", id: "20cdf9e3-0864-4aeb-819f-4c5721a1db7f" },
-        { name: "Grie", id: "10b5a9e7-4e73-4953-934b-46ea5bfb199f" },
+        { name: "Girei", id: "10b5a9e7-4e73-4953-934b-46ea5bfb199f" },
         { name: "Hong", id: "4d51ebd9-d64a-4729-ba63-93ed72a5d71f" },
         { name: "Jada", id: "834efdb0-9846-438c-9517-51d2c2f04d26" },
         { name: "Lamurde", id: "f39789e4-1ada-4afa-9b82-f2f73c78c214" },
@@ -82,7 +82,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Yola North", id: "710796cd-edcb-48fd-a45d-99de9f975034" },
         { name: "Yola South", id: "099118aa-dfa1-48a3-8922-7a7d2ce1a727" },
       ],
-      landMass: 36917,
+      landMass: 38700,
       universities: [
         {
           name: "Modibbo Adama University of Technology",
@@ -152,7 +152,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
         { name: "Uyo", id: "7a3d77d1-1e2c-4388-be86-a523ceb47cc2" },
       ],
-      landMass: 7081,
+      landMass: 6900,
       universities: [
         {
           name: "University of Uyo",
@@ -227,7 +227,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
         { name: "Oyi", id: "c18e0eee-831c-42c3-bae4-061fee6ab798" },
       ],
-      landMass: 4844,
+      landMass: 4865,
       universities: [
         {
           name: "Nnamdi Azikiwe University",
@@ -243,7 +243,7 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Chinua Achebe International Airport",
-          iataCode: null,
+          iataCode: "CHE",
           type: "Domestic",
         },
       ],
@@ -324,7 +324,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
         { name: "Yenagoa", id: "976b9d8d-5cec-49f6-acab-99385b124b9f" },
       ],
-      landMass: 10773,
+      landMass: 9059,
       universities: [
         {
           name: "Niger Delta University",
@@ -377,15 +377,15 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Ushongo", id: "92c2ec9f-0269-4088-bfcd-db2166f17a6f" },
         { name: "Vandeikya", id: "66cb5de9-5eb9-4c40-b980-85d9693ad5ed" },
       ],
-      landMass: 34059,
+      landMass: 30800,
       universities: [
         {
-          name: "Benue State University",
+          name: "Rev. Fr. Moses Orshio Adasu University",
           location: "Makurdi",
           type: "State",
         },
         {
-          name: "Federal University of Agriculture",
+          name: "Joseph Sarwuan Tarka University",
           location: "Makurdi",
           type: "Federal",
         },
@@ -434,7 +434,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Nganzai", id: "0cc478db-720e-4589-8353-2fb9cd57f80b" },
         { name: "Shani", id: "7414241f-018e-4550-98e3-e543312fdd4c" },
       ],
-      landMass: 70898,
+      landMass: 72609,
       universities: [
         {
           name: "University of Maiduguri",
@@ -442,7 +442,7 @@ export const NigeriaLocations: LocationRecord[] = [
           type: "Federal",
         },
         {
-          name: "Borno State University",
+          name: "Kashim Ibrahim University",
           location: "Maiduguri",
           type: "State",
         },
@@ -485,10 +485,10 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Obudu", id: "ade55d2d-7268-464b-8ef5-77941f3d788b" },
         { name: "Odukpani", id: "c972277a-6882-4f71-b4ee-65e101c83849" },
         { name: "Ogoja", id: "25397858-b78a-45b8-a1eb-7d8e1a046f0a" },
-        { name: "Yakuur", id: "9ef882aa-eb51-4d04-bfda-ba87ead2dba4" },
+        { name: "Yakurr", id: "9ef882aa-eb51-4d04-bfda-ba87ead2dba4" },
         { name: "Yala", id: "376c14d7-690b-47cb-8b6d-a024eeeb9624" },
       ],
-      landMass: 20156,
+      landMass: 21787,
       universities: [
         {
           name: "University of Calabar",
@@ -496,7 +496,7 @@ export const NigeriaLocations: LocationRecord[] = [
           type: "Federal",
         },
         {
-          name: "Cross River University of Technology",
+          name: "University of Cross River State",
           location: "Calabar",
           type: "State",
         },
@@ -570,7 +570,7 @@ export const NigeriaLocations: LocationRecord[] = [
           id: "e68f771d-62e5-43ea-8a44-2f652f5d1d8d",
         },
       ],
-      landMass: 17698,
+      landMass: 17108,
       universities: [
         {
           name: "Delta State University",
@@ -624,7 +624,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Ohaukwu", id: "d9f72d50-1244-45f6-9d0d-46413bb4c23a" },
         { name: "Onicha", id: "1e96d88a-2c76-4752-bfa1-b9dbffcad699" },
       ],
-      landMass: 5670,
+      landMass: 6400,
       universities: [
         {
           name: "Ebonyi State University",
@@ -632,7 +632,7 @@ export const NigeriaLocations: LocationRecord[] = [
           type: "State",
         },
         {
-          name: "Federal University, Ndufu-Alike",
+          name: "Alex Ekwueme Federal University",
           location: "Ikwo",
           type: "Federal",
         },
@@ -690,7 +690,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Owan West", id: "326c1fa9-31eb-49a7-bb4f-6f3abd9d4462" },
         { name: "Uhunmwonde", id: "4f7f9611-595e-4586-82ea-50fc57cb3a0f" },
       ],
-      landMass: 17802,
+      landMass: 19187,
       universities: [
         {
           name: "University of Benin",
@@ -742,7 +742,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Moba", id: "77797dd1-6802-42df-92c1-97b9ac8f61e0" },
         { name: "Oye", id: "bfce923c-4063-4a69-9b79-d1625d847d05" },
       ],
-      landMass: 6353,
+      landMass: 5435,
       universities: [
         {
           name: "Ekiti State University",
@@ -795,7 +795,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Udi", id: "0dfdcc2f-5f9d-4f81-8ca2-6f5bd64be3a5" },
         { name: "Uzo Uwani", id: "cc698da2-7c3c-4b2f-b4e7-06065cc017c9" },
       ],
-      landMass: 7161,
+      landMass: 7534,
       universities: [
         {
           name: "University of Nigeria",
@@ -830,11 +830,11 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Kuje", id: "399fcc34-c0f6-4be4-8806-c9ccd9f752ca" },
         { name: "Kwali", id: "f9f0ce29-b7a5-4c09-acfb-4001e47bb557" },
         {
-          name: "Municipal Area Council",
+          name: "Abuja Municipal Area Council",
           id: "d9cd074b-5bd1-4344-9485-1dadcee3e3ec",
         },
       ],
-      landMass: 7315,
+      landMass: 7607,
       universities: [
         {
           name: "University of Abuja",
@@ -873,7 +873,7 @@ export const NigeriaLocations: LocationRecord[] = [
           id: "0743eaef-56fe-4b7a-9f14-ef90bd08075f",
         },
       ],
-      landMass: 20265,
+      landMass: 17100,
       universities: [
         {
           name: "Gombe State University",
@@ -954,7 +954,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Owerri West", id: "014fd952-1af5-427c-8eb0-e4199d3fd710" },
         { name: "Unuimo", id: "6db1c914-21ed-4e10-831e-7a67c9f93c3b" },
       ],
-      landMass: 5530,
+      landMass: 5288,
       universities: [
         {
           name: "Imo State University",
@@ -1017,7 +1017,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Taura", id: "35f43bf1-3d2b-4fb1-84d8-9f65647beec7" },
         { name: "Yankwashi", id: "824e91cf-faae-4fd5-83af-79b50926af63" },
       ],
-      landMass: 23154,
+      landMass: 23287,
       universities: [
         {
           name: "Federal University, Dutse",
@@ -1028,7 +1028,7 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Dutse International Airport",
-          iataCode: "DUT",
+          iataCode: null,
           type: "Domestic",
         },
       ],
@@ -1074,7 +1074,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
         { name: "Zaria", id: "e4f191e8-46c3-4bb2-8b0e-fea3779cdcfb" },
       ],
-      landMass: 46053,
+      landMass: 42481,
       universities: [
         {
           name: "Ahmadu Bello University",
@@ -1091,7 +1091,7 @@ export const NigeriaLocations: LocationRecord[] = [
         {
           name: "Kaduna International Airport",
           iataCode: "KAD",
-          type: "International",
+          type: "Domestic",
         },
       ],
       geopoliticalZone: "North West",
@@ -1160,7 +1160,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Warawa", id: "18a925bb-d064-450d-b706-64c1cb949477" },
         { name: "Wudil", id: "0d28de09-d66c-4974-b023-bfea0ea16f15" },
       ],
-      landMass: 20131,
+      landMass: 20280,
       universities: [
         {
           name: "Bayero University",
@@ -1168,7 +1168,7 @@ export const NigeriaLocations: LocationRecord[] = [
           type: "Federal",
         },
         {
-          name: "Kano University of Science and Technology",
+          name: "Aliko Dangote University of Science and Technology",
           location: "Wudil",
           type: "State",
         },
@@ -1224,7 +1224,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Sandamu", id: "4cbf8066-341f-44f7-a359-07efcda73f25" },
         { name: "Zango", id: "1a47c02b-b78a-4304-9d5c-47255ae5e148" },
       ],
-      landMass: 24192,
+      landMass: 23561,
       universities: [
         {
           name: "Umaru Musa Yar'adua University",
@@ -1281,7 +1281,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Yauri", id: "2ee839db-d99b-4099-b4b2-32e0f882532f" },
         { name: "Zuru", id: "d337a652-2be5-4776-9b4e-7be4918045df" },
       ],
-      landMass: 36800,
+      landMass: 36985,
       universities: [
         {
           name: "Kebbi State University of Science and Technology",
@@ -1297,7 +1297,7 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Sir Ahmadu Bello International Airport",
-          iataCode: "ZTU",
+          iataCode: null,
           type: "Domestic",
         },
       ],
@@ -1338,10 +1338,10 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Yagba East", id: "466648c0-69be-4de4-9c98-5f090462b522" },
         { name: "Yagba West", id: "f058ec6b-cbf2-4eaf-9d6f-a690efeb12f6" },
       ],
-      landMass: 29833,
+      landMass: 27747,
       universities: [
         {
-          name: "Kogi State University",
+          name: "Prince Abubakar Audu University",
           location: "Anyigba",
           type: "State",
         },
@@ -1381,7 +1381,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Oyun", id: "a37ddff6-f381-443f-80b6-84e7c9683380" },
         { name: "Pategi", id: "e4808a09-12ed-4f64-9312-e06a66457b72" },
       ],
-      landMass: 36825,
+      landMass: 35705,
       universities: [
         {
           name: "University of Ilorin",
@@ -1449,7 +1449,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Shomolu", id: "08831a78-67c9-4806-9918-7454a18f002c" },
         { name: "Surulere", id: "ffb3df7c-04a8-4845-b0e8-02990b3a8c55" },
       ],
-      landMass: 3577,
+      landMass: 3671,
       universities: [
         {
           name: "University of Lagos",
@@ -1488,14 +1488,14 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Lafia", id: "f4b5bba9-a3dd-4a98-997d-ef91699fff4d" },
         { name: "Nasarawa", id: "251a5cbc-5585-4877-8c5f-2e132201296a" },
         {
-          name: "Nasarawa Egon",
+          name: "Nasarawa Eggon",
           id: "eb4be67f-2ee5-4cd8-a843-52e8c89ae5c0",
         },
         { name: "Obi", id: "4bebf36b-c1f8-4f47-b0a5-e88b3bf56585" },
         { name: "Toto", id: "d619074d-1d12-43c8-9676-88551d8908c2" },
         { name: "Wamba", id: "090dd0ce-6f49-4600-8b6c-7487664b37e2" },
       ],
-      landMass: 27117,
+      landMass: 28735,
       universities: [
         {
           name: "Nasarawa State University",
@@ -1535,7 +1535,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Mariga", id: "d316737a-d327-4bdd-83c4-e6826cd0be5d" },
         { name: "Mashegu", id: "9e35940a-8371-48d0-a30f-e827546872ec" },
         { name: "Mokwa", id: "e81bc0ec-5e74-45b5-91f7-375639c8cdfa" },
-        { name: "Moya", id: "fce14c12-5ba7-4fce-aa83-209b7a320e18" },
+        { name: "Muya", id: "fce14c12-5ba7-4fce-aa83-209b7a320e18" },
         { name: "Paikoro", id: "e84fbaca-0277-4ef7-805f-4219a0f05c47" },
         { name: "Rafi", id: "83b49c5d-bf11-4a48-80a1-3a67f570f742" },
         { name: "Rijau", id: "85f042f6-bddb-4951-801f-82dd9f16aa15" },
@@ -1544,7 +1544,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Tafa", id: "4784680b-0d25-415e-ac36-49e1a0512c58" },
         { name: "Wushishi", id: "7c07f82f-9dc9-4560-9d2d-d5b13df293d8" },
       ],
-      landMass: 76363,
+      landMass: 68925,
       universities: [
         {
           name: "Federal University of Technology, Minna",
@@ -1612,7 +1612,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Remo North", id: "a6c9d030-a69f-43c6-b1db-9d2d2c6b6fc8" },
         { name: "Shagamu", id: "8584ad2d-9479-4317-88c9-e08cbea330f1" },
       ],
-      landMass: 16762,
+      landMass: 16400,
       universities: [
         {
           name: "Federal University of Agriculture",
@@ -1672,7 +1672,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Ose", id: "636c8bd6-73c7-4f04-a5e0-61323c91a10a" },
         { name: "Owo", id: "d882738a-7470-492e-a7d7-3e90ccedc417" },
       ],
-      landMass: 15500,
+      landMass: 15820,
       universities: [
         {
           name: "Federal University of Technology, Akure",
@@ -1680,7 +1680,7 @@ export const NigeriaLocations: LocationRecord[] = [
           type: "Federal",
         },
         {
-          name: "Ondo State University of Science and Technology",
+          name: "Olusegun Agagu University of Science and Technology",
           location: "Okitipupa",
           type: "State",
         },
@@ -1735,7 +1735,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Orolu", id: "c29aa04e-7888-446c-a478-16d3c7be53c0" },
         { name: "Osogbo", id: "fea3a413-37dc-4605-b561-f2b6d6a996c8" },
       ],
-      landMass: 9251,
+      landMass: 9026,
       universities: [
         {
           name: "Obafemi Awolowo University",
@@ -1744,7 +1744,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
         {
           name: "Osun State University",
-          location: "Oshogbo",
+          location: "Osogbo",
           type: "State",
         },
       ],
@@ -1816,13 +1816,13 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Ona Ara", id: "7908235f-368d-4d5b-abd1-17bed5b697cb" },
         { name: "Orelope", id: "28a5674a-2d74-450d-8224-f0f444a5d886" },
         { name: "Ori Ire", id: "0837c031-e27f-4b5a-ad7c-4deadcf6669e" },
-        { name: "Oyo", id: "f5b43bbd-9a38-4c29-8901-2d7f2d1ea102" },
+        { name: "Oyo West", id: "f5b43bbd-9a38-4c29-8901-2d7f2d1ea102" },
         { name: "Oyo East", id: "ca771090-4884-4bf9-9041-2f03f807cc27" },
         { name: "Saki East", id: "9738e1df-8ac0-4c79-93fc-8ab8b22d008d" },
         { name: "Saki West", id: "ed1691bb-8e4b-4272-a91e-8dfd97cfe18b" },
         { name: "Surulere", id: "e0711c7f-ab4a-47b8-ad08-6b400b68bd5c" },
       ],
-      landMass: 28454,
+      landMass: 26500,
       universities: [
         {
           name: "University of Ibadan",
@@ -1875,7 +1875,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Shendam", id: "4314c679-d18a-4686-b709-583991731197" },
         { name: "Wase", id: "e916d45f-51c5-4d61-a162-66cde6644ca9" },
       ],
-      landMass: 30913,
+      landMass: 27147,
       universities: [
         {
           name: "University of Jos",
@@ -1913,7 +1913,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Bonny", id: "6b43dc80-02bd-49c1-a1ad-e30f2120e687" },
         { name: "Degema", id: "00fdd4c2-4e0e-4590-b87b-6d3d7920745f" },
         { name: "Eleme", id: "aeb3632b-6800-413c-9a17-d3c85944e385" },
-        { name: "Emuoha", id: "f4bca60d-45e7-4202-becb-caded459c3e3" },
+        { name: "Emohua", id: "f4bca60d-45e7-4202-becb-caded459c3e3" },
         { name: "Etche", id: "0d882157-a174-4223-82ba-b2d42e9a2a2b" },
         { name: "Gokana", id: "0447031b-b789-4a8f-a84a-c1c768952f80" },
         { name: "Ikwerre", id: "b9bfae1b-a049-4531-8d19-33b34a0427b8" },
@@ -1934,7 +1934,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
         { name: "Tai", id: "fbd9ceeb-af1c-4013-86fb-a90a16a50e12" },
       ],
-      landMass: 11077,
+      landMass: 10575,
       universities: [
         {
           name: "University of Port Harcourt",
@@ -1993,7 +1993,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Wurno", id: "a0dec188-9a02-496b-8252-415166d8e208" },
         { name: "Yabo", id: "79cef9ee-be1f-4095-9c54-ace649b84d07" },
       ],
-      landMass: 25973,
+      landMass: 27825,
       universities: [
         {
           name: "Usmanu Danfodiyo University",
@@ -2033,7 +2033,7 @@ export const NigeriaLocations: LocationRecord[] = [
           name: "Karim Lamido",
           id: "9af654ee-2f5c-419c-9aae-36ec925f36db",
         },
-        { name: "Kumi", id: "1ea651ac-f366-4ffe-a444-868799a6517a" },
+        { name: "Kurmi", id: "1ea651ac-f366-4ffe-a444-868799a6517a" },
         { name: "Lau", id: "88149701-7198-4a93-ba50-7f69cd8914e7" },
         { name: "Sardauna", id: "63f0be88-e28a-467e-860b-8d78d608718b" },
         { name: "Takum", id: "6e0d5dc7-d099-4dca-a095-38075d176b9d" },
@@ -2042,7 +2042,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Yorro", id: "deed3edb-2dfc-4b70-8897-b8f831c032d9" },
         { name: "Zing", id: "51f474ee-8497-4b90-b8d1-dfb85ac18644" },
       ],
-      landMass: 54473,
+      landMass: 56282,
       universities: [
         {
           name: "Taraba State University",
@@ -2058,7 +2058,7 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Jalingo Airport",
-          iataCode: "JAL",
+          iataCode: null,
           type: "Domestic",
         },
       ],
@@ -2089,7 +2089,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Yunusari", id: "0c2aa0cc-88f8-49a6-8c5b-94719ea5fe32" },
         { name: "Yusufari", id: "46aa031c-a8d0-4543-9876-bc87d5eb1888" },
       ],
-      landMass: 45502,
+      landMass: 46609,
       universities: [
         {
           name: "Yobe State University",
@@ -2133,10 +2133,10 @@ export const NigeriaLocations: LocationRecord[] = [
           name: "Talata Mafara",
           id: "86d58ff4-8490-4de4-8891-e828e136463e",
         },
-        { name: "Chafe", id: "b17625ce-79f1-4cb6-80bc-692abada791c" },
+        { name: "Tsafe", id: "b17625ce-79f1-4cb6-80bc-692abada791c" },
         { name: "Zurmi", id: "efb06deb-f8a0-4088-a978-4dfdfebe02ff" },
       ],
-      landMass: 39762,
+      landMass: 37931,
       universities: [
         {
           name: "Federal University, Gusau",

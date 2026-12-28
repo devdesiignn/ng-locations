@@ -6,6 +6,92 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [2.0.2] — 2026-12-28
+
+Data accuracy release: the dataset was checked against official sources, now listed in the [README](./README.md#sources). No functions or types changed, and all IDs are the same.
+
+### Fixed
+
+- **Wrong IATA codes.** Dutse (`DUT`), Sir Ahmadu Bello, Kebbi (`ZTU`) and Jalingo (`JAL`) had codes that belong to airports in Alaska, Azerbaijan and Mexico. IATA lists no code for them, so they are now `null`.
+- **Chinua Achebe International Airport, Anambra** now has its IATA code, `CHE`.
+- **Kaduna International Airport** is now `Domestic`, as FAAN lists it. Airport type now follows official designation.
+- **12 LGA names corrected.** The earlier names still work in lookups.
+
+  | State       | Before                 | After                        |
+  | ----------- | ---------------------- | ---------------------------- |
+  | Abia        | Osisioma               | Osisioma Ngwa                |
+  | Adamawa     | Fufure                 | Fufore                       |
+  | Adamawa     | Gayuk                  | Guyuk                        |
+  | Adamawa     | Grie                   | Girei                        |
+  | Cross River | Yakuur                 | Yakurr                       |
+  | FCT         | Municipal Area Council | Abuja Municipal Area Council |
+  | Nasarawa    | Nasarawa Egon          | Nasarawa Eggon               |
+  | Niger       | Moya                   | Muya                         |
+  | Oyo         | Oyo                    | Oyo West                     |
+  | Rivers      | Emuoha                 | Emohua                       |
+  | Taraba      | Kumi                   | Kurmi                        |
+  | Zamfara     | Chafe                  | Tsafe                        |
+
+- **8 universities renamed** to their current names on the NUC lists:
+
+  | State       | Before                                          | After                                               |
+  | ----------- | ----------------------------------------------- | --------------------------------------------------- |
+  | Benue       | Benue State University                          | Rev. Fr. Moses Orshio Adasu University              |
+  | Benue       | Federal University of Agriculture               | Joseph Sarwuan Tarka University                     |
+  | Borno       | Borno State University                          | Kashim Ibrahim University                           |
+  | Cross River | Cross River University of Technology            | University of Cross River State                     |
+  | Ebonyi      | Federal University, Ndufu-Alike                 | Alex Ekwueme Federal University                     |
+  | Kano        | Kano University of Science and Technology       | Aliko Dangote University of Science and Technology  |
+  | Kogi        | Kogi State University                           | Prince Abubakar Audu University                     |
+  | Ondo        | Ondo State University of Science and Technology | Olusegun Agagu University of Science and Technology |
+
+- **Osun State University's town** is now spelled "Osogbo", matching the state capital.
+
+### Changed
+
+- **Land mass now comes from one official source**, the National Bureau of Statistics (Annual Abstract of Statistics 2012, Table 1). The earlier figures were mixed from sources that could not be traced. Every state except Bauchi changed:
+
+  | State                     | Before (km²) | After (km²) |
+  | ------------------------- | ------------ | ----------- |
+  | Abia                      | 6,320        | 4,900       |
+  | Adamawa                   | 36,917       | 38,700      |
+  | Akwa Ibom                 | 7,081        | 6,900       |
+  | Anambra                   | 4,844        | 4,865       |
+  | Bayelsa                   | 10,773       | 9,059       |
+  | Benue                     | 34,059       | 30,800      |
+  | Borno                     | 70,898       | 72,609      |
+  | Cross River               | 20,156       | 21,787      |
+  | Delta                     | 17,698       | 17,108      |
+  | Ebonyi                    | 5,670        | 6,400       |
+  | Edo                       | 17,802       | 19,187      |
+  | Ekiti                     | 6,353        | 5,435       |
+  | Enugu                     | 7,161        | 7,534       |
+  | Federal Capital Territory | 7,315        | 7,607       |
+  | Gombe                     | 20,265       | 17,100      |
+  | Imo                       | 5,530        | 5,288       |
+  | Jigawa                    | 23,154       | 23,287      |
+  | Kaduna                    | 46,053       | 42,481      |
+  | Kano                      | 20,131       | 20,280      |
+  | Katsina                   | 24,192       | 23,561      |
+  | Kebbi                     | 36,800       | 36,985      |
+  | Kogi                      | 29,833       | 27,747      |
+  | Kwara                     | 36,825       | 35,705      |
+  | Lagos                     | 3,577        | 3,671       |
+  | Nasarawa                  | 27,117       | 28,735      |
+  | Niger                     | 76,363       | 68,925      |
+  | Ogun                      | 16,762       | 16,400      |
+  | Ondo                      | 15,500       | 15,820      |
+  | Osun                      | 9,251        | 9,026       |
+  | Oyo                       | 28,454       | 26,500      |
+  | Plateau                   | 30,913       | 27,147      |
+  | Rivers                    | 11,077       | 10,575      |
+  | Sokoto                    | 25,973       | 27,825      |
+  | Taraba                    | 54,473       | 56,282      |
+  | Yobe                      | 45,502       | 46,609      |
+  | Zamfara                   | 39,762       | 37,931      |
+
+---
+
 ## [2.0.1] — 2026-12-28
 
 ### Changed
