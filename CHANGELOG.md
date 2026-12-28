@@ -6,6 +6,14 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [2.0.1] — 2026-12-28
+
+### Changed
+
+- **Releases are now published from GitHub Actions** with npm trusted publishing and provenance, and staged for maintainer approval before they go live. No changes to the library itself.
+
+---
+
 ## [2.0.0] — 2026-12-28
 
 ### Breaking Changes
