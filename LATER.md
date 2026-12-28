@@ -4,12 +4,6 @@ Things we decided not to do yet, and why.
 
 ## Data
 
-### Add the private universities (planned for 2.2.0)
-
-All federal and state universities are in, but none of the private ones. The National Universities Commission (NUC) listed 207 in December 2026.
-
-They are a separate release because many were only licensed in 2026, so their towns are harder to confirm. The plan is the same as for the public ones: take the NUC list, check it state by state against the [NUC register](https://enuc.nuc.edu.ng/nus), and release a minor version. Adding universities doesn't break anything for existing users.
-
 ### Add more details for each university
 
 The NUC also publishes each university's website and the year it was founded. We haven't added them because nobody has asked for them yet, and they would make the package bigger.
@@ -30,4 +24,4 @@ The zones were checked against Wikipedia only. The Constitution's list of states
 
 ### Make the package smaller for people who only need part of it
 
-Every user downloads the full dataset (about 90 KB), even if they only call `getAllStates()`. This isn't a problem at the current size. If the dataset grows a lot, for example after the private universities are added, it may be worth splitting it up so people only load what they use.
+Every user downloads the full dataset (about 82 KB, or 31 KB compressed), even if they only call `getAllStates()`. That's still fine with every university included. If the dataset grows a lot more, for example with extra details for each university, it may be worth splitting it up so people only load what they use. Most of the compressed size is the LGA IDs, which have to stay, so leaving out the universities would only save about 5 KB.
