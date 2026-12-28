@@ -4,6 +4,12 @@ Things we decided not to do yet, and why.
 
 ## Data
 
+### Add more details for each university
+
+The NUC also publishes the year each university was founded, and a website for some of them. In December 2026 it had a year for all 355 but a website for only 192.
+
+The years are ready to add. Websites need more work: the missing ones have to be found, and every link has to be checked now and again later, because sites move.
+
 ### Add Yobe's new airport
 
 Muhammadu Buhari International Cargo Airport in Damaturu isn't running regular flights yet, and IATA lists no code for Damaturu. Checked December 2026. Add it once it has both.
