@@ -19,6 +19,11 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 ### Added
 
 - **`GeoPoliticalZone`** type export.
+- **Airports**: Gateway International Airport, Ogun (`GWI`, commercial flights since October 2025) and Ekiti Agro-Allied International Cargo Airport, Ekiti (`EKK`, since December 2025).
+
+### Changed
+
+- **Akwa Ibom's airport** (`QUO`) renamed to Victor Attah International Airport and marked `International`, following its international status approval in 2026.
 
 ### Migrating from 1.x to 2.0
 

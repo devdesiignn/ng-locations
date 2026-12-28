@@ -167,9 +167,9 @@ export const NigeriaLocations: LocationRecord[] = [
       ],
       airports: [
         {
-          name: "Akwa Ibom Airport",
+          name: "Victor Attah International Airport",
           iataCode: "QUO",
-          type: "Domestic",
+          type: "International",
         },
       ],
       geopoliticalZone: "South South",
@@ -755,7 +755,13 @@ export const NigeriaLocations: LocationRecord[] = [
           type: "Federal",
         },
       ],
-      airports: [],
+      airports: [
+        {
+          name: "Ekiti Agro-Allied International Cargo Airport",
+          iataCode: "EKK",
+          type: "Domestic",
+        },
+      ],
       geopoliticalZone: "South West",
     },
   },
@@ -1619,7 +1625,13 @@ export const NigeriaLocations: LocationRecord[] = [
           type: "State",
         },
       ],
-      airports: [],
+      airports: [
+        {
+          name: "Gateway International Airport",
+          iataCode: "GWI",
+          type: "Domestic",
+        },
+      ],
       geopoliticalZone: "South West",
     },
   },
