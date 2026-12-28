@@ -4,6 +4,6 @@ node_modules
 
 tsconfig.json
 tsup.config.ts
-vitest.config.ts
+vitest.config.mts
 
 .gitignore

@@ -17,8 +17,10 @@
   ],
   "scripts": {
     "build": "tsup",
+    "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
   },
   "keywords": [
     "nigeria",
@@ -46,5 +48,6 @@
     "tsup": "^9.0.0",
     "typescript": "^5.5.3",
     "vitest": "^4.1.4"
-  }
+  },
+  "sideEffects": false
 }
