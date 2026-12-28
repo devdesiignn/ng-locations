@@ -85,7 +85,7 @@ export const NigeriaLocations: LocationRecord[] = [
       landMass: 38700,
       universities: [
         {
-          name: "Modibbo Adama University of Technology",
+          name: "Modibbo Adama University",
           location: "Yola",
           type: "Federal",
         },
@@ -94,6 +94,7 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Mubi",
           type: "State",
         },
+        { name: "Federal University of Agriculture, Mubi", location: "Mubi", type: "Federal" },
       ],
       airports: [
         {
@@ -164,6 +165,9 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Ikot Akpaden",
           type: "State",
         },
+        { name: "Federal University of Technology, Ikot Abasi", location: "Ikot Abasi", type: "Federal" },
+        { name: "University of Maritime Studies", location: "Oron", type: "Federal" },
+        { name: "Federal University of Agriculture and Technology, Obio-Akpa", location: "Obio-Akpa", type: "Federal" },
       ],
       airports: [
         {
@@ -288,10 +292,11 @@ export const NigeriaLocations: LocationRecord[] = [
           type: "Federal",
         },
         {
-          name: "Bauchi State University",
+          name: "Sa'adu Zungur University",
           location: "Gadau",
           type: "State",
         },
+        { name: "Federal University of Health Sciences, Azare", location: "Azare", type: "Federal" },
       ],
       airports: [
         {
@@ -336,6 +341,9 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Otuoke",
           type: "Federal",
         },
+        { name: "Federal University of Agriculture, Bassambiri", location: "Bassambiri", type: "Federal" },
+        { name: "University of Africa", location: "Toru-Orua", type: "State" },
+        { name: "Bayelsa Medical University", location: "Yenagoa", type: "State" },
       ],
       airports: [
         {
@@ -389,6 +397,8 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Makurdi",
           type: "Federal",
         },
+        { name: "Federal University of Health Sciences, Otukpo", location: "Otukpo", type: "Federal" },
+        { name: "Benue State University of Agriculture, Science and Technology", location: "Ihugh", type: "State" },
       ],
       airports: [
         {
@@ -446,6 +456,7 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Maiduguri",
           type: "State",
         },
+        { name: "Nigerian Army University", location: "Biu", type: "Federal" },
       ],
       airports: [
         {
@@ -500,6 +511,7 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Calabar",
           type: "State",
         },
+        { name: "Cross River University of Education and Entrepreneurship", location: "Akamkpa", type: "State" },
       ],
       airports: [
         {
@@ -582,6 +594,12 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Effurun",
           type: "Federal",
         },
+        { name: "Nigeria Maritime University", location: "Okerenkoko", type: "Federal" },
+        { name: "Admiralty University of Nigeria", location: "Ibusa", type: "Federal" },
+        { name: "Federal University of Health Sciences, Kwale", location: "Kwale", type: "Federal" },
+        { name: "University of Delta", location: "Agbor", type: "State" },
+        { name: "Southern Delta University", location: "Ozoro", type: "State" },
+        { name: "Dennis Osadebay University", location: "Asaba", type: "State" },
       ],
       airports: [
         {
@@ -636,6 +654,9 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Ikwo",
           type: "Federal",
         },
+        { name: "David Umahi Federal University of Health Sciences", location: "Uburu", type: "Federal" },
+        { name: "Ebonyi State University of ICT, Science and Technology", location: "Oferekpe", type: "State" },
+        { name: "Ebonyi State University of Aeronautics and Aerospace Engineering", location: "Onueke", type: "State" },
       ],
       airports: [
         {
@@ -702,6 +723,7 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Ekpoma",
           type: "State",
         },
+        { name: "Edo State University", location: "Iyamho", type: "State" },
       ],
       airports: [
         {
@@ -753,6 +775,12 @@ export const NigeriaLocations: LocationRecord[] = [
           name: "Federal University, Oye-Ekiti",
           location: "Oye-Ekiti",
           type: "Federal",
+        },
+        { name: "Federal University of Technology and Environmental Studies", location: "Iyin-Ekiti", type: "Federal" },
+        {
+          name: "Bamidele Olumilua University of Education, Science and Technology",
+          location: "Ikere-Ekiti",
+          type: "State",
         },
       ],
       airports: [
@@ -807,6 +835,8 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Enugu",
           type: "State",
         },
+        { name: "Federal University of Allied Health Sciences", location: "Enugu", type: "Federal" },
+        { name: "State University of Medical and Applied Sciences", location: "Igbo-Eno", type: "State" },
       ],
       airports: [
         {
@@ -841,6 +871,9 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Gwagwalada",
           type: "Federal",
         },
+        { name: "National Open University of Nigeria", location: "Abuja", type: "Federal" },
+        { name: "African Aviation and Aerospace University", location: "Abuja", type: "Federal" },
+        { name: "National University of Science and Technology", location: "Abuja", type: "Federal" },
       ],
       airports: [
         {
@@ -966,6 +999,10 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Owerri",
           type: "Federal",
         },
+        { name: "Alvan Ikoku Federal University of Education", location: "Owerri", type: "Federal" },
+        { name: "Kingsley Ozumba Mbadiwe University", location: "Ogboko", type: "State" },
+        { name: "University of Agriculture and Environmental Sciences", location: "Umuagwo", type: "State" },
+        { name: "University of Innovation, Science and Technology", location: "Omuma", type: "State" },
       ],
       airports: [
         {
@@ -1024,6 +1061,9 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Dutse",
           type: "Federal",
         },
+        { name: "Federal University of Technology, Babura", location: "Babura", type: "Federal" },
+        { name: "Sule Lamido University", location: "Kafin Hausa", type: "State" },
+        { name: "Jigawa State University of Medical and Allied Health Sciences", location: "Majia", type: "State" },
       ],
       airports: [
         {
@@ -1086,6 +1126,10 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Kaduna",
           type: "State",
         },
+        { name: "Nigerian Defence Academy", location: "Kaduna", type: "Federal" },
+        { name: "Air Force Institute of Technology", location: "Kaduna", type: "Federal" },
+        { name: "Federal University of Education, Zaria", location: "Zaria", type: "Federal" },
+        { name: "Federal University of Applied Sciences", location: "Kachia", type: "Federal" },
       ],
       airports: [
         {
@@ -1172,6 +1216,10 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Wudil",
           type: "State",
         },
+        { name: "Nigeria Police Academy", location: "Wudil", type: "Federal" },
+        { name: "Yusuf Maitama Sule Federal University of Education", location: "Kano", type: "Federal" },
+        { name: "Federal University of Science and Technology, Kabo", location: "Kabo", type: "Federal" },
+        { name: "Northwest University", location: "Kano", type: "State" },
       ],
       airports: [
         {
@@ -1236,6 +1284,8 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Dutsin-Ma",
           type: "Federal",
         },
+        { name: "Federal University of Transportation", location: "Daura", type: "Federal" },
+        { name: "Federal University of Medical and Health Sciences", location: "Funtua", type: "Federal" },
       ],
       airports: [
         {
@@ -1293,6 +1343,7 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Birnin Kebbi",
           type: "Federal",
         },
+        { name: "Federal University of Agriculture, Zuru", location: "Zuru", type: "Federal" },
       ],
       airports: [
         {
@@ -1350,6 +1401,8 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Lokoja",
           type: "Federal",
         },
+        { name: "Confluence University of Science and Technology", location: "Osara", type: "State" },
+        { name: "Kogi State University, Kabba", location: "Kabba", type: "State" },
       ],
       airports: [],
       geopoliticalZone: "North Central",
@@ -1393,6 +1446,7 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Malete",
           type: "State",
         },
+        { name: "Kwara State University of Education", location: "Ilorin", type: "State" },
       ],
       airports: [
         {
@@ -1461,6 +1515,10 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Ojo",
           type: "State",
         },
+        { name: "Federal University of Science and Technology, Epe", location: "Epe", type: "Federal" },
+        { name: "Armed Forces College of Medicine", location: "Yaba", type: "Federal" },
+        { name: "Lagos State University of Education", location: "Ijanikin", type: "State" },
+        { name: "Lagos State University of Science and Technology", location: "Ikorodu", type: "State" },
       ],
       airports: [
         {
@@ -1556,6 +1614,9 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Lapai",
           type: "State",
         },
+        { name: "Federal University of Education, Kontagora", location: "Kontagora", type: "Federal" },
+        { name: "Abdulkadir Kure University", location: "Minna", type: "State" },
+        { name: "Abdulsalami Abubakar University of Agriculture and Climate Action", location: "Mokwa", type: "State" },
       ],
       airports: [
         {
@@ -1615,7 +1676,7 @@ export const NigeriaLocations: LocationRecord[] = [
       landMass: 16400,
       universities: [
         {
-          name: "Federal University of Agriculture",
+          name: "Federal University of Agriculture, Abeokuta",
           location: "Abeokuta",
           type: "Federal",
         },
@@ -1624,6 +1685,10 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Ago-Iwoye",
           type: "State",
         },
+        { name: "Federal University of Medicine and Medical Sciences", location: "Abeokuta", type: "Federal" },
+        { name: "Tai Solarin Federal University of Education", location: "Ijagun", type: "Federal" },
+        { name: "Federal University of Technology, Ilaro", location: "Ilaro", type: "Federal" },
+        { name: "Moshood Abiola University of Science and Technology", location: "Abeokuta", type: "State" },
       ],
       airports: [
         {
@@ -1684,6 +1749,9 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Okitipupa",
           type: "State",
         },
+        { name: "Adeyemi Federal University of Education", location: "Ondo", type: "Federal" },
+        { name: "Adekunle Ajasin University", location: "Akungba-Akoko", type: "State" },
+        { name: "University of Medical Sciences", location: "Ondo", type: "State" },
       ],
       airports: [
         {
@@ -1747,6 +1815,9 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Osogbo",
           type: "State",
         },
+        { name: "Federal University of Health Sciences, Ila Orangun", location: "Ila Orangun", type: "Federal" },
+        { name: "Federal University of Agriculture and Developmental Studies", location: "Iragbiji", type: "Federal" },
+        { name: "University of Ilesa", location: "Ilesa", type: "State" },
       ],
       airports: [],
       geopoliticalZone: "South West",
@@ -1834,6 +1905,9 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Ogbomoso",
           type: "State",
         },
+        { name: "Federal University of Agriculture and Technology, Okeho", location: "Okeho", type: "Federal" },
+        { name: "First Technical University", location: "Ibadan", type: "State" },
+        { name: "Emmanuel Alayande University of Education", location: "Oyo", type: "State" },
       ],
       airports: [
         {
@@ -1887,6 +1961,7 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Bokkos",
           type: "State",
         },
+        { name: "Federal University of Education, Pankshin", location: "Pankshin", type: "Federal" },
       ],
       airports: [
         {
@@ -1946,6 +2021,8 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Port Harcourt",
           type: "State",
         },
+        { name: "Federal University of Environment and Technology", location: "Tai", type: "Federal" },
+        { name: "Ignatius Ajuru University of Education", location: "Rumuolumeni", type: "State" },
       ],
       airports: [
         {
@@ -2005,6 +2082,7 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Sokoto",
           type: "State",
         },
+        { name: "Shehu Shagari University of Education", location: "Sokoto", type: "State" },
       ],
       airports: [
         {
@@ -2053,6 +2131,11 @@ export const NigeriaLocations: LocationRecord[] = [
           name: "Federal University, Wukari",
           location: "Wukari",
           type: "Federal",
+        },
+        {
+          name: "Taraba State University of Tropical Agriculture, Science, Technology and Climate Action",
+          location: "Gembu",
+          type: "State",
         },
       ],
       airports: [
@@ -2143,6 +2226,8 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Gusau",
           type: "Federal",
         },
+        { name: "Federal University of Health Science and Technology", location: "Tsafe", type: "Federal" },
+        { name: "Zamfara State University", location: "Talata Mafara", type: "State" },
       ],
       airports: [],
       geopoliticalZone: "North West",

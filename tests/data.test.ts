@@ -133,4 +133,17 @@ describe("dataset integrity", () => {
     const codes = states.flatMap((state) => state.airports.flatMap((airport) => airport.iataCode ?? []));
     expect(new Set(codes).size).toBe(codes.length);
   });
+
+  it("has every federal and state university on the NUC lists", () => {
+    const universities = states.flatMap((state) => state.universities);
+    expect(universities.filter((university) => university.type === "Federal")).toHaveLength(79);
+    expect(universities.filter((university) => university.type === "State")).toHaveLength(69);
+  });
+
+  it("lists each university only once, with a town", () => {
+    const universities = states.flatMap((state) => state.universities);
+    const names = universities.map((university) => university.name);
+    expect(new Set(names).size).toBe(names.length);
+    for (const { name, location } of universities) expect(location.trim(), name).not.toBe("");
+  });
 });
