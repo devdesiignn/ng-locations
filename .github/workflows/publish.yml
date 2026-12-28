@@ -18,11 +18,11 @@ jobs:
           node-version: 22
           registry-url: https://registry.npmjs.org
           cache: npm
-      - name: Upgrade npm (trusted publishing needs npm 11.5.1+)
+      - name: Upgrade npm (staged publishing needs npm 11.15+)
         run: npm install -g npm@latest
       - run: npm ci
       - run: npm run typecheck
       - run: npm run lint
       - run: npm test
       - run: npm run build
-      - run: npm publish --provenance --access public
+      - run: npm stage publish --provenance --access public
