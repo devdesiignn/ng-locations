@@ -208,3 +208,32 @@ describe("getStateAirports", () => {
     expect(typeof getStateAirports("nowhere")).toBe("string");
   });
 });
+
+describe("independent query results", () => {
+  it("keeps LGA lookups intact when a caller removes a list item", () => {
+    const lgas = getStateLGAs(ABIA_NAME);
+    if (typeof lgas === "string") throw new Error(lgas);
+    const removed = lgas.shift()!;
+    expect(getLGA(ABIA_NAME, removed.id)).toEqual(removed);
+  });
+
+  it("does not share nested records between queries", () => {
+    const state = getStateInfo("Lagos");
+    const all = getAllStatesInfo().find((s) => s.name === "Lagos")!;
+    const airports = getStateAirports("Lagos");
+    const universities = getStateUniversities("Lagos");
+    const lga = getLGA("Lagos", all.lgas[0].id);
+    if (typeof state === "string" || typeof airports === "string" ||
+        typeof universities === "string" || typeof lga === "string") {
+      throw new Error("Expected Lagos records");
+    }
+
+    const original = structuredClone(state);
+    state.capital = "changed";
+    all.lgas[0].name = "changed";
+    lga.id = "changed";
+    airports[0].name = "changed";
+    universities[0].name = "changed";
+    expect(getStateInfo("Lagos")).toEqual(original);
+  });
+});
