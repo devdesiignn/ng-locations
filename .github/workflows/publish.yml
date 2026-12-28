@@ -1,6 +1,5 @@
 name: Publish to npm
 
-# Runs only when a GitHub Release is published — pushing a tag alone does not publish.
 on:
   release:
     types: [published]

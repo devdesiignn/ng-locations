@@ -14,7 +14,6 @@ export type State = {
   geopoliticalZone: GeoPoliticalZone;
 };
 
-/** The name and ID of a state. */
 export type StateSummary = Pick<State, "name" | "id">;
 
 /** A Local Government Area. */
