@@ -7,7 +7,7 @@ export default defineConfig({
   skipNodeModulesBundle: true,
   clean: true,
   target: "es2020",
-  sourcemap: true,
+  minify: true,
   treeshake: true,
 
   esbuildOptions(options) {

@@ -49,6 +49,13 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Umudike",
           type: "Federal",
         },
+        { name: "Gregory University", location: "Uturu", type: "Private" },
+        { name: "Clifford University", location: "Owerrinta", type: "Private" },
+        { name: "Spiritan University", location: "Nneochi", type: "Private" },
+        { name: "Nigerian British University", location: "Asa", type: "Private" },
+        { name: "Lux Mundi University", location: "Umuahia", type: "Private" },
+        { name: "Amadeus University", location: "Amizi", type: "Private" },
+        { name: "Heerey University", location: "Aba", type: "Private" },
       ],
       airports: [],
       geopoliticalZone: "South East",
@@ -95,6 +102,8 @@ export const NigeriaLocations: LocationRecord[] = [
           type: "State",
         },
         { name: "Federal University of Agriculture, Mubi", location: "Mubi", type: "Federal" },
+        { name: "American University of Nigeria", location: "Yola", type: "Private" },
+        { name: "Agga University", location: "Yola", type: "Private" },
       ],
       airports: [
         {
@@ -168,6 +177,12 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Federal University of Technology, Ikot Abasi", location: "Ikot Abasi", type: "Federal" },
         { name: "University of Maritime Studies", location: "Oron", type: "Federal" },
         { name: "Federal University of Agriculture and Technology, Obio-Akpa", location: "Obio-Akpa", type: "Federal" },
+        { name: "Obong University", location: "Obong Ntak", type: "Private" },
+        { name: "Ritman University", location: "Ikot Ekpene", type: "Private" },
+        { name: "Topfaith University", location: "Mkpatak", type: "Private" },
+        { name: "Southern Atlantic University", location: "Uyo", type: "Private" },
+        { name: "Godswill Akpabio University", location: "Uyo", type: "Private" },
+        { name: "Emmanuel Ekot University", location: "Eket", type: "Private" },
       ],
       airports: [
         {
@@ -243,6 +258,14 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Uli",
           type: "State",
         },
+        { name: "Madonna University", location: "Okija", type: "Private" },
+        { name: "Tansian University", location: "Umunya", type: "Private" },
+        { name: "Paul University", location: "Awka", type: "Private" },
+        { name: "Legacy University", location: "Okija", type: "Private" },
+        { name: "Peter University", location: "Achina-Onneh", type: "Private" },
+        { name: "University on the Niger", location: "Umunya", type: "Private" },
+        { name: "Shanahan University", location: "Onitsha", type: "Private" },
+        { name: "Transatlantic University of Medicine and Health Sciences", location: "Umuchukwu", type: "Private" },
       ],
       airports: [
         {
@@ -297,6 +320,8 @@ export const NigeriaLocations: LocationRecord[] = [
           type: "State",
         },
         { name: "Federal University of Health Sciences, Azare", location: "Azare", type: "Federal" },
+        { name: "Fortune University", location: "Magama Gumau", type: "Private" },
+        { name: "Dolphin Maria University", location: "Bauchi", type: "Private" },
       ],
       airports: [
         {
@@ -344,6 +369,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Federal University of Agriculture, Bassambiri", location: "Bassambiri", type: "Federal" },
         { name: "University of Africa", location: "Toru-Orua", type: "State" },
         { name: "Bayelsa Medical University", location: "Yenagoa", type: "State" },
+        { name: "Hensard University", location: "Toru-Orua", type: "Private" },
       ],
       airports: [
         {
@@ -399,6 +425,8 @@ export const NigeriaLocations: LocationRecord[] = [
         },
         { name: "Federal University of Health Sciences, Otukpo", location: "Otukpo", type: "Federal" },
         { name: "Benue State University of Agriculture, Science and Technology", location: "Ihugh", type: "State" },
+        { name: "University of Mkar", location: "Mkar", type: "Private" },
+        { name: "Nancy Ann Spring University", location: "Makurdi", type: "Private" },
       ],
       airports: [
         {
@@ -457,6 +485,7 @@ export const NigeriaLocations: LocationRecord[] = [
           type: "State",
         },
         { name: "Nigerian Army University", location: "Biu", type: "Federal" },
+        { name: "Al-Ansar University", location: "Maiduguri", type: "Private" },
       ],
       airports: [
         {
@@ -512,6 +541,10 @@ export const NigeriaLocations: LocationRecord[] = [
           type: "State",
         },
         { name: "Cross River University of Education and Entrepreneurship", location: "Akamkpa", type: "State" },
+        { name: "Arthur Jarvis University", location: "Akpabuyo", type: "Private" },
+        { name: "Havilla University", location: "Nde-Ikom", type: "Private" },
+        { name: "British Canadian University", location: "Obudu", type: "Private" },
+        { name: "Pearl University", location: "Calabar", type: "Private" },
       ],
       airports: [
         {
@@ -600,6 +633,15 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "University of Delta", location: "Agbor", type: "State" },
         { name: "Southern Delta University", location: "Ozoro", type: "State" },
         { name: "Dennis Osadebay University", location: "Asaba", type: "State" },
+        { name: "Novena University", location: "Ogume", type: "Private" },
+        { name: "Western Delta University", location: "Oghara", type: "Private" },
+        { name: "Edwin Clark University", location: "Kiagbodo", type: "Private" },
+        { name: "Michael and Cecilia Ibru University", location: "Agbarha-Otor", type: "Private" },
+        { name: "Margaret Lawrence University", location: "Galilee", type: "Private" },
+        { name: "Sports University", location: "Idumuje-Ugboko", type: "Private" },
+        { name: "Godday Erewa University", location: "Sapele", type: "Private" },
+        { name: "David Maduemezia University", location: "Asaba", type: "Private" },
+        { name: "Adin Open University", location: "Ubulu-Unor", type: "Private" },
       ],
       airports: [
         {
@@ -657,6 +699,8 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "David Umahi Federal University of Health Sciences", location: "Uburu", type: "Federal" },
         { name: "Ebonyi State University of ICT, Science and Technology", location: "Oferekpe", type: "State" },
         { name: "Ebonyi State University of Aeronautics and Aerospace Engineering", location: "Onueke", type: "State" },
+        { name: "Evangel University", location: "Akaeze", type: "Private" },
+        { name: "Euston University", location: "Abakaliki", type: "Private" },
       ],
       airports: [
         {
@@ -724,6 +768,14 @@ export const NigeriaLocations: LocationRecord[] = [
           type: "State",
         },
         { name: "Edo State University", location: "Iyamho", type: "State" },
+        { name: "Igbinedion University", location: "Okada", type: "Private" },
+        { name: "Benson Idahosa University", location: "Benin City", type: "Private" },
+        { name: "Wellspring University", location: "Benin City", type: "Private" },
+        { name: "Glorious Vision University", location: "Ogwa", type: "Private" },
+        { name: "Mudiame University", location: "Irrua", type: "Private" },
+        { name: "Lighthouse University", location: "Evbuobanosa", type: "Private" },
+        { name: "Tonie Iredia University of Communication", location: "Benin City", type: "Private" },
+        { name: "Adeche Momoh University", location: "Igarra", type: "Private" },
       ],
       airports: [
         {
@@ -782,6 +834,11 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Ikere-Ekiti",
           type: "State",
         },
+        { name: "Afe Babalola University", location: "Ado Ekiti", type: "Private" },
+        { name: "Hillside University of Science and Technology", location: "Okemesi", type: "Private" },
+        { name: "Venite University", location: "Iloro-Ekiti", type: "Private" },
+        { name: "High Flyers University", location: "Ikere-Ekiti", type: "Private" },
+        { name: "Ekiti-North University", location: "Ire-Ekiti", type: "Private" },
       ],
       airports: [
         {
@@ -837,6 +894,13 @@ export const NigeriaLocations: LocationRecord[] = [
         },
         { name: "Federal University of Allied Health Sciences", location: "Enugu", type: "Federal" },
         { name: "State University of Medical and Applied Sciences", location: "Igbo-Eno", type: "State" },
+        { name: "Caritas University", location: "Enugu", type: "Private" },
+        { name: "Renaissance University", location: "Enugu", type: "Private" },
+        { name: "Godfrey Okoye University", location: "Ugwuomu-Nike", type: "Private" },
+        { name: "Coal City University", location: "Enugu", type: "Private" },
+        { name: "Maduka University", location: "Ekwegbe", type: "Private" },
+        { name: "Peaceland University", location: "Enugu", type: "Private" },
+        { name: "Kevin Eze University", location: "Mgbowo", type: "Private" },
       ],
       airports: [
         {
@@ -874,6 +938,25 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "National Open University of Nigeria", location: "Abuja", type: "Federal" },
         { name: "African Aviation and Aerospace University", location: "Abuja", type: "Federal" },
         { name: "National University of Science and Technology", location: "Abuja", type: "Federal" },
+        { name: "African University of Science and Technology", location: "Abuja", type: "Private" },
+        { name: "Veritas University", location: "Abuja", type: "Private" },
+        { name: "Nile University of Nigeria", location: "Abuja", type: "Private" },
+        { name: "Baze University", location: "Abuja", type: "Private" },
+        { name: "Philomath University", location: "Kuje", type: "Private" },
+        { name: "European University of Nigeria", location: "Abuja", type: "Private" },
+        { name: "Canadian University of Nigeria", location: "Abuja", type: "Private" },
+        { name: "Cosmopolitan University", location: "Abuja", type: "Private" },
+        { name: "Miva Open University", location: "Abuja", type: "Private" },
+        { name: "Al-Muhibbah Open University", location: "Abuja", type: "Private" },
+        { name: "Prime University", location: "Kuje", type: "Private" },
+        { name: "African School of Economics", location: "Abuja", type: "Private" },
+        { name: "Eranova University", location: "Abuja", type: "Private" },
+        { name: "Leadership University", location: "Abuja", type: "Private" },
+        { name: "City University", location: "Abuja", type: "Private" },
+        { name: "Ummah University of Nigeria", location: "Abuja", type: "Private" },
+        { name: "Legend Metropolitan University", location: "Abuja", type: "Private" },
+        { name: "Adorable University of Nigeria", location: "Abuja", type: "Private" },
+        { name: "SKAUP Open University", location: "Abuja", type: "Private" },
       ],
       airports: [
         {
@@ -918,6 +1001,8 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Kashere",
           type: "Federal",
         },
+        { name: "North Eastern University", location: "Gombe", type: "Private" },
+        { name: "Jewel University", location: "Gombe", type: "Private" },
       ],
       airports: [
         {
@@ -1003,6 +1088,13 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Kingsley Ozumba Mbadiwe University", location: "Ogboko", type: "State" },
         { name: "University of Agriculture and Environmental Sciences", location: "Umuagwo", type: "State" },
         { name: "University of Innovation, Science and Technology", location: "Omuma", type: "State" },
+        { name: "Hezekiah University", location: "Umudi", type: "Private" },
+        { name: "Claretian University of Nigeria", location: "Nekede", type: "Private" },
+        { name: "Bridget University", location: "Okirika-Nweke", type: "Private" },
+        { name: "Azione Verde University", location: "Amaigbo", type: "Private" },
+        { name: "Maria Assumpta University", location: "Owerri", type: "Private" },
+        { name: "The Rock University", location: "Awo-Omamma", type: "Private" },
+        { name: "Canaanland University", location: "Ezinihitte Mbaise", type: "Private" },
       ],
       airports: [
         {
@@ -1130,6 +1222,11 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Air Force Institute of Technology", location: "Kaduna", type: "Federal" },
         { name: "Federal University of Education, Zaria", location: "Zaria", type: "Federal" },
         { name: "Federal University of Applied Sciences", location: "Kachia", type: "Federal" },
+        { name: "Greenfield University", location: "Kaduna", type: "Private" },
+        { name: "Franco British International University", location: "Kaduna", type: "Private" },
+        { name: "College of Petroleum and Energy Studies", location: "Kaduna", type: "Private" },
+        { name: "Tazkiyah University", location: "Kaduna", type: "Private" },
+        { name: "Omega University", location: "Kaduna", type: "Private" },
       ],
       airports: [
         {
@@ -1220,6 +1317,15 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Yusuf Maitama Sule Federal University of Education", location: "Kano", type: "Federal" },
         { name: "Federal University of Science and Technology, Kabo", location: "Kabo", type: "Federal" },
         { name: "Northwest University", location: "Kano", type: "State" },
+        { name: "Skyline University Nigeria", location: "Kano", type: "Private" },
+        { name: "Al-Istiqama University", location: "Sumaila", type: "Private" },
+        { name: "Maryam Abacha American University of Nigeria", location: "Kano", type: "Private" },
+        { name: "Capital City University", location: "Kano", type: "Private" },
+        { name: "Khalifa Isiyaku Rabiu University", location: "Kano", type: "Private" },
+        { name: "Baba-Ahmed University", location: "Kano", type: "Private" },
+        { name: "Azman University", location: "Kano", type: "Private" },
+        { name: "Elrazi Medical University", location: "Kano", type: "Private" },
+        { name: "Aminu Dabo University of Health Sciences", location: "Kano", type: "Private" },
       ],
       airports: [
         {
@@ -1286,6 +1392,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
         { name: "Federal University of Transportation", location: "Daura", type: "Federal" },
         { name: "Federal University of Medical and Health Sciences", location: "Funtua", type: "Federal" },
+        { name: "Al-Qalam University", location: "Katsina", type: "Private" },
       ],
       airports: [
         {
@@ -1344,6 +1451,7 @@ export const NigeriaLocations: LocationRecord[] = [
           type: "Federal",
         },
         { name: "Federal University of Agriculture, Zuru", location: "Zuru", type: "Federal" },
+        { name: "Rayhaan University", location: "Birnin Kebbi", type: "Private" },
       ],
       airports: [
         {
@@ -1403,6 +1511,9 @@ export const NigeriaLocations: LocationRecord[] = [
         },
         { name: "Confluence University of Science and Technology", location: "Osara", type: "State" },
         { name: "Kogi State University, Kabba", location: "Kabba", type: "State" },
+        { name: "Salem University", location: "Lokoja", type: "Private" },
+        { name: "Al-Bayan University", location: "Ankpa", type: "Private" },
+        { name: "Okunland University", location: "Isanlu", type: "Private" },
       ],
       airports: [],
       geopoliticalZone: "North Central",
@@ -1447,6 +1558,18 @@ export const NigeriaLocations: LocationRecord[] = [
           type: "State",
         },
         { name: "Kwara State University of Education", location: "Ilorin", type: "State" },
+        { name: "Al-Hikmah University", location: "Ilorin", type: "Private" },
+        { name: "Landmark University", location: "Omu-Aran", type: "Private" },
+        { name: "Summit University", location: "Offa", type: "Private" },
+        { name: "Ojaja University", location: "Eiyenkorin", type: "Private" },
+        { name: "Thomas Adewumi University", location: "Oko-Irese", type: "Private" },
+        { name: "Ahman Pategi University", location: "Pategi", type: "Private" },
+        { name: "University of Offa", location: "Offa", type: "Private" },
+        { name: "Muhammad Kamalud-Deen University", location: "Ilorin", type: "Private" },
+        { name: "Abdulrasaq Abubakar Toyin University", location: "Ganmo", type: "Private" },
+        { name: "Lens University", location: "Ilemona", type: "Private" },
+        { name: "Jimoh Babalola University", location: "Ilorin", type: "Private" },
+        { name: "Frontier Open University", location: "Ilorin", type: "Private" },
       ],
       airports: [
         {
@@ -1519,6 +1642,18 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Armed Forces College of Medicine", location: "Yaba", type: "Federal" },
         { name: "Lagos State University of Education", location: "Ijanikin", type: "State" },
         { name: "Lagos State University of Science and Technology", location: "Ikorodu", type: "State" },
+        { name: "Pan-Atlantic University", location: "Lekki", type: "Private" },
+        { name: "Caleb University", location: "Imota", type: "Private" },
+        { name: "Augustine University", location: "Ilara", type: "Private" },
+        { name: "Anchor University", location: "Ayobo", type: "Private" },
+        { name: "Eko University of Medical and Health Sciences", location: "Ijanikin", type: "Private" },
+        { name: "Maranatha University", location: "Lekki", type: "Private" },
+        { name: "James Hope University", location: "Lekki", type: "Private" },
+        { name: "Nigerian University of Technology and Management", location: "Apapa", type: "Private" },
+        { name: "Isaac Balami University of Aeronautics and Management", location: "Lagos", type: "Private" },
+        { name: "Unique Open University", location: "Ojo", type: "Private" },
+        { name: "Regnum Medical University", location: "Anthony", type: "Private" },
+        { name: "Bloomwoods Open University", location: "Ibeju-Lekki", type: "Private" },
       ],
       airports: [
         {
@@ -1565,6 +1700,10 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Lafia",
           type: "Federal",
         },
+        { name: "Bingham University", location: "Karu", type: "Private" },
+        { name: "Ave Maria University", location: "Piyanko", type: "Private" },
+        { name: "Mewar International University", location: "Masaka", type: "Private" },
+        { name: "Phoenix University", location: "Agwada", type: "Private" },
       ],
       airports: [],
       geopoliticalZone: "North Central",
@@ -1617,6 +1756,12 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Federal University of Education, Kontagora", location: "Kontagora", type: "Federal" },
         { name: "Abdulkadir Kure University", location: "Minna", type: "State" },
         { name: "Abdulsalami Abubakar University of Agriculture and Climate Action", location: "Mokwa", type: "State" },
+        { name: "Edusoko University", location: "Bida", type: "Private" },
+        { name: "Newgate University", location: "Minna", type: "Private" },
+        { name: "El-Amin University", location: "Minna", type: "Private" },
+        { name: "JEFAP University", location: "Suleja", type: "Private" },
+        { name: "Sani Bello University", location: "Kontagora", type: "Private" },
+        { name: "Mu'azu University", location: "Minna", type: "Private" },
       ],
       airports: [
         {
@@ -1689,6 +1834,25 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Tai Solarin Federal University of Education", location: "Ijagun", type: "Federal" },
         { name: "Federal University of Technology, Ilaro", location: "Ilaro", type: "Federal" },
         { name: "Moshood Abiola University of Science and Technology", location: "Abeokuta", type: "State" },
+        { name: "Babcock University", location: "Ilishan-Remo", type: "Private" },
+        { name: "Covenant University", location: "Ota", type: "Private" },
+        { name: "Bells University of Technology", location: "Ota", type: "Private" },
+        { name: "Crawford University", location: "Igbesa", type: "Private" },
+        { name: "Crescent University", location: "Abeokuta", type: "Private" },
+        { name: "McPherson University", location: "Seriki Sotayo", type: "Private" },
+        { name: "Southwestern University", location: "Okun-Owa", type: "Private" },
+        { name: "Chrisland University", location: "Abeokuta", type: "Private" },
+        { name: "Hallmark University", location: "Ijebu-Itele", type: "Private" },
+        { name: "Mountain Top University", location: "Makogi Oba", type: "Private" },
+        { name: "Christopher University", location: "Mowe", type: "Private" },
+        { name: "Trinity University", location: "Laloko", type: "Private" },
+        { name: "Aletheia University", location: "Ago-Iwoye", type: "Private" },
+        { name: "Vision University", location: "Ikogbo", type: "Private" },
+        { name: "Gerar University of Medical Science", location: "Imope-Ijebu", type: "Private" },
+        { name: "New City University", location: "Ayetoro", type: "Private" },
+        { name: "Monarch University", location: "Iyesi-Ota", type: "Private" },
+        { name: "American Open University", location: "Abeokuta", type: "Private" },
+        { name: "Abdulfattah Durojaiye University", location: "Abeokuta", type: "Private" },
       ],
       airports: [
         {
@@ -1752,6 +1916,12 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Adeyemi Federal University of Education", location: "Ondo", type: "Federal" },
         { name: "Adekunle Ajasin University", location: "Akungba-Akoko", type: "State" },
         { name: "University of Medical Sciences", location: "Ondo", type: "State" },
+        { name: "Achievers University", location: "Owo", type: "Private" },
+        { name: "Wesley University", location: "Ondo", type: "Private" },
+        { name: "Elizade University", location: "Ilara-Mokin", type: "Private" },
+        { name: "Sam Maris University", location: "Supare", type: "Private" },
+        { name: "University of Fortune", location: "Igbotako", type: "Private" },
+        { name: "Millennium Crest University", location: "Ikare-Akoko", type: "Private" },
       ],
       airports: [
         {
@@ -1818,6 +1988,20 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Federal University of Health Sciences, Ila Orangun", location: "Ila Orangun", type: "Federal" },
         { name: "Federal University of Agriculture and Developmental Studies", location: "Iragbiji", type: "Federal" },
         { name: "University of Ilesa", location: "Ilesa", type: "State" },
+        { name: "Bowen University", location: "Iwo", type: "Private" },
+        { name: "Redeemer's University", location: "Ede", type: "Private" },
+        { name: "Joseph Ayo Babalola University", location: "Ikeji-Arakeji", type: "Private" },
+        { name: "Fountain University", location: "Osogbo", type: "Private" },
+        { name: "Oduduwa University", location: "Ipetumodu", type: "Private" },
+        { name: "Adeleke University", location: "Ede", type: "Private" },
+        { name: "Kings University", location: "Ode-Omu", type: "Private" },
+        { name: "Westland University", location: "Iwo", type: "Private" },
+        { name: "Mercy Medical University", location: "Iwo", type: "Private" },
+        { name: "Minaret University", location: "Ikirun", type: "Private" },
+        { name: "Owolabi University", location: "Oke-Ila Orangun", type: "Private" },
+        { name: "Crestfield University", location: "Erin-Osun", type: "Private" },
+        { name: "Alolade Oyinlola University", location: "Okuku", type: "Private" },
+        { name: "Obokun University", location: "Ilase-Ijesa", type: "Private" },
       ],
       airports: [],
       geopoliticalZone: "South West",
@@ -1908,6 +2092,17 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Federal University of Agriculture and Technology, Okeho", location: "Okeho", type: "Federal" },
         { name: "First Technical University", location: "Ibadan", type: "State" },
         { name: "Emmanuel Alayande University of Education", location: "Oyo", type: "State" },
+        { name: "Ajayi Crowther University", location: "Oyo", type: "Private" },
+        { name: "Lead City University", location: "Ibadan", type: "Private" },
+        { name: "Kola Daisi University", location: "Ibadan", type: "Private" },
+        { name: "Dominican University", location: "Ibadan", type: "Private" },
+        { name: "Precious Cornerstone University", location: "Ibadan", type: "Private" },
+        { name: "Atiba University", location: "Oyo", type: "Private" },
+        { name: "Dominion University", location: "Ibadan", type: "Private" },
+        { name: "West Midlands Open University", location: "Ibadan", type: "Private" },
+        { name: "American Imperial University of Nigeria", location: "Wasimi", type: "Private" },
+        { name: "Oyo Empire University", location: "Kishi", type: "Private" },
+        { name: "ACE Open University", location: "Ibadan", type: "Private" },
       ],
       airports: [
         {
@@ -1962,6 +2157,8 @@ export const NigeriaLocations: LocationRecord[] = [
           type: "State",
         },
         { name: "Federal University of Education, Pankshin", location: "Pankshin", type: "Federal" },
+        { name: "Karl-Kumm University", location: "Vom", type: "Private" },
+        { name: "Anan University", location: "Kwall", type: "Private" },
       ],
       airports: [
         {
@@ -2023,6 +2220,10 @@ export const NigeriaLocations: LocationRecord[] = [
         },
         { name: "Federal University of Environment and Technology", location: "Tai", type: "Federal" },
         { name: "Ignatius Ajuru University of Education", location: "Rumuolumeni", type: "State" },
+        { name: "Rhema University", location: "Obeama-Asa", type: "Private" },
+        { name: "PAMO University of Medical Sciences", location: "Port Harcourt", type: "Private" },
+        { name: "Wigwe University", location: "Isiokpo", type: "Private" },
+        { name: "Stella Maris University", location: "Umuechem", type: "Private" },
       ],
       airports: [
         {
@@ -2083,6 +2284,9 @@ export const NigeriaLocations: LocationRecord[] = [
           type: "State",
         },
         { name: "Shehu Shagari University of Education", location: "Sokoto", type: "State" },
+        { name: "Saisa University of Medical Sciences and Technology", location: "Sokoto", type: "Private" },
+        { name: "Northwest University, Sokoto", location: "Sokoto", type: "Private" },
+        { name: "Iconic Open University", location: "Sokoto", type: "Private" },
       ],
       airports: [
         {
@@ -2137,6 +2341,8 @@ export const NigeriaLocations: LocationRecord[] = [
           location: "Gembu",
           type: "State",
         },
+        { name: "Kwararafa University", location: "Wukari", type: "Private" },
+        { name: "Greenland University", location: "Jalingo", type: "Private" },
       ],
       airports: [
         {
@@ -2228,6 +2434,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
         { name: "Federal University of Health Science and Technology", location: "Tsafe", type: "Federal" },
         { name: "Zamfara State University", location: "Talata Mafara", type: "State" },
+        { name: "Huda University", location: "Gusau", type: "Private" },
       ],
       airports: [],
       geopoliticalZone: "North West",

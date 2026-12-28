@@ -6,6 +6,18 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [2.2.0] — 2026-12-28
+
+### Added
+
+- **207 private universities.** The dataset now has all 355 universities recognised by the National Universities Commission: 79 federal, 69 state and 207 private. `getStateUniversities()` now returns private universities too, so filter on `type` if you only want public ones.
+
+### Changed
+
+- **Smaller download.** The published files are now minified and no longer include source maps, which takes the unpacked package from about 677 KB to under 200 KB. Nothing changes in how the library is used.
+
+---
+
 ## [2.1.0] — 2026-12-28
 
 ### Added
