@@ -6,6 +6,24 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [2.1.0] — 2026-12-28
+
+### Added
+
+- **77 universities: 42 federal and 35 state.** The dataset now has every federal (79) and state (69) university recognised by the National Universities Commission, up from 71 in total. Private universities are not included yet.
+
+### Changed
+
+- **Three universities renamed:**
+
+  | State   | Before                                 | After                                       | Why                                                    |
+  | ------- | -------------------------------------- | ------------------------------------------- | ------------------------------------------------------ |
+  | Adamawa | Modibbo Adama University of Technology | Modibbo Adama University                    | Renamed by law in 2021                                 |
+  | Bauchi  | Bauchi State University                | Sa'adu Zungur University                    | Renamed by law in 2024                                 |
+  | Ogun    | Federal University of Agriculture      | Federal University of Agriculture, Abeokuta | Tells it apart from those in Mubi, Zuru and Bassambiri |
+
+---
+
 ## [2.0.2] — 2026-12-28
 
 Data accuracy release: the dataset was checked against official sources, now listed in the [README](./README.md#sources). No functions or types changed, and all IDs are the same.

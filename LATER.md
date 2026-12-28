@@ -4,11 +4,15 @@ Things we decided not to do yet, and why.
 
 ## Data
 
-### Add the rest of the universities (planned for 2.1.0)
+### Add the private universities (planned for 2.2.0)
 
-Right now each state lists only one or two universities. Nigeria has over 270 (federal, state and private), so most are missing.
+All federal and state universities are in, but none of the private ones. The National Universities Commission (NUC) listed 207 in December 2026.
 
-We haven't added them yet because every entry needs to be correct: the exact name, the state and town it's in, and whether it's federal, state or private. The National Universities Commission (NUC) publishes the official lists (linked in the [README](./README.md#sources)), so those are the source for names and types. They don't always give the town, so that has to be confirmed separately. The plan is to turn the lists into data entries, check them state by state, and release them as a minor version. Adding universities doesn't break anything for existing users.
+They are a separate release because many were only licensed in 2026, so their towns are harder to confirm. The plan is the same as for the public ones: take the NUC list, check it state by state against the [NUC register](https://enuc.nuc.edu.ng/nus), and release a minor version. Adding universities doesn't break anything for existing users.
+
+### Add more details for each university
+
+The NUC also publishes each university's website and the year it was founded. We haven't added them because nobody has asked for them yet, and they would make the package bigger.
 
 ### Add Yobe's new airport
 
@@ -26,4 +30,4 @@ The zones were checked against Wikipedia only. The Constitution's list of states
 
 ### Make the package smaller for people who only need part of it
 
-Every user downloads the full dataset (about 80 KB), even if they only call `getAllStates()`. This isn't a problem at the current size. If the dataset grows a lot, for example after the universities are added, it may be worth splitting it up so people only load what they use.
+Every user downloads the full dataset (about 90 KB), even if they only call `getAllStates()`. This isn't a problem at the current size. If the dataset grows a lot, for example after the private universities are added, it may be worth splitting it up so people only load what they use.
