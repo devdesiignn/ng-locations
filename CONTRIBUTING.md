@@ -15,13 +15,27 @@ A source matters more than anything else: it lets the fix be checked and keeps t
 ## Making a change
 
 ```bash
-npm install
+npm install        # also installs the git hooks
+npm run lint
+npm run format     # or format:check to check without changing files
 npm run typecheck
 npm test
 npm run build
 ```
 
-All four must pass; CI runs the same checks on every pull request.
+CI runs all of these on every pull request. The git hooks run them for you locally: lint, format check, typecheck and tests before each commit, and a build before each push.
+
+### Commit messages
+
+Commit messages follow [Conventional Commits](https://www.conventionalcommits.org/) and are checked by commitlint, both locally and on every commit in a pull request:
+
+```text
+<type>: <short summary in lower case>
+```
+
+Types: `feat`, `fix`, `data` (changes to the dataset), `docs`, `test`, `refactor`, `perf`, `style`, `build`, `ci`, `chore`, `revert`. Add `!` after the type for a breaking change, e.g. `feat!: return undefined when not found`.
+
+Examples: `data: add Ekiti airport`, `fix: match LGA names with apostrophes`.
 
 ### Data rules
 

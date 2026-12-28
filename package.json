@@ -18,10 +18,14 @@
   "scripts": {
     "build": "tsup",
     "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
     "test": "vitest run",
     "test:watch": "vitest",
-    "prepublishOnly": "npm run typecheck && npm test && npm run build",
-    "ids:update": "vitest run tests/ids.test.ts --mode update-ids"
+    "ids:update": "vitest run tests/ids.test.ts --mode update-ids",
+    "prepare": "husky",
+    "prepublishOnly": "npm run typecheck && npm run lint && npm test && npm run build"
   },
   "keywords": [
     "nigeria",
@@ -45,9 +49,16 @@
   "author": "Muiz Haruna (devdesiignn) <hmuiyze@gmail.com>",
   "license": "MIT",
   "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@eslint/js": "^10.0.1",
     "@types/node": "^25.6.0",
+    "eslint": "^10.17.0",
+    "husky": "^9.1.7",
+    "prettier": "^3.10.3",
     "tsup": "^9.0.0",
     "typescript": "^5.5.3",
+    "typescript-eslint": "^8.77.0",
     "vitest": "^4.1.4"
   },
   "sideEffects": false
