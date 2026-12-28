@@ -51,6 +51,7 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
+      - run: npm run check:size
       - name: Smoke test built package (CJS + ESM)
         run: |
           node -e "const m = require('./dist/index.js'); if (typeof m.getAllStates !== 'function') process.exit(1)"
