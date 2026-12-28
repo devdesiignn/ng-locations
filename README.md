@@ -78,7 +78,7 @@ getAllStatesInfo();
 //     capital: "Umuahia",
 //     id: "2e14a7ed-349a-44f6-9e12-abfec3e5f6ed",
 //     lgas: [...],
-//     landMass: 6320,
+//     landMass: 4900,
 //     universities: [...],
 //     airports: [],
 //     geopoliticalZone: "South East",
@@ -136,7 +136,7 @@ Returned as a number in square kilometres:
 ```ts
 import { getStateLandMass } from "ng-locations";
 
-getStateLandMass("Rivers"); // => 11077
+getStateLandMass("Rivers"); // => 10575
 ```
 
 ### Get geo-political zone of a state
@@ -291,9 +291,30 @@ const { getAllStates, getStateCapital } = require("ng-locations");
 
 ## Data
 
-- **LGAs** follow the official list of 774 Local Government Areas. LGA and state IDs are stable UUIDs; they do not change between releases.
+- **LGAs** follow the official list of 774 Local Government Areas. LGA and state IDs are stable UUIDs; they do not change between releases. Earlier spellings that have since been corrected (e.g. `"Chafe"` for Tsafe) still work in lookups.
 - **Land mass** figures are total state area in km².
+- **Airport type** follows official designation: `International` means FAAN lists the airport as international, or the federal government has designated it for international flights. Having "International" in its name is not enough.
+- **Universities** are a partial list, one or two per state for now.
 - Spotted something wrong or out of date? See [CONTRIBUTING.md](./CONTRIBUTING.md) — data corrections are very welcome.
+
+### Sources
+
+Last checked December 2026.
+
+| Data           | Source                                                                                                                                                                                                                                                              |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| LGAs, capitals | [1999 Constitution, First Schedule](https://www.constituteproject.org/constitution/Nigeria_2011). LGAs also checked against the [UN OCHA boundary list](https://data.humdata.org/dataset/cod-ab-nga) and the census tables in the NBS abstract below                |
+| Land mass      | National Bureau of Statistics, [Annual Abstract of Statistics 2012](https://nigerianstat.gov.ng/pdfuploads/annual_abstract_2012.pdf), Table 1 (Office of the Surveyor-General)                                                                                      |
+| Universities   | National Universities Commission lists: [federal](https://www.nuc.edu.ng/nigerian-univerisities/federal-univeristies/), [state](https://www.nuc.edu.ng/nigerian-univerisities/state-univerisity/). Some towns come from Wikipedia                                   |
+| IATA codes     | [IATA code search](https://www.iata.org/en/publications/directories/code-search/)                                                                                                                                                                                   |
+| Airport type   | FAAN lists: [international](https://faan.gov.ng/international-airports/), [domestic](https://faan.gov.ng/local-airports/). Uyo: [ministerial designation, November 2025](https://www.thecable.ng/keyamo-says-uyo-airport-now-designated-for-international-flights/) |
+| Zones          | [Wikipedia](https://en.wikipedia.org/wiki/Geopolitical_zones_of_Nigeria)                                                                                                                                                                                            |
+
+Known limits:
+
+- The zones have no official source here yet.
+- Airports that FAAN does not list, such as Asaba and Gombe, are marked `Domestic` because no formal international designation was found for them.
+- Official lists contain typos and sometimes disagree on LGA spellings, so accepted variants such as Ilesa/Ilesha were left as they are.
 
 ---
 
