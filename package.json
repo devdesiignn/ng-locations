@@ -44,10 +44,10 @@
   "author": "Muiz Haruna (devdesiignn) <hmuiyze@gmail.com>",
   "license": "MIT",
   "devDependencies": {
-    "@types/node": "^25.6.0",
+    "@types/node": "^26.6.12",
     "tsup": "^9.0.0",
-    "typescript": "^5.5.3",
-    "vitest": "^4.1.4"
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   },
   "sideEffects": false
 }
