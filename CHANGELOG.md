@@ -6,6 +6,28 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [1.0.1] — 2026-12-28
+
+### Fixed
+
+- **37 missing LGAs added.** Every state (and the FCT) was missing one LGA, so the dataset held 737 of Nigeria's 774. Added: Aba North, Demsa, Abak, Aguata, Alkaleri, Brass, Agatu, Abadam, Abi, Aniocha North, Abakaliki, Akoko-Edo, Ado Ekiti, Aninri, Abaji, Akko, Aboh Mbaise, Auyo, Birnin Gwari, Ajingi, Bakori, Aleiro, Adavi, Asa, Agege, Akwanga, Agaie, Abeokuta North, Akoko North-East, Atakunmosa East, Afijio, Bokkos, Abua/Odual, Binji, Ardo Kola, Bade, Anka. Existing LGA IDs are unchanged.
+- **Query results no longer share state with the dataset.** Mutating a returned array or object (e.g. `getStateLGAs("Abia").shift()`) previously changed results for every later caller. Thanks @AndreLBGit (#10).
+- **Non-string input no longer throws.** `getStateInfo(undefined)` and similar calls from plain JavaScript now return the not-found message instead of crashing on `.trim()`.
+
+### Added
+
+- **Public types are now exported**: `State`, `StateSummary`, `LGA`, `University`, `Airport`.
+
+  ```ts
+  import type { State, LGA } from "ng-locations";
+  ```
+
+  These were never exported before, so this is purely additive.
+- **Dataset integrity tests**: 774 LGAs in total, official per-state counts, no duplicate LGA names within a state, unique UUIDs.
+- **CI**: typecheck, tests, build and a CJS/ESM smoke test run on every push and PR (Node 20/22/24).
+
+---
+
 ## [1.0.0] — 2025
 
 ### Breaking Changes
@@ -18,7 +40,7 @@ This release is a full rewrite and rename of the original `use-nigeria-location`
 - **All functions renamed** — the `use` prefix has been dropped in favour of `get`, and abbreviations have been expanded for clarity:
 
   | Before (`use-nigeria-location`) | After (`ng-locations`) |
-  |---|---|
+  | --- | --- |
   | `useAllStatesInfo` | `getAllStatesInfo` |
   | `useAllStates` | `getAllStates` |
   | `useStateInfo` | `getStateInfo` |

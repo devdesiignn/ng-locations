@@ -1,0 +1,72 @@
+import { describe, it, expect } from "vitest";
+import { getAllStatesInfo } from "@/functions";
+
+// Official LGA counts per state (INEC: 774 LGAs in total).
+const OFFICIAL_LGA_COUNTS: Record<string, number> = {
+  Abia: 17,
+  Adamawa: 21,
+  "Akwa Ibom": 31,
+  Anambra: 21,
+  Bauchi: 20,
+  Bayelsa: 8,
+  Benue: 23,
+  Borno: 27,
+  "Cross River": 18,
+  Delta: 25,
+  Ebonyi: 13,
+  Edo: 18,
+  Ekiti: 16,
+  Enugu: 17,
+  "Federal Capital Territory": 6,
+  Gombe: 11,
+  Imo: 27,
+  Jigawa: 27,
+  Kaduna: 23,
+  Kano: 44,
+  Katsina: 34,
+  Kebbi: 21,
+  Kogi: 21,
+  Kwara: 16,
+  Lagos: 20,
+  Nasarawa: 13,
+  Niger: 25,
+  Ogun: 20,
+  Ondo: 18,
+  Osun: 30,
+  Oyo: 33,
+  Plateau: 17,
+  Rivers: 23,
+  Sokoto: 23,
+  Taraba: 16,
+  Yobe: 17,
+  Zamfara: 14,
+};
+
+const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
+
+describe("dataset integrity", () => {
+  const states = getAllStatesInfo();
+
+  it("has 774 LGAs in total", () => {
+    const total = states.reduce((sum, state) => sum + state.lgas.length, 0);
+    expect(total).toBe(774);
+  });
+
+  it.each(Object.entries(OFFICIAL_LGA_COUNTS))("%s has %i LGAs", (name, count) => {
+    const state = states.find((s) => s.name === name);
+    expect(state?.lgas.length).toBe(count);
+  });
+
+  it("has no duplicate LGA names within a state", () => {
+    for (const state of states) {
+      const names = state.lgas.map((lga) => lga.name.toLowerCase());
+      expect(new Set(names).size, state.name).toBe(names.length);
+    }
+  });
+
+  it("uses unique, lowercase UUIDs for every state and LGA", () => {
+    const ids = states.flatMap((state) => [state.id, ...state.lgas.map((lga) => lga.id)]);
+    expect(new Set(ids).size).toBe(ids.length);
+    for (const id of ids) expect(id).toMatch(UUID);
+  });
+});

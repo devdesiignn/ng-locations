@@ -24,7 +24,8 @@ pnpm add ng-locations
 
 - **Search by name or ID** — pass a state name like `"Lagos"` or its UUID interchangeably
 - **Input sanitization** — leading/trailing spaces and casing are handled automatically, so `"  lagos  "`, `"LAGOS"`, and `"Lagos"` all work
-- **Full TypeScript support** — all functions and return types are fully typed
+- **Complete LGA data** — all 774 LGAs across the 36 states and the FCT
+- **Full TypeScript support** — all functions are typed, and the data types are exported
 - **Zero dependencies** — no external packages required
 - **Framework-agnostic** — works in Node.js, React, Vue, Svelte, or any JS environment
 - **Dual package** — ships as both ESM and CommonJS
@@ -134,6 +135,7 @@ import { getStateLGAs } from "ng-locations";
 
 getStateLGAs("Abia");
 // => [
+//   { name: "Aba North", id: "6a28fe7b-..." },
 //   { name: "Aba South", id: "4c840cb1-..." },
 //   { name: "Arochukwu", id: "f46f5f01-..." },
 //   ...
@@ -189,39 +191,45 @@ All functions return the result directly or a `string` error message when the lo
 
 | Function | Parameters | Returns |
 |---|---|---|
-| `getAllStatesInfo()` | — | `TStateInfo[]` |
-| `getAllStates()` | — | `TState[]` |
-| `getStateInfo(idOrName)` | `string` | `TStateInfo \| string` |
-| `getState(idOrName)` | `string` | `TState \| string` |
+| `getAllStatesInfo()` | — | `State[]` |
+| `getAllStates()` | — | `StateSummary[]` |
+| `getStateInfo(idOrName)` | `string` | `State \| string` |
+| `getState(idOrName)` | `string` | `StateSummary \| string` |
 | `getStateCapital(idOrName)` | `string` | `string` |
 | `getStateLandMass(idOrName)` | `string` | `string` |
 | `getStateGeoPoliticalZone(idOrName)` | `string` | `string` |
-| `getStateLGAs(idOrName)` | `string` | `TLGA[] \| string` |
-| `getLGA(stateIdOrName, lgaIdOrName)` | `string, string` | `TLGA \| string` |
-| `getStateUniversities(idOrName)` | `string` | `TUniversity[] \| string` |
-| `getStateAirports(idOrName)` | `string` | `TAirport[] \| string` |
+| `getStateLGAs(idOrName)` | `string` | `LGA[] \| string` |
+| `getLGA(stateIdOrName, lgaIdOrName)` | `string, string` | `LGA \| string` |
+| `getStateUniversities(idOrName)` | `string` | `University[] \| string` |
+| `getStateAirports(idOrName)` | `string` | `Airport[] \| string` |
 
 ### Types
 
+All types are exported from the package entry:
+
 ```ts
-type TStateInfo = {
+import type { State, StateSummary, LGA, University, Airport } from "ng-locations";
+```
+
+```ts
+type State = {
   name: string;
   capital: string;
   id: string;
-  lgas: TLGA[];
+  lgas: LGA[];
   land_mass: string;
-  universities: TUniversity[];
-  airports: TAirport[];
+  universities: University[];
+  airports: Airport[];
   geopolitical_zone: string;
 };
 
-type TState = { name: string; id: string };
+type StateSummary = { name: string; id: string };
 
-type TLGA = { name: string; id: string };
+type LGA = { name: string; id: string };
 
-type TUniversity = { name: string; location: string; type: string };
+type University = { name: string; location: string; type: string };
 
-type TAirport = { name: string; IATA_code: string; type: string };
+type Airport = { name: string; IATA_code: string; type: string };
 ```
 
 ---

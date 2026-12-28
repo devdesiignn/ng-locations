@@ -1,12 +1,13 @@
-import { TLocationInfo } from "@/types";
+import type { LocationRecord } from "@/types";
 
-export const NigeriaLocations: TLocationInfo[] = [
+export const NigeriaLocations: LocationRecord[] = [
   {
     state: {
       name: "Abia",
       capital: "Umuahia",
       id: "2e14a7ed-349a-44f6-9e12-abfec3e5f6ed",
       lgas: [
+        { name: "Aba North", id: "7373f3c8-7533-4f6f-b19a-a89b9d45a8b6" },
         { name: "Aba South", id: "4c840cb1-8f58-40d3-9aff-5a3b77fdba71" },
         { name: "Arochukwu", id: "f46f5f01-43e1-440c-84a5-72382d0e6b94" },
         { name: "Bende", id: "836932e0-0aa7-4f7c-a3ef-44b5d30775c4" },
@@ -59,6 +60,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Yola",
       id: "3ac495b8-4196-4126-bf9e-bb8d43a0355d",
       lgas: [
+        { name: "Demsa", id: "6536bf12-260c-4d1a-9a8d-9b1a88a21c6f" },
         { name: "Fufure", id: "72ec4817-b0dc-409a-8e10-104a5af5b878" },
         { name: "Ganye", id: "6e6b08f5-cbbe-44d4-ad31-5c9d50281bab" },
         { name: "Gayuk", id: "bbc1118d-0878-4926-b064-d45b91dc755a" },
@@ -109,6 +111,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Uyo",
       id: "b6ed5429-7677-4aad-bf2a-97ce4f211494",
       lgas: [
+        { name: "Abak", id: "3db3f6a4-bc43-4749-aa6e-125b54723377" },
         {
           name: "Eastern Obolo",
           id: "74341b4d-a61c-4834-91e0-832fb69b0c0b",
@@ -178,6 +181,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Awka",
       id: "0e271f96-7c39-4785-a848-756063f03102",
       lgas: [
+        { name: "Aguata", id: "af94485a-a61c-47d4-852b-dbb38594f235" },
         {
           name: "Anambra East",
           id: "a4241c8e-4cb1-491f-8c2d-ad7b90c2c028",
@@ -252,6 +256,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Bauchi",
       id: "7619a71a-bbe6-49c7-84f4-f63640a9ce05",
       lgas: [
+        { name: "Alkaleri", id: "7a57d93e-9815-4421-89d5-9a04c9a8f297" },
         { name: "Bauchi", id: "2ab83110-2798-44ae-a145-465466feaa94" },
         { name: "Bogoro", id: "04aa79bf-1c4b-4685-81e4-e520e1c68be8" },
         { name: "Damban", id: "f5b0fef6-4f04-4dc6-b226-fdcd08832cd0" },
@@ -304,6 +309,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Yenagoa",
       id: "cf2dbe4e-3e3b-4468-b139-784b705aaccf",
       lgas: [
+        { name: "Brass", id: "054e3510-0930-4173-b1cf-1f526fc097db" },
         { name: "Ekeremor", id: "ac8fafec-5f06-4d39-b2f5-af9eb9823f3b" },
         {
           name: "Kolokuma/Opokuma",
@@ -347,6 +353,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Makurdi",
       id: "7ea56097-9797-436d-b7be-1a4760f2605d",
       lgas: [
+        { name: "Agatu", id: "12555e8b-cca4-42ff-b1bd-29ce9d9cdef9" },
         { name: "Apa", id: "5ef882b3-b30f-478b-a593-84cdf75fcd89" },
         { name: "Ado", id: "00459df8-ad7d-4071-9a3e-07cf0600be23" },
         { name: "Buruku", id: "e62274dc-1227-48b5-8ec5-f29fbd7613c6" },
@@ -399,6 +406,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Maiduguri",
       id: "069616ef-7e11-448d-875d-9825ed09d3af",
       lgas: [
+        { name: "Abadam", id: "9be07f78-2ffc-4100-a110-8544e115386c" },
         { name: "Askira/Uba", id: "50ef303e-3a5b-42b0-9639-f8356b787c5f" },
         { name: "Bama", id: "b94099d3-6b3d-4044-b40d-fce7999d6606" },
         { name: "Bayo", id: "fc12e793-eec0-4cdb-b29b-ee3393549815" },
@@ -455,6 +463,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Calabar",
       id: "7df293bc-7a7e-4dd2-9bf0-3df300be8d61",
       lgas: [
+        { name: "Abi", id: "afd1a7bd-567d-4219-854f-4be7a4b823fd" },
         { name: "Akamkpa", id: "dd07fe98-778a-4925-b6de-976141043a4b" },
         { name: "Akpabuyo", id: "613ee9b6-76b6-41f5-baee-3f0e1b1051d8" },
         { name: "Bakassi", id: "5ad10ef1-44e1-4cb2-8b51-514470b959b2" },
@@ -508,6 +517,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Asaba",
       id: "4c142f4d-15c7-468d-bae0-81aa0ef1e744",
       lgas: [
+        { name: "Aniocha North", id: "07eb9345-ebe2-4333-842d-86912dfd2b2a" },
         {
           name: "Aniocha South",
           id: "e32db79e-03df-4bfc-93b1-b58f874f61ba",
@@ -594,6 +604,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Abakaliki",
       id: "f406e503-58a1-4168-897d-0a376740ea18",
       lgas: [
+        { name: "Abakaliki", id: "7f0c8bb8-fd25-49ef-b841-ba47808dae1f" },
         {
           name: "Afikpo North",
           id: "0123d914-63fe-4f32-94d9-9461c2bc664a",
@@ -642,6 +653,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Benin City",
       id: "24094715-376a-4274-89d9-6303eccb4465",
       lgas: [
+        { name: "Akoko-Edo", id: "01989c68-e050-49af-8f0e-ae8e1642386d" },
         { name: "Egor", id: "1b8c8cf3-e70c-4917-a92f-fb0ed08ca6a8" },
         {
           name: "Esan Central",
@@ -707,6 +719,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Ado-Ekiti",
       id: "46342a17-da7f-4240-9855-2e5b1f773cab",
       lgas: [
+        { name: "Ado Ekiti", id: "02e18e45-0ae7-4d3e-bd2f-8d90321d728f" },
         { name: "Efon", id: "4c664493-2495-4321-bb0c-a53738f9e97f" },
         { name: "Ekiti East", id: "67b21d73-9a0f-47a4-96d1-a2e22855c528" },
         {
@@ -752,6 +765,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Enugu",
       id: "01b6ca13-7185-4beb-be79-540d8c872a85",
       lgas: [
+        { name: "Aninri", id: "a7b5e542-6d36-47c3-8720-aed4871f265d" },
         { name: "Awgu", id: "aad7bae1-9f85-4979-8e39-f3bd84e6b17b" },
         { name: "Enugu East", id: "65811e77-bfd4-4808-ad7f-f1c7095872b5" },
         { name: "Enugu North", id: "8c461ceb-ff0b-4515-bc79-ab0dc0a6b8ca" },
@@ -804,6 +818,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Abuja",
       id: "78d1ef1d-5f0f-475c-8033-217b60b2f739",
       lgas: [
+        { name: "Abaji", id: "a7ff6470-a22b-4b4f-a380-38a7989e2016" },
         { name: "Bwari", id: "048a6559-5262-4cdc-adab-4498bc26dca8" },
         { name: "Gwagwalada", id: "804360c5-e2de-4cd4-8d7e-950b0f91177e" },
         { name: "Kuje", id: "399fcc34-c0f6-4be4-8806-c9ccd9f752ca" },
@@ -837,6 +852,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Gombe",
       id: "12c0ad85-dd81-4c67-b6f0-ab72a7b4b5db",
       lgas: [
+        { name: "Akko", id: "18aeefd0-9713-4ce7-8e38-4c879613730c" },
         { name: "Balanga", id: "51a3495a-ab5d-4dbd-b64f-8323ff3f97e8" },
         { name: "Billiri", id: "0526bbaa-202d-4e6e-884d-80ee39f069ec" },
         { name: "Dukku", id: "7f8c3746-0c85-4925-b61e-bde03bf3d126" },
@@ -880,6 +896,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Owerri",
       id: "9da83d7a-7739-4f72-a85d-a10ba92f5769",
       lgas: [
+        { name: "Aboh Mbaise", id: "d242d51b-b2f2-42ef-b436-7dbfc717098c" },
         {
           name: "Ahiazu Mbaise",
           id: "a167ce41-e5cf-4803-a50e-458d47a5c02c",
@@ -960,6 +977,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Dutse",
       id: "439c101a-44e4-48d2-928e-8552a7a0f996",
       lgas: [
+        { name: "Auyo", id: "2101d942-2b9c-4675-a2b0-1900ea4e5503" },
         { name: "Babura", id: "a833fac3-41d1-4339-9644-6534e09921dd" },
         { name: "Biriniwa", id: "3288e960-d789-4208-baef-e4d352c0c015" },
         { name: "Birnin Kudu", id: "67e1b905-c22b-435e-8a56-f139cc483802" },
@@ -1017,6 +1035,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Kaduna",
       id: "54036a86-e8b3-4718-9a30-0252b4d63bb8",
       lgas: [
+        { name: "Birnin Gwari", id: "0d2c5092-b70d-4f83-b30f-a92b5d2eb5d2" },
         { name: "Chikun", id: "bba3d11c-60d2-4748-85fe-2a98634fb8ff" },
         { name: "Giwa", id: "5319713e-b24b-4be5-ae24-320c13a7fc82" },
         { name: "Igabi", id: "1bc027c7-5066-4d35-9993-2a08ac3a8b25" },
@@ -1078,6 +1097,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Kano",
       id: "4111205d-adbf-4631-972c-044083d3b68d",
       lgas: [
+        { name: "Ajingi", id: "fe9437ec-6da2-489c-91a2-af9422c1fe87" },
         { name: "Albasu", id: "6806eca9-4f15-4911-b79a-15d5b15a2f9b" },
         { name: "Bagwai", id: "79097341-54f5-48c5-ac38-0f1625703810" },
         { name: "Bebeji", id: "e976d8f2-7098-43d3-b26a-d0289c0ba5c8" },
@@ -1163,6 +1183,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Katsina",
       id: "d0fbe1ce-908e-43e3-bb4f-0a37c24684cf",
       lgas: [
+        { name: "Bakori", id: "c5efbe10-7fb3-4f12-9949-1cdd07646926" },
         { name: "Batagarawa", id: "7ac5378c-fdc4-46a6-b9d6-09ece2542553" },
         { name: "Batsari", id: "f6f27408-5636-4bc9-aa73-a4aa58c3787a" },
         { name: "Baure", id: "6ff83cb6-fe2d-4188-9145-47a41bdcce57" },
@@ -1226,6 +1247,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Birnin Kebbi",
       id: "4a87d34e-f9c7-4027-abb8-550591216eda",
       lgas: [
+        { name: "Aleiro", id: "874a8c02-db33-4d42-97fa-8d6a6dbcc42b" },
         { name: "Arewa Dandi", id: "6350789c-d24c-4b6c-b8a6-939a14e54f67" },
         { name: "Argungu", id: "3f98ec4d-5815-4a2a-8e9e-8572ce47bd3b" },
         { name: "Augie", id: "fb824b94-f9c7-4cfe-b95d-fb5a65059640" },
@@ -1282,6 +1304,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Lokoja",
       id: "6849b121-08da-4a6a-875d-90d1c6bc2c0d",
       lgas: [
+        { name: "Adavi", id: "2247f3a4-442d-4900-9755-36fb459f4383" },
         { name: "Ajaokuta", id: "40163efb-c37a-4e1e-8d31-fb3771e48850" },
         { name: "Ankpa", id: "9c956b5d-bb4d-4ee8-8f8b-56904ffedbe4" },
         { name: "Bassa", id: "16819e11-5c9c-4ee7-8d8a-92e6f086284b" },
@@ -1332,6 +1355,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Ilorin",
       id: "73bcb016-7954-416c-bd6f-510c319f2cf5",
       lgas: [
+        { name: "Asa", id: "fe756d1d-a725-4eab-81ed-c9b312433c9b" },
         { name: "Baruten", id: "3e063f18-fba1-4e2b-9723-2f88410fa660" },
         { name: "Edu", id: "4c8c2068-e2d8-4b99-8741-784f6f4370e5" },
         { name: "Ekiti", id: "d629604f-5687-4068-a63c-16b376b3f78e" },
@@ -1380,6 +1404,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Ikeja",
       id: "234b4455-7ffa-4c09-9b51-1d046c6d8fad",
       lgas: [
+        { name: "Agege", id: "a5ea6c7a-ca12-4fd7-985d-aeaf5d3f5a15" },
         {
           name: "Ajeromi-Ifelodun",
           id: "9a8f003e-4862-4558-8645-f299e192d907",
@@ -1447,6 +1472,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Lafia",
       id: "a6264f7a-5eee-4935-8c40-2740900ad21a",
       lgas: [
+        { name: "Akwanga", id: "b01aaf92-ece7-4068-8731-df9a4a94efad" },
         { name: "Awe", id: "8e33a11f-399b-45d6-9320-9cb621c70d58" },
         { name: "Doma", id: "7a1ebaad-7c31-4f01-8487-cbc21593bce3" },
         { name: "Karu", id: "be29e1e1-bec4-4982-a0ca-e97ea87682f3" },
@@ -1486,6 +1512,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Minna",
       id: "7fd3f634-d20a-48c3-9216-f29b700a6afc",
       lgas: [
+        { name: "Agaie", id: "f1b8fc9f-a408-454a-a346-a67ae4ca297f" },
         { name: "Agwara", id: "69ea8ce5-875a-4836-b758-c131f4276709" },
         { name: "Bida", id: "822a56d1-8c0b-476d-816e-fbd4976f5e0d" },
         { name: "Borgu", id: "df190f5d-d053-44ab-bec1-0b810a18c0c4" },
@@ -1540,6 +1567,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Abeokuta",
       id: "20c94348-38ef-474c-968b-b740f225acd0",
       lgas: [
+        { name: "Abeokuta North", id: "fb373f40-6b26-425d-85da-2678d3ed6d26" },
         {
           name: "Abeokuta South",
           id: "63a7c9ea-b1db-45fd-ba4f-2997e1553256",
@@ -1601,6 +1629,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Akure",
       id: "5005b83c-3d44-460f-a979-884640da5d9d",
       lgas: [
+        { name: "Akoko North-East", id: "65090a48-502f-4d64-8162-d2f73b2b48a8" },
         {
           name: "Akoko North-West",
           id: "da4403cb-2b6e-4160-9f19-11874696e6aa",
@@ -1660,6 +1689,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Osogbo",
       id: "25c3021a-0e43-417e-9928-eb460f085c07",
       lgas: [
+        { name: "Atakunmosa East", id: "abc986f5-a623-41f9-9634-4891faa7d539" },
         {
           name: "Atakunmosa West",
           id: "c2dfa0dc-30c1-43b8-9e15-efb1efe8951f",
@@ -1716,6 +1746,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Ibadan",
       id: "cf00740f-b3c5-4676-b8c5-db7a7f328d59",
       lgas: [
+        { name: "Afijio", id: "d7e59f03-40e2-4c6c-9443-60bfd1358834" },
         { name: "Akinyele", id: "d567ee9d-5e4e-4574-85d0-b3be8cb7575a" },
         { name: "Atiba", id: "a3f9c8cf-c73b-4030-807d-277132cfc5cf" },
         { name: "Atisbo", id: "4a0fd361-8e69-4325-a4ff-a68ae5105dcb" },
@@ -1808,6 +1839,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Jos",
       id: "b4b111c3-8688-4fac-93a4-65b1c43673bb",
       lgas: [
+        { name: "Bokkos", id: "393151e9-f927-4bc2-a793-2d26167df947" },
         { name: "Barkin Ladi", id: "de76a769-2414-457f-b425-d967717abea2" },
         { name: "Bassa", id: "0adbd2df-2654-4845-b036-ff05ad2ba770" },
         { name: "Jos East", id: "83a0e8ce-c624-4739-8df9-95d30380c894" },
@@ -1860,6 +1892,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Port Harcourt",
       id: "977bcb30-a6bc-4e63-9590-6c5ed66b8274",
       lgas: [
+        { name: "Abua/Odual", id: "cc2ef7d0-e5d7-4fb5-818a-41abe3a49dd3" },
         { name: "Ahoada East", id: "3f32b0c4-7917-4a38-84ec-a3123dd3b304" },
         { name: "Ahoada West", id: "9da93f2e-c8dc-4f99-9a3e-005377cc6cf3" },
         { name: "Akuku-Toru", id: "9295fde6-d9be-4280-b805-6de5b4504db7" },
@@ -1918,6 +1951,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Sokoto",
       id: "c659da77-b862-45d2-a2aa-04381cabce57",
       lgas: [
+        { name: "Binji", id: "4253a7c9-0830-4bc3-8397-c87986c1d215" },
         { name: "Bodinga", id: "9b1b4d2b-3128-4fa0-84c0-8d224b44bb17" },
         { name: "Dange Shuni", id: "71fc58f1-415d-460d-93d5-ca2756e518d0" },
         { name: "Gada", id: "8973e36a-d03c-482e-a92a-63dd315c1eb7" },
@@ -1976,6 +2010,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Jalingo",
       id: "af2f8eeb-24b8-44e0-b43d-3f06c73b2c77",
       lgas: [
+        { name: "Ardo Kola", id: "d7c0dd03-f61f-4c37-a651-2e27ee4843bf" },
         { name: "Bali", id: "79975f20-0572-41db-959f-4bacb411d48d" },
         { name: "Donga", id: "edbac48e-9060-421f-85a9-4c62728807d7" },
         { name: "Gashaka", id: "539bfaf6-a417-43b8-9a93-5dc4c611e5cb" },
@@ -2024,6 +2059,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Damaturu",
       id: "1a0bbf8e-5eb9-4740-8f68-39bc16a436a6",
       lgas: [
+        { name: "Bade", id: "dc3ff00b-7da9-459d-9db7-00871a3fffae" },
         { name: "Bursari", id: "2bb505af-b423-42d0-9a8a-25246a53bf0b" },
         { name: "Damaturu", id: "dd88898e-1008-4258-91f5-805b3143d631" },
         { name: "Fika", id: "3f71ac83-389e-4c84-b9ef-a04b1916a317" },
@@ -2070,6 +2106,7 @@ export const NigeriaLocations: TLocationInfo[] = [
       capital: "Gusau",
       id: "23dcf8db-fa44-424c-b127-5a64dfc0f7d2",
       lgas: [
+        { name: "Anka", id: "1278aa9b-930d-4c3c-b6c5-65c5ecd89d03" },
         { name: "Bakura", id: "255fd07b-8d38-4513-b7cf-d382b6138684" },
         {
           name: "Birnin Magaji/Kiyaw",

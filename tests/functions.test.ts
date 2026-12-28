@@ -237,3 +237,18 @@ describe("independent query results", () => {
     expect(getStateInfo("Lagos")).toEqual(original);
   });
 });
+
+describe("non-string input", () => {
+  it("returns not-found instead of throwing", () => {
+    const bad = [undefined, null, 42, {}] as unknown as string[];
+    for (const input of bad) {
+      expect(typeof getStateInfo(input)).toBe("string");
+      expect(typeof getLGA("Abia", input)).toBe("string");
+    }
+  });
+
+  it("does not match an empty string", () => {
+    expect(typeof getStateInfo("")).toBe("string");
+    expect(typeof getStateInfo("   ")).toBe("string");
+  });
+});

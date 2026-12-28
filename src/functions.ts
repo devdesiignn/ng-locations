@@ -3,15 +3,16 @@
  * @package ng-locations
  */
 
-import { TState, TLGA, TStateInfo, TUniversity, TAirport } from "@/types";
+import type { State, StateSummary, LGA, University, Airport } from "@/types";
 import { NigeriaLocations } from "@/data/ng-locations";
 
 /**
  * Sanitizes a lookup key — trims whitespace and lowercases.
  * Applied to all user-supplied IDs and names before matching.
+ * Non-string input (e.g. `undefined` from plain JS callers) becomes an empty key, which never matches.
  */
-function sanitize(value: string): string {
-  return value.trim().toLowerCase();
+function sanitize(value: unknown): string {
+  return typeof value === "string" ? value.trim().toLowerCase() : "";
 }
 
 /**
@@ -19,9 +20,9 @@ function sanitize(value: string): string {
  * Internal helper. Matches a state by either its UUID or its name (case-insensitive, whitespace-trimmed).
  *
  * @param {string} idOrName - A state UUID or state name.
- * @returns {TStateInfo | undefined}
+ * @returns {State | undefined}
  */
-function findState(idOrName: string): TStateInfo | undefined {
+function findState(idOrName: string): State | undefined {
   const key = sanitize(idOrName);
   return NigeriaLocations.find((location) => {
     return location.state.id === key || location.state.name.toLowerCase() === key;
@@ -32,11 +33,11 @@ function findState(idOrName: string): TStateInfo | undefined {
  * @function findLGA
  * Internal helper. Matches an LGA within a state by either its UUID or its name.
  *
- * @param {TLGA[]} lgas - Array of LGAs to search within.
+ * @param {LGA[]} lgas - Array of LGAs to search within.
  * @param {string} idOrName - A LGA UUID or LGA name.
- * @returns {TLGA | undefined}
+ * @returns {LGA | undefined}
  */
-function findLGA(lgas: TLGA[], idOrName: string): TLGA | undefined {
+function findLGA(lgas: LGA[], idOrName: string): LGA | undefined {
   const key = sanitize(idOrName);
   return lgas.find((lga) => {
     return lga.id === key || lga.name.toLowerCase() === key;
@@ -47,7 +48,7 @@ function copyRecords<T extends object>(records: T[]): T[] {
   return records.map((record) => ({ ...record }));
 }
 
-function copyState(state: TStateInfo): TStateInfo {
+function copyState(state: State): State {
   return {
     ...state,
     lgas: copyRecords(state.lgas),
@@ -62,9 +63,9 @@ function copyState(state: TStateInfo): TStateInfo {
  * @function getAllStatesInfo
  * Returns full data for every state.
  *
- * @returns {TStateInfo[]}
+ * @returns {State[]}
  */
-export function getAllStatesInfo(): TStateInfo[] {
+export function getAllStatesInfo(): State[] {
   return NigeriaLocations.map((location) => copyState(location.state));
 }
 
@@ -72,9 +73,9 @@ export function getAllStatesInfo(): TStateInfo[] {
  * @function getAllStates
  * Returns the name and ID of every state.
  *
- * @returns {TState[]}
+ * @returns {StateSummary[]}
  */
-export function getAllStates(): TState[] {
+export function getAllStates(): StateSummary[] {
   return NigeriaLocations.map((location) => ({
     name: location.state.name,
     id: location.state.id,
@@ -88,9 +89,9 @@ export function getAllStates(): TState[] {
  * Returns all data for a single state.
  *
  * @param {string} idOrName - State UUID or name (e.g. "Lagos" or the UUID).
- * @returns {TStateInfo | string} State data, or an error message if not found.
+ * @returns {State | string} State data, or an error message if not found.
  */
-export function getStateInfo(idOrName: string): TStateInfo | string {
+export function getStateInfo(idOrName: string): State | string {
   const state = findState(idOrName);
   return state ? copyState(state) : "State not found. Check the ID or name passed.";
 }
@@ -100,9 +101,9 @@ export function getStateInfo(idOrName: string): TStateInfo | string {
  * Returns the name and ID of a single state.
  *
  * @param {string} idOrName - State UUID or name.
- * @returns {TState | string}
+ * @returns {StateSummary | string}
  */
-export function getState(idOrName: string): TState | string {
+export function getState(idOrName: string): StateSummary | string {
   const state = findState(idOrName);
   if (!state) return "State not found. Check the ID or name passed.";
   return { id: state.id, name: state.name };
@@ -148,9 +149,9 @@ export function getStateGeoPoliticalZone(idOrName: string): string {
  * Returns all LGAs in a state.
  *
  * @param {string} idOrName - State UUID or name.
- * @returns {TLGA[] | string}
+ * @returns {LGA[] | string}
  */
-export function getStateLGAs(idOrName: string): TLGA[] | string {
+export function getStateLGAs(idOrName: string): LGA[] | string {
   const state = findState(idOrName);
   return state ? copyRecords(state.lgas) : "State not found. Check the ID or name passed.";
 }
@@ -161,9 +162,9 @@ export function getStateLGAs(idOrName: string): TLGA[] | string {
  *
  * @param {string} stateIdOrName - State UUID or name.
  * @param {string} lgaIdOrName - LGA UUID or name.
- * @returns {TLGA | string}
+ * @returns {LGA | string}
  */
-export function getLGA(stateIdOrName: string, lgaIdOrName: string): TLGA | string {
+export function getLGA(stateIdOrName: string, lgaIdOrName: string): LGA | string {
   const state = findState(stateIdOrName);
   if (!state) return "State not found. Check the ID or name passed.";
 
@@ -178,9 +179,9 @@ export function getLGA(stateIdOrName: string, lgaIdOrName: string): TLGA | strin
  * Returns all universities in a state.
  *
  * @param {string} idOrName - State UUID or name.
- * @returns {TUniversity[] | string}
+ * @returns {University[] | string}
  */
-export function getStateUniversities(idOrName: string): TUniversity[] | string {
+export function getStateUniversities(idOrName: string): University[] | string {
   const state = findState(idOrName);
   return state ? copyRecords(state.universities) : "State not found. Check the ID or name passed.";
 }
@@ -192,9 +193,9 @@ export function getStateUniversities(idOrName: string): TUniversity[] | string {
  * Returns all airports in a state.
  *
  * @param {string} idOrName - State UUID or name.
- * @returns {TAirport[] | string}
+ * @returns {Airport[] | string}
  */
-export function getStateAirports(idOrName: string): TAirport[] | string {
+export function getStateAirports(idOrName: string): Airport[] | string {
   const state = findState(idOrName);
   return state ? copyRecords(state.airports) : "State not found. Check the ID or name passed.";
 }
