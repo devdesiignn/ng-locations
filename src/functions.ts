@@ -3,7 +3,7 @@
  * @package ng-locations
  */
 
-import type { State, StateSummary, LGA, University, Airport } from "@/types";
+import type { State, StateSummary, LGA, University, Airport, GeoPoliticalZone } from "@/types";
 import { NigeriaLocations } from "@/data/ng-locations";
 
 /**
@@ -115,15 +115,15 @@ export function getAllStates(): StateSummary[] {
 
 // ─── Geo-political zones ──────────────────────────────────────────────────────
 
-const ZONES = ["North Central", "North East", "North West", "South East", "South South", "South West"];
+const ZONES: GeoPoliticalZone[] = ["North Central", "North East", "North West", "South East", "South South", "South West"];
 
 /**
  * @function getZones
  * Returns the six geo-political zones.
  *
- * @returns {string[]}
+ * @returns {GeoPoliticalZone[]}
  */
-export function getZones(): string[] {
+export function getZones(): GeoPoliticalZone[] {
   return [...ZONES];
 }
 
@@ -137,7 +137,7 @@ export function getZones(): string[] {
 export function getStatesByZone(zone: string): StateSummary[] {
   const key = normalize(zone);
   if (!key) return [];
-  return NigeriaLocations.filter((location) => normalize(location.state.geopolitical_zone) === key).map(
+  return NigeriaLocations.filter((location) => normalize(location.state.geopoliticalZone) === key).map(
     (location) => ({ name: location.state.name, id: location.state.id }),
   );
 }
@@ -167,11 +167,11 @@ export function getStatesByLGA(lgaIdOrName: string): StateSummary[] {
  * Returns all data for a single state.
  *
  * @param {string} idOrName - State UUID or name (e.g. "Lagos" or the UUID).
- * @returns {State | string} State data, or an error message if not found.
+ * @returns {State | undefined} `undefined` if no state matches.
  */
-export function getStateInfo(idOrName: string): State | string {
+export function getStateInfo(idOrName: string): State | undefined {
   const state = findState(idOrName);
-  return state ? copyState(state) : "State not found. Check the ID or name passed.";
+  return state && copyState(state);
 }
 
 /**
@@ -179,12 +179,11 @@ export function getStateInfo(idOrName: string): State | string {
  * Returns the name and ID of a single state.
  *
  * @param {string} idOrName - State UUID or name.
- * @returns {StateSummary | string}
+ * @returns {StateSummary | undefined}
  */
-export function getState(idOrName: string): StateSummary | string {
+export function getState(idOrName: string): StateSummary | undefined {
   const state = findState(idOrName);
-  if (!state) return "State not found. Check the ID or name passed.";
-  return { id: state.id, name: state.name };
+  return state && { id: state.id, name: state.name };
 }
 
 /**
@@ -192,21 +191,21 @@ export function getState(idOrName: string): StateSummary | string {
  * Returns the capital city of a state.
  *
  * @param {string} idOrName - State UUID or name.
- * @returns {string}
+ * @returns {string | undefined}
  */
-export function getStateCapital(idOrName: string): string {
-  return findState(idOrName)?.capital ?? "State not found. Check the ID or name passed.";
+export function getStateCapital(idOrName: string): string | undefined {
+  return findState(idOrName)?.capital;
 }
 
 /**
  * @function getStateLandMass
- * Returns the land mass of a state.
+ * Returns the land area of a state in square kilometres.
  *
  * @param {string} idOrName - State UUID or name.
- * @returns {string}
+ * @returns {number | undefined}
  */
-export function getStateLandMass(idOrName: string): string {
-  return findState(idOrName)?.land_mass ?? "State not found. Check the ID or name passed.";
+export function getStateLandMass(idOrName: string): number | undefined {
+  return findState(idOrName)?.landMass;
 }
 
 /**
@@ -214,10 +213,10 @@ export function getStateLandMass(idOrName: string): string {
  * Returns the geo-political zone of a state.
  *
  * @param {string} idOrName - State UUID or name.
- * @returns {string}
+ * @returns {GeoPoliticalZone | undefined}
  */
-export function getStateGeoPoliticalZone(idOrName: string): string {
-  return findState(idOrName)?.geopolitical_zone ?? "State not found. Check the ID or name passed.";
+export function getStateGeoPoliticalZone(idOrName: string): GeoPoliticalZone | undefined {
+  return findState(idOrName)?.geopoliticalZone;
 }
 
 // ─── LGA queries ──────────────────────────────────────────────────────────────
@@ -227,11 +226,11 @@ export function getStateGeoPoliticalZone(idOrName: string): string {
  * Returns all LGAs in a state.
  *
  * @param {string} idOrName - State UUID or name.
- * @returns {LGA[] | string}
+ * @returns {LGA[] | undefined} `undefined` if no state matches.
  */
-export function getStateLGAs(idOrName: string): LGA[] | string {
+export function getStateLGAs(idOrName: string): LGA[] | undefined {
   const state = findState(idOrName);
-  return state ? copyRecords(state.lgas) : "State not found. Check the ID or name passed.";
+  return state && copyRecords(state.lgas);
 }
 
 /**
@@ -240,14 +239,12 @@ export function getStateLGAs(idOrName: string): LGA[] | string {
  *
  * @param {string} stateIdOrName - State UUID or name.
  * @param {string} lgaIdOrName - LGA UUID or name.
- * @returns {LGA | string}
+ * @returns {LGA | undefined} `undefined` if the state or the LGA does not match.
  */
-export function getLGA(stateIdOrName: string, lgaIdOrName: string): LGA | string {
+export function getLGA(stateIdOrName: string, lgaIdOrName: string): LGA | undefined {
   const state = findState(stateIdOrName);
-  if (!state) return "State not found. Check the ID or name passed.";
-
-  const lga = findLGA(state.lgas, lgaIdOrName);
-  return lga ? { ...lga } : "LGA not found. Check the ID or name passed.";
+  const lga = state && findLGA(state.lgas, lgaIdOrName);
+  return lga && { ...lga };
 }
 
 // ─── University queries ───────────────────────────────────────────────────────
@@ -257,11 +254,11 @@ export function getLGA(stateIdOrName: string, lgaIdOrName: string): LGA | string
  * Returns all universities in a state.
  *
  * @param {string} idOrName - State UUID or name.
- * @returns {University[] | string}
+ * @returns {University[] | undefined} `undefined` if no state matches.
  */
-export function getStateUniversities(idOrName: string): University[] | string {
+export function getStateUniversities(idOrName: string): University[] | undefined {
   const state = findState(idOrName);
-  return state ? copyRecords(state.universities) : "State not found. Check the ID or name passed.";
+  return state && copyRecords(state.universities);
 }
 
 // ─── Airport queries ──────────────────────────────────────────────────────────
@@ -271,9 +268,9 @@ export function getStateUniversities(idOrName: string): University[] | string {
  * Returns all airports in a state.
  *
  * @param {string} idOrName - State UUID or name.
- * @returns {Airport[] | string}
+ * @returns {Airport[] | undefined} `undefined` if no state matches.
  */
-export function getStateAirports(idOrName: string): Airport[] | string {
+export function getStateAirports(idOrName: string): Airport[] | undefined {
   const state = findState(idOrName);
-  return state ? copyRecords(state.airports) : "State not found. Check the ID or name passed.";
+  return state && copyRecords(state.airports);
 }

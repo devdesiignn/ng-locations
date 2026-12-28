@@ -37,7 +37,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
         { name: "Umu Nneochi", id: "4df16429-2f21-4fb5-84ea-c7c153447989" },
       ],
-      land_mass: "6,320 km²",
+      landMass: 6320,
       universities: [
         {
           name: "Abia State University",
@@ -51,7 +51,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
       ],
       airports: [],
-      geopolitical_zone: "South East",
+      geopoliticalZone: "South East",
     },
   },
   {
@@ -82,7 +82,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Yola North", id: "710796cd-edcb-48fd-a45d-99de9f975034" },
         { name: "Yola South", id: "099118aa-dfa1-48a3-8922-7a7d2ce1a727" },
       ],
-      land_mass: "36,917 km²",
+      landMass: 36917,
       universities: [
         {
           name: "Modibbo Adama University of Technology",
@@ -98,11 +98,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Yola Airport",
-          IATA_code: "YOL",
+          iataCode: "YOL",
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "North East",
+      geopoliticalZone: "North East",
     },
   },
   {
@@ -152,7 +152,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
         { name: "Uyo", id: "7a3d77d1-1e2c-4388-be86-a523ceb47cc2" },
       ],
-      land_mass: "7,081 km²",
+      landMass: 7081,
       universities: [
         {
           name: "University of Uyo",
@@ -168,11 +168,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Akwa Ibom Airport",
-          IATA_code: "QUO",
+          iataCode: "QUO",
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "South South",
+      geopoliticalZone: "South South",
     },
   },
   {
@@ -227,7 +227,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
         { name: "Oyi", id: "c18e0eee-831c-42c3-bae4-061fee6ab798" },
       ],
-      land_mass: "4,844 km²",
+      landMass: 4844,
       universities: [
         {
           name: "Nnamdi Azikiwe University",
@@ -243,11 +243,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Chinua Achebe International Airport",
-          IATA_code: "",
+          iataCode: null,
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "South East",
+      geopoliticalZone: "South East",
     },
   },
   {
@@ -280,7 +280,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Warji", id: "b492415a-8894-440c-b60c-5bc9d8383c1b" },
         { name: "Zaki", id: "684b7710-4b29-410c-be08-609745cd1b67" },
       ],
-      land_mass: "49,119 km²",
+      landMass: 49119,
       universities: [
         {
           name: "Abubakar Tafawa Balewa University",
@@ -296,11 +296,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Sir Abubakar Tafawa Balewa Airport",
-          IATA_code: "BCU",
+          iataCode: "BCU",
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "North East",
+      geopoliticalZone: "North East",
     },
   },
   {
@@ -324,7 +324,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
         { name: "Yenagoa", id: "976b9d8d-5cec-49f6-acab-99385b124b9f" },
       ],
-      land_mass: "10,773 km²",
+      landMass: 10773,
       universities: [
         {
           name: "Niger Delta University",
@@ -340,11 +340,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Bayelsa International Airport",
-          IATA_code: "",
+          iataCode: null,
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "South South",
+      geopoliticalZone: "South South",
     },
   },
   {
@@ -377,7 +377,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Ushongo", id: "92c2ec9f-0269-4088-bfcd-db2166f17a6f" },
         { name: "Vandeikya", id: "66cb5de9-5eb9-4c40-b980-85d9693ad5ed" },
       ],
-      land_mass: "34,059 km²",
+      landMass: 34059,
       universities: [
         {
           name: "Benue State University",
@@ -393,11 +393,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Makurdi Airport",
-          IATA_code: "MDI",
+          iataCode: "MDI",
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "North Central",
+      geopoliticalZone: "North Central",
     },
   },
   {
@@ -434,7 +434,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Nganzai", id: "0cc478db-720e-4589-8353-2fb9cd57f80b" },
         { name: "Shani", id: "7414241f-018e-4550-98e3-e543312fdd4c" },
       ],
-      land_mass: "70,898 km²",
+      landMass: 70898,
       universities: [
         {
           name: "University of Maiduguri",
@@ -450,11 +450,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Maiduguri International Airport",
-          IATA_code: "MIU",
+          iataCode: "MIU",
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "North East",
+      geopoliticalZone: "North East",
     },
   },
   {
@@ -488,7 +488,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Yakuur", id: "9ef882aa-eb51-4d04-bfda-ba87ead2dba4" },
         { name: "Yala", id: "376c14d7-690b-47cb-8b6d-a024eeeb9624" },
       ],
-      land_mass: "20,156 km²",
+      landMass: 20156,
       universities: [
         {
           name: "University of Calabar",
@@ -504,11 +504,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Margaret Ekpo International Airport",
-          IATA_code: "CBQ",
+          iataCode: "CBQ",
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "South South",
+      geopoliticalZone: "South South",
     },
   },
   {
@@ -570,7 +570,7 @@ export const NigeriaLocations: LocationRecord[] = [
           id: "e68f771d-62e5-43ea-8a44-2f652f5d1d8d",
         },
       ],
-      land_mass: "17,698 km²",
+      landMass: 17698,
       universities: [
         {
           name: "Delta State University",
@@ -586,16 +586,16 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Asaba International Airport",
-          IATA_code: "ABB",
+          iataCode: "ABB",
           type: "Domestic",
         },
         {
           name: "Warri Airport",
-          IATA_code: "QRW",
+          iataCode: "QRW",
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "South South",
+      geopoliticalZone: "South South",
     },
   },
   {
@@ -624,7 +624,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Ohaukwu", id: "d9f72d50-1244-45f6-9d0d-46413bb4c23a" },
         { name: "Onicha", id: "1e96d88a-2c76-4752-bfa1-b9dbffcad699" },
       ],
-      land_mass: "5,670 km²",
+      landMass: 5670,
       universities: [
         {
           name: "Ebonyi State University",
@@ -640,11 +640,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Ebonyi International Airport",
-          IATA_code: "",
+          iataCode: null,
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "South East",
+      geopoliticalZone: "South East",
     },
   },
   {
@@ -690,7 +690,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Owan West", id: "326c1fa9-31eb-49a7-bb4f-6f3abd9d4462" },
         { name: "Uhunmwonde", id: "4f7f9611-595e-4586-82ea-50fc57cb3a0f" },
       ],
-      land_mass: "17,802 km²",
+      landMass: 17802,
       universities: [
         {
           name: "University of Benin",
@@ -706,11 +706,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Benin Airport",
-          IATA_code: "BNI",
+          iataCode: "BNI",
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "South South",
+      geopoliticalZone: "South South",
     },
   },
   {
@@ -742,7 +742,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Moba", id: "77797dd1-6802-42df-92c1-97b9ac8f61e0" },
         { name: "Oye", id: "bfce923c-4063-4a69-9b79-d1625d847d05" },
       ],
-      land_mass: "6,353 km²",
+      landMass: 6353,
       universities: [
         {
           name: "Ekiti State University",
@@ -756,7 +756,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
       ],
       airports: [],
-      geopolitical_zone: "South West",
+      geopoliticalZone: "South West",
     },
   },
   {
@@ -789,7 +789,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Udi", id: "0dfdcc2f-5f9d-4f81-8ca2-6f5bd64be3a5" },
         { name: "Uzo Uwani", id: "cc698da2-7c3c-4b2f-b4e7-06065cc017c9" },
       ],
-      land_mass: "7,161 km²",
+      landMass: 7161,
       universities: [
         {
           name: "University of Nigeria",
@@ -805,11 +805,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Akanu Ibiam International Airport",
-          IATA_code: "ENU",
+          iataCode: "ENU",
           type: "International",
         },
       ],
-      geopolitical_zone: "South East",
+      geopoliticalZone: "South East",
     },
   },
   {
@@ -828,7 +828,7 @@ export const NigeriaLocations: LocationRecord[] = [
           id: "d9cd074b-5bd1-4344-9485-1dadcee3e3ec",
         },
       ],
-      land_mass: "7,315 km²",
+      landMass: 7315,
       universities: [
         {
           name: "University of Abuja",
@@ -839,11 +839,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Nnamdi Azikiwe International Airport",
-          IATA_code: "ABV",
+          iataCode: "ABV",
           type: "International",
         },
       ],
-      geopolitical_zone: "North Central",
+      geopoliticalZone: "North Central",
     },
   },
   {
@@ -867,7 +867,7 @@ export const NigeriaLocations: LocationRecord[] = [
           id: "0743eaef-56fe-4b7a-9f14-ef90bd08075f",
         },
       ],
-      land_mass: "20,265 km²",
+      landMass: 20265,
       universities: [
         {
           name: "Gombe State University",
@@ -883,11 +883,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Gombe Lawanti International Airport",
-          IATA_code: "GMO",
+          iataCode: "GMO",
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "North East",
+      geopoliticalZone: "North East",
     },
   },
   {
@@ -948,7 +948,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Owerri West", id: "014fd952-1af5-427c-8eb0-e4199d3fd710" },
         { name: "Unuimo", id: "6db1c914-21ed-4e10-831e-7a67c9f93c3b" },
       ],
-      land_mass: "5,530 km²",
+      landMass: 5530,
       universities: [
         {
           name: "Imo State University",
@@ -964,11 +964,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Sam Mbakwe Airport",
-          IATA_code: "QOW",
+          iataCode: "QOW",
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "South East",
+      geopoliticalZone: "South East",
     },
   },
   {
@@ -1011,7 +1011,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Taura", id: "35f43bf1-3d2b-4fb1-84d8-9f65647beec7" },
         { name: "Yankwashi", id: "824e91cf-faae-4fd5-83af-79b50926af63" },
       ],
-      land_mass: "23,154 km²",
+      landMass: 23154,
       universities: [
         {
           name: "Federal University, Dutse",
@@ -1022,11 +1022,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Dutse International Airport",
-          IATA_code: "DUT",
+          iataCode: "DUT",
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "North West",
+      geopoliticalZone: "North West",
     },
   },
   {
@@ -1068,7 +1068,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
         { name: "Zaria", id: "e4f191e8-46c3-4bb2-8b0e-fea3779cdcfb" },
       ],
-      land_mass: "46,053 km²",
+      landMass: 46053,
       universities: [
         {
           name: "Ahmadu Bello University",
@@ -1084,11 +1084,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Kaduna International Airport",
-          IATA_code: "KAD",
+          iataCode: "KAD",
           type: "International",
         },
       ],
-      geopolitical_zone: "North West",
+      geopoliticalZone: "North West",
     },
   },
   {
@@ -1154,7 +1154,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Warawa", id: "18a925bb-d064-450d-b706-64c1cb949477" },
         { name: "Wudil", id: "0d28de09-d66c-4974-b023-bfea0ea16f15" },
       ],
-      land_mass: "20,131 km²",
+      landMass: 20131,
       universities: [
         {
           name: "Bayero University",
@@ -1170,11 +1170,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Mallam Aminu Kano International Airport",
-          IATA_code: "KAN",
+          iataCode: "KAN",
           type: "International",
         },
       ],
-      geopolitical_zone: "North West",
+      geopoliticalZone: "North West",
     },
   },
   {
@@ -1218,7 +1218,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Sandamu", id: "4cbf8066-341f-44f7-a359-07efcda73f25" },
         { name: "Zango", id: "1a47c02b-b78a-4304-9d5c-47255ae5e148" },
       ],
-      land_mass: "24,192 km²",
+      landMass: 24192,
       universities: [
         {
           name: "Umaru Musa Yar'adua University",
@@ -1234,11 +1234,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Katsina Airport",
-          IATA_code: "DKA",
+          iataCode: "DKA",
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "North West",
+      geopoliticalZone: "North West",
     },
   },
   {
@@ -1275,7 +1275,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Yauri", id: "2ee839db-d99b-4099-b4b2-32e0f882532f" },
         { name: "Zuru", id: "d337a652-2be5-4776-9b4e-7be4918045df" },
       ],
-      land_mass: "36,800 km²",
+      landMass: 36800,
       universities: [
         {
           name: "Kebbi State University of Science and Technology",
@@ -1291,11 +1291,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Sir Ahmadu Bello International Airport",
-          IATA_code: "ZTU",
+          iataCode: "ZTU",
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "North West",
+      geopoliticalZone: "North West",
     },
   },
   {
@@ -1332,7 +1332,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Yagba East", id: "466648c0-69be-4de4-9c98-5f090462b522" },
         { name: "Yagba West", id: "f058ec6b-cbf2-4eaf-9d6f-a690efeb12f6" },
       ],
-      land_mass: "29,833 km²",
+      landMass: 29833,
       universities: [
         {
           name: "Kogi State University",
@@ -1346,7 +1346,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
       ],
       airports: [],
-      geopolitical_zone: "North Central",
+      geopoliticalZone: "North Central",
     },
   },
   {
@@ -1375,7 +1375,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Oyun", id: "a37ddff6-f381-443f-80b6-84e7c9683380" },
         { name: "Pategi", id: "e4808a09-12ed-4f64-9312-e06a66457b72" },
       ],
-      land_mass: "36,825 km²",
+      landMass: 36825,
       universities: [
         {
           name: "University of Ilorin",
@@ -1391,11 +1391,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Ilorin International Airport",
-          IATA_code: "ILR",
+          iataCode: "ILR",
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "North Central",
+      geopoliticalZone: "North Central",
     },
   },
   {
@@ -1443,7 +1443,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Shomolu", id: "08831a78-67c9-4806-9918-7454a18f002c" },
         { name: "Surulere", id: "ffb3df7c-04a8-4845-b0e8-02990b3a8c55" },
       ],
-      land_mass: "3,577 km²",
+      landMass: 3577,
       universities: [
         {
           name: "University of Lagos",
@@ -1459,11 +1459,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Murtala Muhammed International Airport",
-          IATA_code: "LOS",
+          iataCode: "LOS",
           type: "International",
         },
       ],
-      geopolitical_zone: "South West",
+      geopoliticalZone: "South West",
     },
   },
   {
@@ -1489,7 +1489,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Toto", id: "d619074d-1d12-43c8-9676-88551d8908c2" },
         { name: "Wamba", id: "090dd0ce-6f49-4600-8b6c-7487664b37e2" },
       ],
-      land_mass: "27,117 km²",
+      landMass: 27117,
       universities: [
         {
           name: "Nasarawa State University",
@@ -1503,7 +1503,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
       ],
       airports: [],
-      geopolitical_zone: "North Central",
+      geopoliticalZone: "North Central",
     },
   },
   {
@@ -1538,7 +1538,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Tafa", id: "4784680b-0d25-415e-ac36-49e1a0512c58" },
         { name: "Wushishi", id: "7c07f82f-9dc9-4560-9d2d-d5b13df293d8" },
       ],
-      land_mass: "76,363 km²",
+      landMass: 76363,
       universities: [
         {
           name: "Federal University of Technology, Minna",
@@ -1554,11 +1554,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Minna Airport",
-          IATA_code: "MXJ",
+          iataCode: "MXJ",
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "North Central",
+      geopoliticalZone: "North Central",
     },
   },
   {
@@ -1606,7 +1606,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Remo North", id: "a6c9d030-a69f-43c6-b1db-9d2d2c6b6fc8" },
         { name: "Shagamu", id: "8584ad2d-9479-4317-88c9-e08cbea330f1" },
       ],
-      land_mass: "16,762 km²",
+      landMass: 16762,
       universities: [
         {
           name: "Federal University of Agriculture",
@@ -1620,7 +1620,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
       ],
       airports: [],
-      geopolitical_zone: "South West",
+      geopoliticalZone: "South West",
     },
   },
   {
@@ -1660,7 +1660,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Ose", id: "636c8bd6-73c7-4f04-a5e0-61323c91a10a" },
         { name: "Owo", id: "d882738a-7470-492e-a7d7-3e90ccedc417" },
       ],
-      land_mass: "15,500 km²",
+      landMass: 15500,
       universities: [
         {
           name: "Federal University of Technology, Akure",
@@ -1676,11 +1676,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Akure Airport",
-          IATA_code: "AKR",
+          iataCode: "AKR",
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "South West",
+      geopoliticalZone: "South West",
     },
   },
   {
@@ -1723,7 +1723,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Orolu", id: "c29aa04e-7888-446c-a478-16d3c7be53c0" },
         { name: "Osogbo", id: "fea3a413-37dc-4605-b561-f2b6d6a996c8" },
       ],
-      land_mass: "9,251 km²",
+      landMass: 9251,
       universities: [
         {
           name: "Obafemi Awolowo University",
@@ -1737,7 +1737,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
       ],
       airports: [],
-      geopolitical_zone: "South West",
+      geopoliticalZone: "South West",
     },
   },
   {
@@ -1810,7 +1810,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Saki West", id: "ed1691bb-8e4b-4272-a91e-8dfd97cfe18b" },
         { name: "Surulere", id: "e0711c7f-ab4a-47b8-ad08-6b400b68bd5c" },
       ],
-      land_mass: "28,454 km²",
+      landMass: 28454,
       universities: [
         {
           name: "University of Ibadan",
@@ -1826,11 +1826,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Ibadan Airport",
-          IATA_code: "IBA",
+          iataCode: "IBA",
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "South West",
+      geopoliticalZone: "South West",
     },
   },
   {
@@ -1863,7 +1863,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Shendam", id: "4314c679-d18a-4686-b709-583991731197" },
         { name: "Wase", id: "e916d45f-51c5-4d61-a162-66cde6644ca9" },
       ],
-      land_mass: "30,913 km²",
+      landMass: 30913,
       universities: [
         {
           name: "University of Jos",
@@ -1879,11 +1879,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Yakubu Gowon Airport",
-          IATA_code: "JOS",
+          iataCode: "JOS",
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "North Central",
+      geopoliticalZone: "North Central",
     },
   },
   {
@@ -1922,7 +1922,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
         { name: "Tai", id: "fbd9ceeb-af1c-4013-86fb-a90a16a50e12" },
       ],
-      land_mass: "11,077 km²",
+      landMass: 11077,
       universities: [
         {
           name: "University of Port Harcourt",
@@ -1938,11 +1938,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Port Harcourt International Airport",
-          IATA_code: "PHC",
+          iataCode: "PHC",
           type: "International",
         },
       ],
-      geopolitical_zone: "South South",
+      geopoliticalZone: "South South",
     },
   },
   {
@@ -1981,7 +1981,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Wurno", id: "a0dec188-9a02-496b-8252-415166d8e208" },
         { name: "Yabo", id: "79cef9ee-be1f-4095-9c54-ace649b84d07" },
       ],
-      land_mass: "25,973 km²",
+      landMass: 25973,
       universities: [
         {
           name: "Usmanu Danfodiyo University",
@@ -1997,11 +1997,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Sadiq Abubakar III International Airport",
-          IATA_code: "SKO",
+          iataCode: "SKO",
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "North West",
+      geopoliticalZone: "North West",
     },
   },
   {
@@ -2030,7 +2030,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Yorro", id: "deed3edb-2dfc-4b70-8897-b8f831c032d9" },
         { name: "Zing", id: "51f474ee-8497-4b90-b8d1-dfb85ac18644" },
       ],
-      land_mass: "54,473 km²",
+      landMass: 54473,
       universities: [
         {
           name: "Taraba State University",
@@ -2046,11 +2046,11 @@ export const NigeriaLocations: LocationRecord[] = [
       airports: [
         {
           name: "Jalingo Airport",
-          IATA_code: "JAL",
+          iataCode: "JAL",
           type: "Domestic",
         },
       ],
-      geopolitical_zone: "North East",
+      geopoliticalZone: "North East",
     },
   },
   {
@@ -2077,7 +2077,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Yunusari", id: "0c2aa0cc-88f8-49a6-8c5b-94719ea5fe32" },
         { name: "Yusufari", id: "46aa031c-a8d0-4543-9876-bc87d5eb1888" },
       ],
-      land_mass: "45,502 km²",
+      landMass: 45502,
       universities: [
         {
           name: "Yobe State University",
@@ -2091,7 +2091,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
       ],
       airports: [],
-      geopolitical_zone: "North East",
+      geopoliticalZone: "North East",
     },
   },
   {
@@ -2124,7 +2124,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Chafe", id: "b17625ce-79f1-4cb6-80bc-692abada791c" },
         { name: "Zurmi", id: "efb06deb-f8a0-4088-a978-4dfdfebe02ff" },
       ],
-      land_mass: "39,762 km²",
+      landMass: 39762,
       universities: [
         {
           name: "Federal University, Gusau",
@@ -2133,7 +2133,7 @@ export const NigeriaLocations: LocationRecord[] = [
         },
       ],
       airports: [],
-      geopolitical_zone: "North West",
+      geopoliticalZone: "North West",
     },
   },
 ];

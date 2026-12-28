@@ -1,0 +1,40 @@
+# Contributing
+
+Thanks for helping improve ng-locations! Data corrections are the most valuable contribution — if something is wrong or out of date, please say so.
+
+## Reporting a data error
+
+Open an issue with:
+
+- **what is wrong** (state, LGA, university or airport, and the field),
+- **what it should be**, and
+- **a source** — an official page (INEC, NUC, FAAN, a state government site) or another reliable reference.
+
+A source matters more than anything else: it lets the fix be checked and keeps the data trustworthy.
+
+## Making a change
+
+```bash
+npm install
+npm run typecheck
+npm test
+npm run build
+```
+
+All four must pass; CI runs the same checks on every pull request.
+
+### Data rules
+
+The data lives in [`src/data/ng-locations.ts`](./src/data/ng-locations.ts). The tests in [`tests/data.test.ts`](./tests/data.test.ts) enforce these rules, so a mistake will fail CI:
+
+- **Never change an existing `id`.** Users store these UUIDs; changing one breaks their data.
+- **New states or LGAs get a new random UUID** (lowercase), e.g. from `node -e "console.log(crypto.randomUUID())"`.
+- **LGA counts must match the official list** (774 in total). If an official change adds or removes an LGA, update `OFFICIAL_LGA_COUNTS` in the test in the same pull request and cite the source.
+- `landMass` is a number of km²; `iataCode` is a three-letter code or `null`.
+- An airport belongs to exactly one state.
+
+### Pull requests
+
+- Keep each pull request focused on one fix or feature.
+- Add or update tests for behaviour changes.
+- Add a line to the "Unreleased" section of [`CHANGELOG.md`](./CHANGELOG.md) (create the section if it doesn't exist).

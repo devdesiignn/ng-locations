@@ -1,6 +1,6 @@
 {
   "name": "ng-locations",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "description": "A zero-dependency TypeScript library for querying Nigerian states, LGAs, airports, universities, land mass, and geo-political zones.",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",

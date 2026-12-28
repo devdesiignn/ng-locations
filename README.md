@@ -3,6 +3,7 @@
 > A zero-dependency TypeScript library for querying Nigerian states, LGAs, universities, airports, land mass, and geo-political zones. Works anywhere JavaScript runs — Node.js, React, Vue, Svelte, or plain JS.
 
 [![npm version](https://img.shields.io/npm/v/ng-locations)](https://www.npmjs.com/package/ng-locations)
+[![CI](https://github.com/devdesiignn/ng-locations/actions/workflows/ci.yml/badge.svg)](https://github.com/devdesiignn/ng-locations/actions/workflows/ci.yml)
 [![license](https://img.shields.io/npm/l/ng-locations)](./LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-ready-blue)](https://www.typescriptlang.org/)
 
@@ -18,17 +19,18 @@ yarn add ng-locations
 pnpm add ng-locations
 ```
 
+> Upgrading from 1.x? See the [2.0 migration guide](./CHANGELOG.md#migrating-from-1x-to-20).
+
 ---
 
 ## Key Features
 
+- **All 774 LGAs** across the 36 states and the FCT
 - **Search by name or ID** — pass a state name like `"Lagos"` or its UUID interchangeably
 - **Forgiving lookups** — casing, extra spaces, hyphens, slashes and apostrophes are ignored, a trailing "State" is accepted, and `"FCT"` / `"Abuja"` resolve to the Federal Capital Territory
-- **Complete LGA data** — all 774 LGAs across the 36 states and the FCT
-- **Full TypeScript support** — all functions are typed, and the data types are exported
-- **Zero dependencies** — no external packages required
-- **Framework-agnostic** — works in Node.js, React, Vue, Svelte, or any JS environment
-- **Dual package** — ships as both ESM and CommonJS
+- **Simple not-found handling** — lookups return `undefined` when nothing matches
+- **Full TypeScript support** — typed functions, exported data types, and union types for zones and categories
+- **Zero dependencies**, **framework-agnostic**, ships as both **ESM and CommonJS**
 
 ---
 
@@ -36,20 +38,30 @@ pnpm add ng-locations
 
 ### Lookup by name or ID
 
-All functions that take a state or LGA identifier accept either the **name** or the **UUID**. Names are matched leniently: casing, extra spaces, hyphens, underscores, slashes and apostrophes are ignored, and a trailing "State" is accepted. Partial names do not match.
+Every function that takes a state or LGA identifier accepts either the **name** or the **UUID**. Names are matched leniently: casing, extra spaces, hyphens, underscores, slashes and apostrophes are ignored, and a trailing "State" is accepted. Partial names do not match.
 
 ```ts
 import { getStateCapital, getLGA } from "ng-locations";
 
-getStateCapital("Lagos")                              // "Ikeja"
-getStateCapital("  LAGOS  ")                          // "Ikeja"
-getStateCapital("Lagos State")                        // "Ikeja"
-getStateCapital("cross-river")                        // "Calabar"
-getStateCapital("FCT")                                // "Abuja" (also "Abuja")
-getStateCapital("3ac495b8-4196-4126-bf9e-bb8d43a0355d") // "Yola"
+getStateCapital("Lagos");                                // "Ikeja"
+getStateCapital("  LAGOS  ");                            // "Ikeja"
+getStateCapital("Lagos State");                          // "Ikeja"
+getStateCapital("cross-river");                          // "Calabar"
+getStateCapital("FCT");                                  // "Abuja" (also "Abuja")
+getStateCapital("3ac495b8-4196-4126-bf9e-bb8d43a0355d"); // "Yola"
 
-getLGA("Rivers", "obio akpor")                        // { name: "Obio/Akpor", ... }
-getLGA("Kaduna", "Jemaa")                             // { name: "Jema'a", ... }
+getLGA("Rivers", "obio akpor"); // { name: "Obio/Akpor", id: "..." }
+getLGA("Kaduna", "Jemaa");      // { name: "Jema'a", id: "..." }
+```
+
+### Handling not found
+
+Lookups return `undefined` when nothing matches, so optional chaining and `??` work naturally:
+
+```ts
+getStateCapital("Atlantis");                // undefined
+getStateCapital(input) ?? "Unknown state";  // fallback
+getStateInfo(input)?.lgas.length;           // number | undefined
 ```
 
 ---
@@ -66,10 +78,10 @@ getAllStatesInfo();
 //     capital: "Umuahia",
 //     id: "2e14a7ed-349a-44f6-9e12-abfec3e5f6ed",
 //     lgas: [...],
-//     land_mass: "6,320 km²",
+//     landMass: 6320,
 //     universities: [...],
 //     airports: [],
-//     geopolitical_zone: "South East",
+//     geopoliticalZone: "South East",
 //   },
 //   ...
 // ]
@@ -97,7 +109,7 @@ getStateInfo("Lagos");
 // => { name: "Lagos", capital: "Ikeja", id: "...", lgas: [...], ... }
 
 getStateInfo("not-a-state");
-// => "State not found. Check the ID or name passed."
+// => undefined
 ```
 
 ### Get a state (name + ID only)
@@ -106,7 +118,7 @@ getStateInfo("not-a-state");
 import { getState } from "ng-locations";
 
 getState("Lagos");
-// => { name: "Lagos", id: "..." }
+// => { id: "...", name: "Lagos" }
 ```
 
 ### Get capital of a state
@@ -119,10 +131,12 @@ getStateCapital("Ogun"); // => "Abeokuta"
 
 ### Get land mass of a state
 
+Returned as a number in square kilometres:
+
 ```ts
 import { getStateLandMass } from "ng-locations";
 
-getStateLandMass("Rivers"); // => "11,077 km²"
+getStateLandMass("Rivers"); // => 11077
 ```
 
 ### Get geo-political zone of a state
@@ -142,7 +156,6 @@ getStateLGAs("Abia");
 // => [
 //   { name: "Aba North", id: "6a28fe7b-..." },
 //   { name: "Aba South", id: "4c840cb1-..." },
-//   { name: "Arochukwu", id: "f46f5f01-..." },
 //   ...
 // ]
 ```
@@ -156,16 +169,12 @@ import { getLGA } from "ng-locations";
 getLGA("Abia", "Aba South");
 // => { name: "Aba South", id: "4c840cb1-8f58-40d3-9aff-5a3b77fdba71" }
 
-// By state ID + LGA ID
+// By state ID + LGA ID, or mixed
 getLGA("2e14a7ed-...", "4c840cb1-...");
-// => { name: "Aba South", id: "4c840cb1-..." }
-
-// Mixed is also fine
 getLGA("Abia", "4c840cb1-...");
-// => { name: "Aba South", id: "4c840cb1-..." }
 ```
 
-### Get all universities in a state
+### Get universities in a state
 
 ```ts
 import { getStateUniversities } from "ng-locations";
@@ -174,21 +183,22 @@ getStateUniversities("Abia");
 // => [
 //   { name: "Abia State University", location: "Uturu", type: "State" },
 //   { name: "Michael Okpara University of Agriculture", location: "Umudike", type: "Federal" },
+//   ...
 // ]
 ```
 
-### Get all airports in a state
+### Get airports in a state
 
 ```ts
 import { getStateAirports } from "ng-locations";
 
 getStateAirports("Lagos");
 // => [
-//   { name: "Murtala Muhammed International Airport", IATA_code: "LOS", type: "International" },
+//   { name: "Murtala Muhammed International Airport", iataCode: "LOS", type: "International" },
 // ]
 ```
 
-`IATA_code` is an empty string for airports that have no IATA code.
+`iataCode` is `null` for airports that have no IATA code.
 
 ### Geo-political zones
 
@@ -217,52 +227,58 @@ getStatesByLGA("Surulere"); // => [{ name: "Lagos", ... }, { name: "Oyo", ... }]
 
 ## API Reference
 
-All functions return the result directly or a `string` error message when the lookup fails.
+Single-item lookups return `undefined` when nothing matches. List queries (`getStatesByZone`, `getStatesByLGA`) return an empty array instead.
 
 | Function | Parameters | Returns |
-|---|---|---|
+| --- | --- | --- |
 | `getAllStatesInfo()` | — | `State[]` |
 | `getAllStates()` | — | `StateSummary[]` |
-| `getStateInfo(idOrName)` | `string` | `State \| string` |
-| `getState(idOrName)` | `string` | `StateSummary \| string` |
-| `getStateCapital(idOrName)` | `string` | `string` |
-| `getStateLandMass(idOrName)` | `string` | `string` |
-| `getStateGeoPoliticalZone(idOrName)` | `string` | `string` |
-| `getStateLGAs(idOrName)` | `string` | `LGA[] \| string` |
-| `getLGA(stateIdOrName, lgaIdOrName)` | `string, string` | `LGA \| string` |
-| `getStateUniversities(idOrName)` | `string` | `University[] \| string` |
-| `getStateAirports(idOrName)` | `string` | `Airport[] \| string` |
-| `getZones()` | — | `string[]` |
-| `getStatesByZone(zone)` | `string` | `StateSummary[]` (empty if unknown) |
-| `getStatesByLGA(lgaIdOrName)` | `string` | `StateSummary[]` (empty if none) |
+| `getStateInfo(idOrName)` | `string` | `State \| undefined` |
+| `getState(idOrName)` | `string` | `StateSummary \| undefined` |
+| `getStateCapital(idOrName)` | `string` | `string \| undefined` |
+| `getStateLandMass(idOrName)` | `string` | `number \| undefined` (km²) |
+| `getStateGeoPoliticalZone(idOrName)` | `string` | `GeoPoliticalZone \| undefined` |
+| `getStateLGAs(idOrName)` | `string` | `LGA[] \| undefined` |
+| `getLGA(stateIdOrName, lgaIdOrName)` | `string, string` | `LGA \| undefined` |
+| `getStateUniversities(idOrName)` | `string` | `University[] \| undefined` |
+| `getStateAirports(idOrName)` | `string` | `Airport[] \| undefined` |
+| `getZones()` | — | `GeoPoliticalZone[]` |
+| `getStatesByZone(zone)` | `string` | `StateSummary[]` |
+| `getStatesByLGA(lgaIdOrName)` | `string` | `StateSummary[]` |
+
+Every call returns a fresh copy, so you can sort or modify results without affecting later lookups.
 
 ### Types
 
 All types are exported from the package entry:
 
 ```ts
-import type { State, StateSummary, LGA, University, Airport } from "ng-locations";
+import type { State, StateSummary, LGA, University, Airport, GeoPoliticalZone } from "ng-locations";
 ```
 
 ```ts
+type GeoPoliticalZone =
+  | "North Central" | "North East" | "North West"
+  | "South East" | "South South" | "South West";
+
 type State = {
   name: string;
   capital: string;
   id: string;
   lgas: LGA[];
-  land_mass: string;
+  landMass: number; // km²
   universities: University[];
   airports: Airport[];
-  geopolitical_zone: string;
+  geopoliticalZone: GeoPoliticalZone;
 };
 
 type StateSummary = { name: string; id: string };
 
 type LGA = { name: string; id: string };
 
-type University = { name: string; location: string; type: string };
+type University = { name: string; location: string; type: "Federal" | "State" | "Private" };
 
-type Airport = { name: string; IATA_code: string; type: string };
+type Airport = { name: string; iataCode: string | null; type: "International" | "Domestic" };
 ```
 
 ---
@@ -272,6 +288,14 @@ type Airport = { name: string; IATA_code: string; type: string };
 ```js
 const { getAllStates, getStateCapital } = require("ng-locations");
 ```
+
+---
+
+## Data
+
+- **LGAs** follow the official list of 774 Local Government Areas. LGA and state IDs are stable UUIDs; they do not change between releases.
+- **Land mass** figures are total state area in km².
+- Spotted something wrong or out of date? See [CONTRIBUTING.md](./CONTRIBUTING.md) — data corrections are very welcome.
 
 ---
 

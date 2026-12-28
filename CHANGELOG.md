@@ -6,6 +6,58 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [2.0.0] — 2026-12-28
+
+### Breaking Changes
+
+- **Not-found lookups return `undefined`** instead of an error string such as `"State not found. Check the ID or name passed."`. Previously a missing capital was indistinguishable from a real one (both were strings).
+- **Data fields renamed to camelCase**: `land_mass` → `landMass`, `geopolitical_zone` → `geopoliticalZone`, `IATA_code` → `iataCode`.
+- **`landMass` is a number** of square kilometres (`6320`) instead of a formatted string (`"6,320 km²"`). `getStateLandMass` returns `number | undefined`.
+- **`iataCode` is `null`** for airports without an IATA code, instead of `""`.
+- **Stricter types**: `geopoliticalZone` is the new `GeoPoliticalZone` union, `University["type"]` is `"Federal" | "State" | "Private"`, and `Airport["type"]` is `"International" | "Domestic"`. `getZones()` returns `GeoPoliticalZone[]`.
+
+### Added
+
+- **`GeoPoliticalZone`** type export.
+
+### Migrating from 1.x to 2.0
+
+#### 1. Replace error-string checks with `undefined` checks
+
+```ts
+// Before
+const state = getStateInfo(input);
+if (typeof state === "string") return showError(state);
+
+// After
+const state = getStateInfo(input);
+if (!state) return showError("State not found");
+```
+
+```ts
+// Before: the error message could end up displayed as a capital
+const capital = getStateCapital(input);
+
+// After
+const capital = getStateCapital(input) ?? "Unknown";
+```
+
+#### 2. Rename fields
+
+| 1.x | 2.0 |
+| --- | --- |
+| `state.land_mass` (`"6,320 km²"`) | `state.landMass` (`6320`) |
+| `state.geopolitical_zone` | `state.geopoliticalZone` |
+| `airport.IATA_code` (`""` if none) | `airport.iataCode` (`null` if none) |
+
+#### 3. Format land mass yourself where you display it
+
+```ts
+`${getStateLandMass("Abia")?.toLocaleString()} km²`; // "6,320 km²"
+```
+
+---
+
 ## [1.1.0] — 2026-12-28
 
 ### Added

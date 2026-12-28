@@ -19,214 +19,165 @@ const ABIA_NAME = "Abia";
 const ABA_SOUTH_ID = "4c840cb1-8f58-40d3-9aff-5a3b77fdba71";
 
 describe("getAllStatesInfo", () => {
-  it("returns an array", () => {
-    expect(Array.isArray(getAllStatesInfo())).toBe(true);
-  });
-
   it("returns 36 states + FCT (37 total)", () => {
-    expect(getAllStatesInfo().length).toBe(37);
+    expect(getAllStatesInfo()).toHaveLength(37);
   });
 
   it("each state has the expected shape", () => {
-    const first = getAllStatesInfo()[0];
-    expect(first).toHaveProperty("name");
-    expect(first).toHaveProperty("id");
-    expect(first).toHaveProperty("capital");
-    expect(first).toHaveProperty("lgas");
-    expect(first).toHaveProperty("land_mass");
-    expect(first).toHaveProperty("universities");
-    expect(first).toHaveProperty("airports");
-    expect(first).toHaveProperty("geopolitical_zone");
+    expect(Object.keys(getAllStatesInfo()[0]).sort()).toEqual(
+      ["airports", "capital", "geopoliticalZone", "id", "landMass", "lgas", "name", "universities"].sort(),
+    );
   });
 });
 
 describe("getAllStates", () => {
   it("returns only name and id per state", () => {
-    const states = getAllStates();
-    const first = states[0];
-    expect(Object.keys(first)).toEqual(["name", "id"]);
+    expect(Object.keys(getAllStates()[0])).toEqual(["name", "id"]);
   });
 });
 
 describe("getStateInfo", () => {
   it("finds a state by ID", () => {
-    const result = getStateInfo(ABIA_ID);
-    expect(typeof result).toBe("object");
-    expect((result as any).name).toBe("Abia");
+    expect(getStateInfo(ABIA_ID)?.name).toBe("Abia");
   });
 
-  it("finds a state by exact name", () => {
-    const result = getStateInfo("Abia");
-    expect(typeof result).toBe("object");
-    expect((result as any).id).toBe(ABIA_ID);
+  it("finds a state by ID regardless of casing and whitespace", () => {
+    expect(getStateInfo(`  ${ABIA_ID.toUpperCase()} `)?.name).toBe("Abia");
   });
 
-  it("finds a state by lowercase name", () => {
-    const result = getStateInfo("abia");
-    expect(typeof result).toBe("object");
-    expect((result as any).name).toBe("Abia");
+  it("finds a state by name in any casing", () => {
+    expect(getStateInfo("Abia")?.id).toBe(ABIA_ID);
+    expect(getStateInfo("abia")?.id).toBe(ABIA_ID);
+    expect(getStateInfo("LAGOS")?.name).toBe("Lagos");
+    expect(getStateInfo("  Lagos  ")?.name).toBe("Lagos");
   });
 
-  it("finds a state by name with extra whitespace", () => {
-    const result = getStateInfo("  Lagos  ");
-    expect(typeof result).toBe("object");
-    expect((result as any).name).toBe("Lagos");
-  });
-
-  it("finds a state by UPPERCASE name", () => {
-    const result = getStateInfo("LAGOS");
-    expect(typeof result).toBe("object");
-    expect((result as any).name).toBe("Lagos");
-  });
-
-  it("returns an error string for unknown input", () => {
-    const result = getStateInfo("not-a-real-state");
-    expect(typeof result).toBe("string");
+  it("returns undefined for unknown input", () => {
+    expect(getStateInfo("not-a-real-state")).toBeUndefined();
   });
 });
 
 describe("getState", () => {
   it("returns only name and id", () => {
-    const result = getState(ABIA_NAME);
-    expect(typeof result).toBe("object");
-    expect(Object.keys(result)).toEqual(["id", "name"]);
+    expect(getState(ABIA_NAME)).toEqual({ id: ABIA_ID, name: "Abia" });
   });
 
-  it("returns error string if not found", () => {
-    expect(typeof getState("nowhere")).toBe("string");
+  it("returns undefined if not found", () => {
+    expect(getState("nowhere")).toBeUndefined();
   });
 });
 
 describe("getStateCapital", () => {
-  it("returns capital by state name", () => {
+  it("returns capital by state name or ID", () => {
     expect(getStateCapital("Abia")).toBe("Umuahia");
-  });
-
-  it("returns capital by state ID", () => {
     expect(getStateCapital(ABIA_ID)).toBe("Umuahia");
-  });
-
-  it("is case-insensitive", () => {
     expect(getStateCapital("lagos")).toBe("Ikeja");
   });
 
-  it("returns error string if not found", () => {
-    expect(typeof getStateCapital("fake")).toBe("string");
+  it("returns undefined if not found", () => {
+    expect(getStateCapital("fake")).toBeUndefined();
   });
 });
 
 describe("getStateLandMass", () => {
-  it("returns land mass by name", () => {
-    expect(getStateLandMass("Abia")).toBe("6,320 km²");
+  it("returns land mass in km² as a number", () => {
+    expect(getStateLandMass("Abia")).toBe(6320);
+    expect(getStateLandMass("Lagos")).toBe(3577);
   });
 
-  it("returns error string if not found", () => {
-    expect(typeof getStateLandMass("nowhere")).toBe("string");
+  it("returns undefined if not found", () => {
+    expect(getStateLandMass("nowhere")).toBeUndefined();
   });
 });
 
 describe("getStateGeoPoliticalZone", () => {
-  it("returns geo-political zone by name", () => {
+  it("returns geo-political zone by name or ID", () => {
     expect(getStateGeoPoliticalZone("Abia")).toBe("South East");
+    expect(getStateGeoPoliticalZone(ABIA_ID)).toBe("South East");
   });
 
-  it("returns geo-political zone by ID", () => {
-    expect(getStateGeoPoliticalZone(ABIA_ID)).toBe("South East");
+  it("returns undefined if not found", () => {
+    expect(getStateGeoPoliticalZone("nowhere")).toBeUndefined();
   });
 });
 
 describe("getStateLGAs", () => {
-  it("returns an array of LGAs", () => {
+  it("returns LGAs with name and id", () => {
     const lgas = getStateLGAs("Abia");
-    expect(Array.isArray(lgas)).toBe(true);
+    expect(lgas).toHaveLength(17);
+    expect(Object.keys(lgas![0])).toEqual(["name", "id"]);
   });
 
-  it("each LGA has name and id", () => {
-    const lgas = getStateLGAs("Abia") as any[];
-    expect(lgas[0]).toHaveProperty("name");
-    expect(lgas[0]).toHaveProperty("id");
-  });
-
-  it("returns error string if state not found", () => {
-    expect(typeof getStateLGAs("nowhere")).toBe("string");
+  it("returns undefined if state not found", () => {
+    expect(getStateLGAs("nowhere")).toBeUndefined();
   });
 });
 
 describe("getLGA", () => {
   it("finds an LGA by ID", () => {
-    const result = getLGA(ABIA_ID, ABA_SOUTH_ID);
-    expect(typeof result).toBe("object");
-    expect((result as any).name).toBe("Aba South");
+    expect(getLGA(ABIA_ID, ABA_SOUTH_ID)?.name).toBe("Aba South");
   });
 
-  it("finds an LGA by name", () => {
-    const result = getLGA("Abia", "Aba South");
-    expect(typeof result).toBe("object");
-    expect((result as any).id).toBe(ABA_SOUTH_ID);
+  it("finds an LGA by name in any casing", () => {
+    expect(getLGA("Abia", "Aba South")?.id).toBe(ABA_SOUTH_ID);
+    expect(getLGA("abia", "aba south")?.id).toBe(ABA_SOUTH_ID);
   });
 
-  it("finds an LGA by lowercase name", () => {
-    const result = getLGA("abia", "aba south");
-    expect(typeof result).toBe("object");
-    expect((result as any).name).toBe("Aba South");
+  it("returns undefined if state not found", () => {
+    expect(getLGA("nowhere", "something")).toBeUndefined();
   });
 
-  it("returns error string if state not found", () => {
-    expect(typeof getLGA("nowhere", "something")).toBe("string");
-  });
-
-  it("returns error string if LGA not found within valid state", () => {
-    expect(typeof getLGA("Abia", "Fake LGA")).toBe("string");
+  it("returns undefined if LGA not found within valid state", () => {
+    expect(getLGA("Abia", "Fake LGA")).toBeUndefined();
   });
 });
 
 describe("getStateUniversities", () => {
-  it("returns an array of universities", () => {
+  it("returns universities with name, location and type", () => {
     const unis = getStateUniversities("Abia");
-    expect(Array.isArray(unis)).toBe(true);
+    expect(unis!.length).toBeGreaterThan(0);
+    expect(Object.keys(unis![0]).sort()).toEqual(["location", "name", "type"]);
   });
 
-  it("each university has name, location, type", () => {
-    const unis = getStateUniversities("Abia") as any[];
-    expect(unis[0]).toHaveProperty("name");
-    expect(unis[0]).toHaveProperty("location");
-    expect(unis[0]).toHaveProperty("type");
-  });
-
-  it("returns error string if state not found", () => {
-    expect(typeof getStateUniversities("nowhere")).toBe("string");
+  it("returns undefined if state not found", () => {
+    expect(getStateUniversities("nowhere")).toBeUndefined();
   });
 });
 
 describe("getStateAirports", () => {
-  it("returns an array", () => {
-    const airports = getStateAirports("Lagos");
-    expect(Array.isArray(airports)).toBe(true);
+  it("returns airports with an IATA code", () => {
+    expect(getStateAirports("Lagos")).toContainEqual({
+      name: "Murtala Muhammed International Airport",
+      iataCode: "LOS",
+      type: "International",
+    });
   });
 
-  it("returns error string if state not found", () => {
-    expect(typeof getStateAirports("nowhere")).toBe("string");
+  it("uses null for airports without an IATA code", () => {
+    expect(getStateAirports("Bayelsa")![0].iataCode).toBeNull();
+  });
+
+  it("returns an empty array for a state without airports", () => {
+    expect(getStateAirports("Abia")).toEqual([]);
+  });
+
+  it("returns undefined if state not found", () => {
+    expect(getStateAirports("nowhere")).toBeUndefined();
   });
 });
 
 describe("independent query results", () => {
   it("keeps LGA lookups intact when a caller removes a list item", () => {
-    const lgas = getStateLGAs(ABIA_NAME);
-    if (typeof lgas === "string") throw new Error(lgas);
-    const removed = lgas.shift()!;
+    const removed = getStateLGAs(ABIA_NAME)!.shift()!;
     expect(getLGA(ABIA_NAME, removed.id)).toEqual(removed);
   });
 
   it("does not share nested records between queries", () => {
-    const state = getStateInfo("Lagos");
+    const state = getStateInfo("Lagos")!;
     const all = getAllStatesInfo().find((s) => s.name === "Lagos")!;
-    const airports = getStateAirports("Lagos");
-    const universities = getStateUniversities("Lagos");
-    const lga = getLGA("Lagos", all.lgas[0].id);
-    if (typeof state === "string" || typeof airports === "string" ||
-        typeof universities === "string" || typeof lga === "string") {
-      throw new Error("Expected Lagos records");
-    }
+    const airports = getStateAirports("Lagos")!;
+    const universities = getStateUniversities("Lagos")!;
+    const lga = getLGA("Lagos", all.lgas[0].id)!;
 
     const original = structuredClone(state);
     state.capital = "changed";
@@ -239,16 +190,16 @@ describe("independent query results", () => {
 });
 
 describe("non-string input", () => {
-  it("returns not-found instead of throwing", () => {
+  it("returns undefined instead of throwing", () => {
     const bad = [undefined, null, 42, {}] as unknown as string[];
     for (const input of bad) {
-      expect(typeof getStateInfo(input)).toBe("string");
-      expect(typeof getLGA("Abia", input)).toBe("string");
+      expect(getStateInfo(input)).toBeUndefined();
+      expect(getLGA("Abia", input)).toBeUndefined();
     }
   });
 
   it("does not match an empty string", () => {
-    expect(typeof getStateInfo("")).toBe("string");
-    expect(typeof getStateInfo("   ")).toBe("string");
+    expect(getStateInfo("")).toBeUndefined();
+    expect(getStateInfo("   ")).toBeUndefined();
   });
 });

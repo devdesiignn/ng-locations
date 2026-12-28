@@ -23,18 +23,18 @@ describe("lenient state matching", () => {
   });
 
   it("does not resolve partial names", () => {
-    expect(getStateCapital("Lag")).toMatch(/not found/);
+    expect(getStateCapital("Lag")).toBeUndefined();
   });
 });
 
 describe("lenient LGA matching", () => {
   it("ignores apostrophes", () => {
-    expect((getLGA("Kaduna", "Jemaa") as { name: string }).name).toBe("Jema'a");
+    expect(getLGA("Kaduna", "Jemaa")?.name).toBe("Jema'a");
   });
 
   it("treats hyphens, slashes and spaces alike", () => {
-    expect((getLGA("Lagos", "ibeju lekki") as { name: string }).name).toBe("Ibeju-Lekki");
-    expect((getLGA("Rivers", "Obio Akpor") as { name: string }).name).toBe("Obio/Akpor");
+    expect(getLGA("Lagos", "ibeju lekki")?.name).toBe("Ibeju-Lekki");
+    expect(getLGA("Rivers", "Obio Akpor")?.name).toBe("Obio/Akpor");
   });
 });
 

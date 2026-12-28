@@ -72,7 +72,7 @@ describe("dataset integrity", () => {
 
   it("assigns every state a known geo-political zone", () => {
     const zones = getZones();
-    for (const state of states) expect(zones, state.name).toContain(state.geopolitical_zone);
+    for (const state of states) expect(zones, state.name).toContain(state.geopoliticalZone);
   });
 
   it("keeps LGA names distinct within a state even after lenient normalization", () => {
@@ -83,9 +83,9 @@ describe("dataset integrity", () => {
     }
   });
 
-  it("uses a valid IATA code, or an empty string for airports without one", () => {
+  it("uses a valid IATA code, or null for airports without one", () => {
     for (const state of states) {
-      for (const airport of state.airports) expect(airport.IATA_code, airport.name).toMatch(/^([A-Z]{3})?$/);
+      for (const airport of state.airports) expect(airport.iataCode ?? "null", airport.name).toMatch(/^([A-Z]{3}|null)$/);
     }
   });
 
