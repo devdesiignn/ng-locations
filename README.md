@@ -23,7 +23,7 @@ pnpm add ng-locations
 ## Key Features
 
 - **Search by name or ID** — pass a state name like `"Lagos"` or its UUID interchangeably
-- **Input sanitization** — leading/trailing spaces and casing are handled automatically, so `"  lagos  "`, `"LAGOS"`, and `"Lagos"` all work
+- **Forgiving lookups** — casing, extra spaces, hyphens, slashes and apostrophes are ignored, a trailing "State" is accepted, and `"FCT"` / `"Abuja"` resolve to the Federal Capital Territory
 - **Complete LGA data** — all 774 LGAs across the 36 states and the FCT
 - **Full TypeScript support** — all functions are typed, and the data types are exported
 - **Zero dependencies** — no external packages required
@@ -36,15 +36,20 @@ pnpm add ng-locations
 
 ### Lookup by name or ID
 
-All functions that take a state or LGA identifier accept either the **name** or the **UUID**. Input is sanitized internally (trimmed and lowercased), so any casing or extra spaces work fine.
+All functions that take a state or LGA identifier accept either the **name** or the **UUID**. Names are matched leniently: casing, extra spaces, hyphens, underscores, slashes and apostrophes are ignored, and a trailing "State" is accepted. Partial names do not match.
 
 ```ts
-import { getStateCapital } from "ng-locations";
+import { getStateCapital, getLGA } from "ng-locations";
 
 getStateCapital("Lagos")                              // "Ikeja"
-getStateCapital("lagos")                              // "Ikeja"
 getStateCapital("  LAGOS  ")                          // "Ikeja"
+getStateCapital("Lagos State")                        // "Ikeja"
+getStateCapital("cross-river")                        // "Calabar"
+getStateCapital("FCT")                                // "Abuja" (also "Abuja")
 getStateCapital("3ac495b8-4196-4126-bf9e-bb8d43a0355d") // "Yola"
+
+getLGA("Rivers", "obio akpor")                        // { name: "Obio/Akpor", ... }
+getLGA("Kaduna", "Jemaa")                             // { name: "Jema'a", ... }
 ```
 
 ---
@@ -183,6 +188,31 @@ getStateAirports("Lagos");
 // ]
 ```
 
+`IATA_code` is an empty string for airports that have no IATA code.
+
+### Geo-political zones
+
+```ts
+import { getZones, getStatesByZone } from "ng-locations";
+
+getZones();
+// => ["North Central", "North East", "North West", "South East", "South South", "South West"]
+
+getStatesByZone("South West");
+// => [{ name: "Ekiti", id: "..." }, { name: "Lagos", id: "..." }, ...]
+```
+
+### Find the state of an LGA
+
+Some LGA names exist in more than one state, so this always returns an array:
+
+```ts
+import { getStatesByLGA } from "ng-locations";
+
+getStatesByLGA("Agege");    // => [{ name: "Lagos", id: "..." }]
+getStatesByLGA("Surulere"); // => [{ name: "Lagos", ... }, { name: "Oyo", ... }]
+```
+
 ---
 
 ## API Reference
@@ -202,6 +232,9 @@ All functions return the result directly or a `string` error message when the lo
 | `getLGA(stateIdOrName, lgaIdOrName)` | `string, string` | `LGA \| string` |
 | `getStateUniversities(idOrName)` | `string` | `University[] \| string` |
 | `getStateAirports(idOrName)` | `string` | `Airport[] \| string` |
+| `getZones()` | — | `string[]` |
+| `getStatesByZone(zone)` | `string` | `StateSummary[]` (empty if unknown) |
+| `getStatesByLGA(lgaIdOrName)` | `string` | `StateSummary[]` (empty if none) |
 
 ### Types
 

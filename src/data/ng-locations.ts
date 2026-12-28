@@ -242,7 +242,7 @@ export const NigeriaLocations: LocationRecord[] = [
       ],
       airports: [
         {
-          name: "Anambra International Cargo and Passenger Airport",
+          name: "Chinua Achebe International Airport",
           IATA_code: "",
           type: "Domestic",
         },
@@ -1443,7 +1443,7 @@ export const NigeriaLocations: LocationRecord[] = [
         { name: "Shomolu", id: "08831a78-67c9-4806-9918-7454a18f002c" },
         { name: "Surulere", id: "ffb3df7c-04a8-4845-b0e8-02990b3a8c55" },
       ],
-      land_mass: "1,171 km²",
+      land_mass: "3,577 km²",
       universities: [
         {
           name: "University of Lagos",
@@ -2090,13 +2090,7 @@ export const NigeriaLocations: LocationRecord[] = [
           type: "Federal",
         },
       ],
-      airports: [
-        {
-          name: "Gombe Lawanti International Airport",
-          IATA_code: "GMO",
-          type: "Domestic",
-        },
-      ],
+      airports: [],
       geopolitical_zone: "North East",
     },
   },

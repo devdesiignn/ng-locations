@@ -6,6 +6,30 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [1.1.0] — 2026-12-28
+
+### Added
+
+- **`getZones()`** — the six geo-political zones.
+- **`getStatesByZone(zone)`** — every state in a zone, e.g. `getStatesByZone("South West")`. Returns `[]` for an unknown zone.
+- **`getStatesByLGA(lgaIdOrName)`** — reverse lookup from an LGA to its state(s). Returns an array because some LGA names exist in more than one state (e.g. "Surulere" in Lagos and Oyo).
+- **More forgiving name matching** for states and LGAs:
+  - hyphens, underscores, slashes and repeated spaces are treated alike (`"cross-river"`, `"Obio Akpor"`)
+  - apostrophes are ignored (`"Jemaa"` finds `"Jema'a"`)
+  - a trailing "State" is accepted (`"Lagos State"`)
+  - `"FCT"`, `"Abuja"` and `"FCT Abuja"` resolve to the Federal Capital Territory
+
+  Partial names still do not match, and UUID lookups are unchanged.
+- **More dataset integrity tests**: valid zones, valid IATA codes, no airport listed under two states, and LGA names that stay distinct after lenient matching.
+
+### Fixed
+
+- **Lagos land mass** corrected from `1,171 km²` (the metropolitan-area figure) to `3,577 km²`.
+- **Yobe listed Gombe's airport.** "Gombe Lawanti International Airport" was duplicated under Yobe; it has been removed from Yobe.
+- **Anambra's airport** renamed to its current name, "Chinua Achebe International Airport".
+
+---
+
 ## [1.0.1] — 2026-12-28
 
 ### Fixed

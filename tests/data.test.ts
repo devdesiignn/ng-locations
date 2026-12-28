@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { getAllStatesInfo } from "@/functions";
+import { getAllStatesInfo, getZones } from "@/functions";
 
 // Official LGA counts per state (INEC: 774 LGAs in total).
 const OFFICIAL_LGA_COUNTS: Record<string, number> = {
@@ -68,5 +68,29 @@ describe("dataset integrity", () => {
     const ids = states.flatMap((state) => [state.id, ...state.lgas.map((lga) => lga.id)]);
     expect(new Set(ids).size).toBe(ids.length);
     for (const id of ids) expect(id).toMatch(UUID);
+  });
+
+  it("assigns every state a known geo-political zone", () => {
+    const zones = getZones();
+    for (const state of states) expect(zones, state.name).toContain(state.geopolitical_zone);
+  });
+
+  it("keeps LGA names distinct within a state even after lenient normalization", () => {
+    const norm = (name: string) => name.toLowerCase().replace(/['’`]/g, "").replace(/[\s\-_/]+/g, " ").trim();
+    for (const state of states) {
+      const names = state.lgas.map((lga) => norm(lga.name));
+      expect(new Set(names).size, state.name).toBe(names.length);
+    }
+  });
+
+  it("uses a valid IATA code, or an empty string for airports without one", () => {
+    for (const state of states) {
+      for (const airport of state.airports) expect(airport.IATA_code, airport.name).toMatch(/^([A-Z]{3})?$/);
+    }
+  });
+
+  it("lists each airport under only one state", () => {
+    const names = states.flatMap((state) => state.airports.map((airport) => airport.name));
+    expect(new Set(names).size).toBe(names.length);
   });
 });
