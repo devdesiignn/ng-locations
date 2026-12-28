@@ -88,7 +88,7 @@ function copyState(state: State): State {
   };
 }
 
-// ─── All-state queries ────────────────────────────────────────────────────────
+// All-state queries
 
 /**
  * @function getAllStatesInfo
@@ -113,7 +113,7 @@ export function getAllStates(): StateSummary[] {
   }));
 }
 
-// ─── Geo-political zones ──────────────────────────────────────────────────────
+// Geo-political zones
 
 const ZONES: GeoPoliticalZone[] = ["North Central", "North East", "North West", "South East", "South South", "South West"];
 
@@ -142,7 +142,7 @@ export function getStatesByZone(zone: string): StateSummary[] {
   );
 }
 
-// ─── Reverse lookup ───────────────────────────────────────────────────────────
+// Reverse lookup
 
 /**
  * @function getStatesByLGA
@@ -160,7 +160,7 @@ export function getStatesByLGA(lgaIdOrName: string): StateSummary[] {
   }));
 }
 
-// ─── Single-state queries ─────────────────────────────────────────────────────
+// Single-state queries
 
 /**
  * @function getStateInfo
@@ -219,7 +219,7 @@ export function getStateGeoPoliticalZone(idOrName: string): GeoPoliticalZone | u
   return findState(idOrName)?.geopoliticalZone;
 }
 
-// ─── LGA queries ──────────────────────────────────────────────────────────────
+// LGA queries
 
 /**
  * @function getStateLGAs
@@ -247,7 +247,7 @@ export function getLGA(stateIdOrName: string, lgaIdOrName: string): LGA | undefi
   return lga && { ...lga };
 }
 
-// ─── University queries ───────────────────────────────────────────────────────
+// University queries
 
 /**
  * @function getStateUniversities
@@ -261,7 +261,7 @@ export function getStateUniversities(idOrName: string): University[] | undefined
   return state && copyRecords(state.universities);
 }
 
-// ─── Airport queries ──────────────────────────────────────────────────────────
+// Airport queries
 
 /**
  * @function getStateAirports
