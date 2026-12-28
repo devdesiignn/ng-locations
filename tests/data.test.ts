@@ -76,7 +76,12 @@ describe("dataset integrity", () => {
   });
 
   it("keeps LGA names distinct within a state even after lenient normalization", () => {
-    const norm = (name: string) => name.toLowerCase().replace(/['’`]/g, "").replace(/[\s\-_/]+/g, " ").trim();
+    const norm = (name: string) =>
+      name
+        .toLowerCase()
+        .replace(/['’`]/g, "")
+        .replace(/[\s\-_/]+/g, " ")
+        .trim();
     for (const state of states) {
       const names = state.lgas.map((lga) => norm(lga.name));
       expect(new Set(names).size, state.name).toBe(names.length);
@@ -85,7 +90,8 @@ describe("dataset integrity", () => {
 
   it("uses a valid IATA code, or null for airports without one", () => {
     for (const state of states) {
-      for (const airport of state.airports) expect(airport.iataCode ?? "null", airport.name).toMatch(/^([A-Z]{3}|null)$/);
+      for (const airport of state.airports)
+        expect(airport.iataCode ?? "null", airport.name).toMatch(/^([A-Z]{3}|null)$/);
     }
   });
 

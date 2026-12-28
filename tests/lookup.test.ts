@@ -1,12 +1,5 @@
 import { describe, it, expect } from "vitest";
-import {
-  getStateCapital,
-  getLGA,
-  getZones,
-  getStatesByZone,
-  getStatesByLGA,
-  getAllStates,
-} from "@/functions";
+import { getStateCapital, getLGA, getZones, getStatesByZone, getStatesByLGA, getAllStates } from "@/functions";
 
 describe("lenient state matching", () => {
   it.each(["FCT", "fct", "Abuja", "FCT Abuja", "Federal Capital Territory"])("resolves %s to the FCT", (input) => {
@@ -56,7 +49,9 @@ describe("getZones", () => {
 
 describe("getStatesByZone", () => {
   it("returns the South West states", () => {
-    const names = getStatesByZone("South West").map((s) => s.name).sort();
+    const names = getStatesByZone("South West")
+      .map((s) => s.name)
+      .sort();
     expect(names).toEqual(["Ekiti", "Lagos", "Ogun", "Ondo", "Osun", "Oyo"]);
   });
 
@@ -76,7 +71,11 @@ describe("getStatesByLGA", () => {
   });
 
   it("returns every state for a shared LGA name", () => {
-    expect(getStatesByLGA("Surulere").map((s) => s.name).sort()).toEqual(["Lagos", "Oyo"]);
+    expect(
+      getStatesByLGA("Surulere")
+        .map((s) => s.name)
+        .sort(),
+    ).toEqual(["Lagos", "Oyo"]);
   });
 
   it("finds exactly one state by LGA UUID", () => {

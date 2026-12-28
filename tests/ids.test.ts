@@ -45,7 +45,10 @@ describe("ID stability", () => {
       if (!now) problems.push(`${label} (${id}) was removed or its ID changed`);
       else if (stateOf(now) !== stateOf(label)) problems.push(`${label} (${id}) moved to ${now}`);
     }
-    expect(problems, "Published IDs must never change. Restore them, or edit tests/ids.lock.json by hand if the removal is intentional.").toEqual([]);
+    expect(
+      problems,
+      "Published IDs must never change. Restore them, or edit tests/ids.lock.json by hand if the removal is intentional.",
+    ).toEqual([]);
   });
 
   it("has every current ID in the lock", () => {

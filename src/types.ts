@@ -1,10 +1,5 @@
 export type GeoPoliticalZone =
-  | "North Central"
-  | "North East"
-  | "North West"
-  | "South East"
-  | "South South"
-  | "South West";
+  "North Central" | "North East" | "North West" | "South East" | "South South" | "South West";
 
 /** Full data for a state (or the FCT). */
 export type State = {

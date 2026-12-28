@@ -49,10 +49,10 @@ const capital = getStateCapital(input) ?? "Unknown";
 
 #### 2. Rename fields
 
-| 1.x | 2.0 |
-| --- | --- |
-| `state.land_mass` (`"6,320 km²"`) | `state.landMass` (`6320`) |
-| `state.geopolitical_zone` | `state.geopoliticalZone` |
+| 1.x                                | 2.0                                 |
+| ---------------------------------- | ----------------------------------- |
+| `state.land_mass` (`"6,320 km²"`)  | `state.landMass` (`6320`)           |
+| `state.geopolitical_zone`          | `state.geopoliticalZone`            |
 | `airport.IATA_code` (`""` if none) | `airport.iataCode` (`null` if none) |
 
 #### 3. Format land mass yourself where you display it
@@ -77,6 +77,7 @@ const capital = getStateCapital(input) ?? "Unknown";
   - `"FCT"`, `"Abuja"` and `"FCT Abuja"` resolve to the Federal Capital Territory
 
   Partial names still do not match, and UUID lookups are unchanged.
+
 - **More dataset integrity tests**: valid zones, valid IATA codes, no airport listed under two states, and LGA names that stay distinct after lenient matching.
 
 ### Fixed
@@ -104,6 +105,7 @@ const capital = getStateCapital(input) ?? "Unknown";
   ```
 
   These were never exported before, so this is purely additive.
+
 - **Dataset integrity tests**: 774 LGAs in total, official per-state counts, no duplicate LGA names within a state, unique UUIDs.
 - **CI**: typecheck, tests, build and a CJS/ESM smoke test run on every push and PR (Node 20/22/24).
 
@@ -120,19 +122,19 @@ This release is a full rewrite and rename of the original `use-nigeria-location`
 - **Package renamed** from `use-nigeria-location` to `ng-locations`
 - **All functions renamed** — the `use` prefix has been dropped in favour of `get`, and abbreviations have been expanded for clarity:
 
-  | Before (`use-nigeria-location`) | After (`ng-locations`) |
-  | --- | --- |
-  | `useAllStatesInfo` | `getAllStatesInfo` |
-  | `useAllStates` | `getAllStates` |
-  | `useStateInfo` | `getStateInfo` |
-  | `useSingleState` | `getState` |
-  | `useStateCapital` | `getStateCapital` |
-  | `useStateLandMass` | `getStateLandMass` |
-  | `useStateGeoPoli` | `getStateGeoPoliticalZone` |
-  | `useStateLGAs` | `getStateLGAs` |
-  | `useSingleLGA` | `getLGA` |
-  | `useStateUnis` | `getStateUniversities` |
-  | `useStateAirports` | `getStateAirports` |
+  | Before (`use-nigeria-location`) | After (`ng-locations`)     |
+  | ------------------------------- | -------------------------- |
+  | `useAllStatesInfo`              | `getAllStatesInfo`         |
+  | `useAllStates`                  | `getAllStates`             |
+  | `useStateInfo`                  | `getStateInfo`             |
+  | `useSingleState`                | `getState`                 |
+  | `useStateCapital`               | `getStateCapital`          |
+  | `useStateLandMass`              | `getStateLandMass`         |
+  | `useStateGeoPoli`               | `getStateGeoPoliticalZone` |
+  | `useStateLGAs`                  | `getStateLGAs`             |
+  | `useSingleLGA`                  | `getLGA`                   |
+  | `useStateUnis`                  | `getStateUniversities`     |
+  | `useStateAirports`              | `getStateAirports`         |
 
 - **`package.json`**: Added `exports` field for proper ESM/CJS resolution in modern bundlers (Vite, webpack 5, Node ESM). Added `files` field to explicitly control what ships to npm.
 - **`tsconfig.json`**: Target updated to `ES2020` for broader runtime compatibility. Module resolution changed to `bundler`.
@@ -176,13 +178,13 @@ import { getAllStates, getStateCapital, getLGA } from "ng-locations";
 
 ```ts
 // Before
-useStateCapital("3ac495b8-4196-4126-bf9e-bb8d43a0355d")
+useStateCapital("3ac495b8-4196-4126-bf9e-bb8d43a0355d");
 
 // After — ID still works
-getStateCapital("3ac495b8-4196-4126-bf9e-bb8d43a0355d")
+getStateCapital("3ac495b8-4196-4126-bf9e-bb8d43a0355d");
 
 // After — name also works now
-getStateCapital("Adamawa")
+getStateCapital("Adamawa");
 ```
 
 ### 4. Note: `getLGA` bug fix may change behaviour

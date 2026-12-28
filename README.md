@@ -43,15 +43,15 @@ Every function that takes a state or LGA identifier accepts either the **name** 
 ```ts
 import { getStateCapital, getLGA } from "ng-locations";
 
-getStateCapital("Lagos");                                // "Ikeja"
-getStateCapital("  LAGOS  ");                            // "Ikeja"
-getStateCapital("Lagos State");                          // "Ikeja"
-getStateCapital("cross-river");                          // "Calabar"
-getStateCapital("FCT");                                  // "Abuja" (also "Abuja")
+getStateCapital("Lagos"); // "Ikeja"
+getStateCapital("  LAGOS  "); // "Ikeja"
+getStateCapital("Lagos State"); // "Ikeja"
+getStateCapital("cross-river"); // "Calabar"
+getStateCapital("FCT"); // "Abuja" (also "Abuja")
 getStateCapital("3ac495b8-4196-4126-bf9e-bb8d43a0355d"); // "Yola"
 
 getLGA("Rivers", "obio akpor"); // { name: "Obio/Akpor", id: "..." }
-getLGA("Kaduna", "Jemaa");      // { name: "Jema'a", id: "..." }
+getLGA("Kaduna", "Jemaa"); // { name: "Jema'a", id: "..." }
 ```
 
 ### Handling not found
@@ -59,9 +59,9 @@ getLGA("Kaduna", "Jemaa");      // { name: "Jema'a", id: "..." }
 Lookups return `undefined` when nothing matches, so optional chaining and `??` work naturally:
 
 ```ts
-getStateCapital("Atlantis");                // undefined
-getStateCapital(input) ?? "Unknown state";  // fallback
-getStateInfo(input)?.lgas.length;           // number | undefined
+getStateCapital("Atlantis"); // undefined
+getStateCapital(input) ?? "Unknown state"; // fallback
+getStateInfo(input)?.lgas.length; // number | undefined
 ```
 
 ---
@@ -219,7 +219,7 @@ Some LGA names exist in more than one state, so this always returns an array:
 ```ts
 import { getStatesByLGA } from "ng-locations";
 
-getStatesByLGA("Agege");    // => [{ name: "Lagos", id: "..." }]
+getStatesByLGA("Agege"); // => [{ name: "Lagos", id: "..." }]
 getStatesByLGA("Surulere"); // => [{ name: "Lagos", ... }, { name: "Oyo", ... }]
 ```
 
@@ -229,22 +229,22 @@ getStatesByLGA("Surulere"); // => [{ name: "Lagos", ... }, { name: "Oyo", ... }]
 
 Single-item lookups return `undefined` when nothing matches. List queries (`getStatesByZone`, `getStatesByLGA`) return an empty array instead.
 
-| Function | Parameters | Returns |
-| --- | --- | --- |
-| `getAllStatesInfo()` | — | `State[]` |
-| `getAllStates()` | — | `StateSummary[]` |
-| `getStateInfo(idOrName)` | `string` | `State \| undefined` |
-| `getState(idOrName)` | `string` | `StateSummary \| undefined` |
-| `getStateCapital(idOrName)` | `string` | `string \| undefined` |
-| `getStateLandMass(idOrName)` | `string` | `number \| undefined` (km²) |
-| `getStateGeoPoliticalZone(idOrName)` | `string` | `GeoPoliticalZone \| undefined` |
-| `getStateLGAs(idOrName)` | `string` | `LGA[] \| undefined` |
-| `getLGA(stateIdOrName, lgaIdOrName)` | `string, string` | `LGA \| undefined` |
-| `getStateUniversities(idOrName)` | `string` | `University[] \| undefined` |
-| `getStateAirports(idOrName)` | `string` | `Airport[] \| undefined` |
-| `getZones()` | — | `GeoPoliticalZone[]` |
-| `getStatesByZone(zone)` | `string` | `StateSummary[]` |
-| `getStatesByLGA(lgaIdOrName)` | `string` | `StateSummary[]` |
+| Function                             | Parameters       | Returns                         |
+| ------------------------------------ | ---------------- | ------------------------------- |
+| `getAllStatesInfo()`                 | —                | `State[]`                       |
+| `getAllStates()`                     | —                | `StateSummary[]`                |
+| `getStateInfo(idOrName)`             | `string`         | `State \| undefined`            |
+| `getState(idOrName)`                 | `string`         | `StateSummary \| undefined`     |
+| `getStateCapital(idOrName)`          | `string`         | `string \| undefined`           |
+| `getStateLandMass(idOrName)`         | `string`         | `number \| undefined` (km²)     |
+| `getStateGeoPoliticalZone(idOrName)` | `string`         | `GeoPoliticalZone \| undefined` |
+| `getStateLGAs(idOrName)`             | `string`         | `LGA[] \| undefined`            |
+| `getLGA(stateIdOrName, lgaIdOrName)` | `string, string` | `LGA \| undefined`              |
+| `getStateUniversities(idOrName)`     | `string`         | `University[] \| undefined`     |
+| `getStateAirports(idOrName)`         | `string`         | `Airport[] \| undefined`        |
+| `getZones()`                         | —                | `GeoPoliticalZone[]`            |
+| `getStatesByZone(zone)`              | `string`         | `StateSummary[]`                |
+| `getStatesByLGA(lgaIdOrName)`        | `string`         | `StateSummary[]`                |
 
 Every call returns a fresh copy, so you can sort or modify results without affecting later lookups.
 
@@ -257,9 +257,7 @@ import type { State, StateSummary, LGA, University, Airport, GeoPoliticalZone } 
 ```
 
 ```ts
-type GeoPoliticalZone =
-  | "North Central" | "North East" | "North West"
-  | "South East" | "South South" | "South West";
+type GeoPoliticalZone = "North Central" | "North East" | "North West" | "South East" | "South South" | "South West";
 
 type State = {
   name: string;

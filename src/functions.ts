@@ -115,7 +115,14 @@ export function getAllStates(): StateSummary[] {
 
 // Geo-political zones
 
-const ZONES: GeoPoliticalZone[] = ["North Central", "North East", "North West", "South East", "South South", "South West"];
+const ZONES: GeoPoliticalZone[] = [
+  "North Central",
+  "North East",
+  "North West",
+  "South East",
+  "South South",
+  "South West",
+];
 
 /**
  * @function getZones
@@ -137,9 +144,10 @@ export function getZones(): GeoPoliticalZone[] {
 export function getStatesByZone(zone: string): StateSummary[] {
   const key = normalize(zone);
   if (!key) return [];
-  return NigeriaLocations.filter((location) => normalize(location.state.geopoliticalZone) === key).map(
-    (location) => ({ name: location.state.name, id: location.state.id }),
-  );
+  return NigeriaLocations.filter((location) => normalize(location.state.geopoliticalZone) === key).map((location) => ({
+    name: location.state.name,
+    id: location.state.id,
+  }));
 }
 
 // Reverse lookup
