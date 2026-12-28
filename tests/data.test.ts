@@ -134,10 +134,11 @@ describe("dataset integrity", () => {
     expect(new Set(codes).size).toBe(codes.length);
   });
 
-  it("has every federal and state university on the NUC lists", () => {
+  it("has every university on the NUC lists", () => {
     const universities = states.flatMap((state) => state.universities);
     expect(universities.filter((university) => university.type === "Federal")).toHaveLength(79);
     expect(universities.filter((university) => university.type === "State")).toHaveLength(69);
+    expect(universities.filter((university) => university.type === "Private")).toHaveLength(207);
   });
 
   it("lists each university only once, with a town", () => {
